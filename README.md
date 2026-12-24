@@ -1,5 +1,11 @@
 # tiabtc-insights — 纯数据源与客观实证支撑仓库（不含策略引擎代码）
 
+[![Live Chart](https://img.shields.io/badge/GitHub%20Pages-Live%20Chart-2563eb?logo=github)](https://liyuk.github.io/tiabtc-insights/)
+[![Window](https://img.shields.io/badge/Coverage-2024--01%20~%202026--12-0f766e)](#)
+[![Dataset](https://img.shields.io/badge/Videos%20%2F%20Plans-762%20%2F%203%2C653-475569)](#)
+[![Catalog](https://img.shields.io/badge/Empirical%20Findings-79%20(Tier%201--4)-7c3aed)](#)
+[![Disclaimer](https://img.shields.io/badge/Data%20Only-Not%20Financial%20Advice-b45309)](#使用与免责声明)
+
 > **在线交互式看盘看板（GitHub Pages）**：https://liyuk.github.io/tiabtc-insights/  
 > 完整展示 3 年 `1D / 4H / 1H` BTC K 线、全部 3,653 条清洗后计划点位、YouTube 精确秒数跳转与 79 条挖掘图谱（Tier 1–4）。
 
@@ -152,3 +158,9 @@ print(len(plans), len(bias), len(catalog["tier1"]), m["stem"], len(transcript))
 更多即抄即用示例见 `docs/DATA_SOURCE_GUIDE.md`。
 
 校验：`python3 -B pipeline/scripts/verify_repo.py .`
+
+## 使用与免责声明
+
+- **内容边界**：本公开仓库仅包含结构化衍生数据、公开行情 K 线、客观实证统计与交互式可视化；原始视频截图、完整逐字稿与工程过程备份已通过 `.gitignore` 排除，不在本公开仓库内分发。
+- **版权与引用**：原视频版权归 YouTube 频道 [@tiabtc](https://www.youtube.com/@tiabtc/videos) 所有，看板内视频链接均直接指向原公开视频及对应时间戳。
+- **研究用途**：仓库全部内容仅用于量化研究、特征工程、策略归因与模型训练参考，**不构成任何投资建议或实盘交易指令**。
