@@ -1,0 +1,1246 @@
+{
+  "scope": {
+    "total_videos": 762,
+    "date_range_utc": [
+      "2024-01-02",
+      "2026-12-22"
+    ],
+    "total_plans_raw": 3653,
+    "total_plans_dedup": 3557,
+    "duplicate_repeat_plans": 96
+  },
+  "exogenous_indicators": "NONE",
+  "mapping_coverage_dedup": {
+    "total_dedup": 3557,
+    "with_quote": 3557,
+    "with_timestamp": 3557,
+    "with_screenshot": 3553,
+    "ab_exec_total": 953,
+    "ab_exec_with_screenshot": 953
+  },
+  "audit_dedup": {
+    "n": 3557,
+    "retrospective_n": 134,
+    "retrospective_pct": 3.77,
+    "has_trig_price_n": 1639,
+    "has_trig_price_pct": 46.08,
+    "has_any_level_n": 2004,
+    "has_any_level_pct": 56.34,
+    "has_num_stop_n": 5,
+    "has_num_stop_pct": 0.14,
+    "has_qual_stop_n": 233,
+    "has_qual_stop_pct": 6.55,
+    "has_num_target_n": 347,
+    "has_num_target_pct": 9.76,
+    "has_qual_target_n": 911,
+    "has_qual_target_pct": 25.61,
+    "has_all_3_num_n": 2,
+    "has_all_3_num_pct": 0.06,
+    "tf_vague_n": 202,
+    "tf_vague_pct": 5.68,
+    "tf_compound_n": 153,
+    "tf_compound_pct": 4.3,
+    "tf_field_mismatch_n": 229,
+    "tf_field_mismatch_pct": 6.44,
+    "tf_text_cross_n": 317,
+    "tf_text_cross_pct": 8.91,
+    "tf_issue_any_n": 620,
+    "tf_issue_any_pct": 17.43,
+    "tf_mismatch_types": {
+      "none": 3328,
+      "other_mismatch": 49,
+      "htf_level_ltf_plan": 88,
+      "ltf_level_htf_plan": 59,
+      "orderflow_overlay": 33
+    },
+    "trigger_clarity": {
+      "verbal_scenario_or_retro": {
+        "n": 2012,
+        "pct": 56.56
+      },
+      "vague_reaction_or_no_price": {
+        "n": 576,
+        "pct": 16.19
+      },
+      "explicit_price_and_rule": {
+        "n": 969,
+        "pct": 27.24
+      }
+    },
+    "grades": {
+      "A": {
+        "n": 2,
+        "pct": 0.06
+      },
+      "B1": {
+        "n": 87,
+        "pct": 2.45
+      },
+      "B2": {
+        "n": 864,
+        "pct": 24.29
+      },
+      "C": {
+        "n": 1016,
+        "pct": 28.56
+      },
+      "D": {
+        "n": 1588,
+        "pct": 44.64
+      }
+    }
+  },
+  "video_two_scenarios_all": {
+    "n_videos": 762,
+    "v_type": {
+      "single_long": {
+        "n": 199,
+        "pct": 26.12
+      },
+      "single_short": {
+        "n": 71,
+        "pct": 9.32
+      },
+      "two_scenarios": {
+        "n": 483,
+        "pct": 63.39
+      },
+      "no_directional": {
+        "n": 9,
+        "pct": 1.18
+      }
+    },
+    "two_scenarios_n": 483,
+    "branch_class_within_two": {
+      "valid_conditional_branch": {
+        "n": 165,
+        "pct": 34.16
+      },
+      "mixed_branch_with_hedge": {
+        "n": 8,
+        "pct": 1.66
+      },
+      "partial_branch": {
+        "n": 182,
+        "pct": 37.68
+      },
+      "vague_both_sides": {
+        "n": 128,
+        "pct": 26.5
+      }
+    }
+  },
+  "family_profiles": {
+    "F10_post_sweep_followthrough": {
+      "name": "已完成跌破收回之后的后续预期（先测上方再…，方向不一）",
+      "n_dedup": 34,
+      "n_ab_exec": 5,
+      "top_stated_tfs": [
+        [
+          "1H",
+          15
+        ],
+        [
+          "1D",
+          13
+        ],
+        [
+          "4H",
+          4
+        ],
+        [
+          "小级别",
+          1
+        ],
+        [
+          "15m",
+          1
+        ]
+      ],
+      "top_trigger_kinds": [
+        [
+          "scenario",
+          14
+        ],
+        [
+          "state",
+          5
+        ],
+        [
+          "already_swept_reclaimed",
+          3
+        ],
+        [
+          "reach_level",
+          3
+        ],
+        [
+          "target_only",
+          2
+        ]
+      ],
+      "num_stop_n": 0,
+      "num_target_n": 14,
+      "examples": [
+        {
+          "chrono_id": "TB-529",
+          "plan_id": "tl_4Mxn0MBs-P2",
+          "published_at_utc": "2026-01-27T19:34:55Z",
+          "grade": "B2",
+          "direction": "short_bias",
+          "stated_tf": "1H",
+          "trigger_price": "87200.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "01:10",
+          "original_quote": "那麼如果說這一帶能夠撐住我會覺得還行那麼本周就稍微反彈一下那麼反彈到上面去了之後我依然是認為這可能是比較好做空的機會尤其是這邊是有一個比較大的缺口",
+          "trigger_text": "那麼如果說這一帶能夠撐住我會覺得還行那麼本周就稍微反彈一下",
+          "screenshot": "raw/keyframes/2026/TB-529_2026-01-27_tl_4Mxn0MBs/58.jpg"
+        },
+        {
+          "chrono_id": "TB-584",
+          "plan_id": "UkJjdbSrOrE-P1",
+          "published_at_utc": "2026-04-15T18:41:08Z",
+          "grade": "B1",
+          "direction": "long_bias",
+          "stated_tf": "1D",
+          "trigger_price": "76054.0",
+          "stop_price_raw": "",
+          "target_price_raw": 76054,
+          "timestamp_hms": "01:20",
+          "original_quote": "所以說既然是來到這裡了就和前面高點就一步之遙我個人是認為它繼續往上面走一點點然後突破一下可能會更好",
+          "trigger_text": "所以说既然是来到这里了就和前面高点就一步之遥",
+          "screenshot": "raw/keyframes/2026/TB-584_2026-04-15_UkJjdbSrOrE/26.jpg"
+        },
+        {
+          "chrono_id": "TB-592",
+          "plan_id": "AdPaJApYiB8-P3",
+          "published_at_utc": "2026-04-27T18:35:44Z",
+          "grade": "B1",
+          "direction": "long_bias",
+          "stated_tf": "4H",
+          "trigger_price": "76870.0",
+          "stop_price_raw": "",
+          "target_price_raw": 79400,
+          "timestamp_hms": "03:48",
+          "original_quote": "因為如果說在盤前的時間來到下面盤整盤整然後後來給它收回去我將會認為這是一個AMD的形態也就是說盤整假跌破然後收回來到上面作為目標位",
+          "trigger_text": "如果说在盘前的时间来到下面盘整盘整然后后来给它收回去",
+          "screenshot": "raw/keyframes/2026/TB-592_2026-04-27_AdPaJApYiB8/225.jpg"
+        },
+        {
+          "chrono_id": "TB-715",
+          "plan_id": "XqGtGPIMH0Y-P2",
+          "published_at_utc": "2026-10-19T18:14:14Z",
+          "grade": "B1",
+          "direction": "short_bias",
+          "stated_tf": "1D",
+          "trigger_price": "80093.0",
+          "stop_price_raw": "",
+          "target_price_raw": 82815,
+          "timestamp_hms": "01:55",
+          "original_quote": "我們上個禮拜看到它是把前面的平行的低點出現了跌破然後收了回去那我會認為它有可能會來到這邊測試一下然後再繼續往下跌",
+          "trigger_text": "我们上个礼拜看到，它是把前面的平行的低点出现了跌破，然后收了回去",
+          "screenshot": "raw/keyframes/2026/TB-715_2026-10-19_XqGtGPIMH0Y/112.jpg"
+        }
+      ]
+    },
+    "F1_sweep_reclaim_long": {
+      "name": "跌破收回做多（扫掉前低/平行低下方止损后收回）",
+      "n_dedup": 512,
+      "n_ab_exec": 263,
+      "top_stated_tfs": [
+        [
+          "1H",
+          239
+        ],
+        [
+          "1D",
+          154
+        ],
+        [
+          "4H",
+          39
+        ],
+        [
+          "小级别",
+          26
+        ],
+        [
+          "1W",
+          18
+        ]
+      ],
+      "top_trigger_kinds": [
+        [
+          "sweep_reclaim",
+          363
+        ],
+        [
+          "already_swept_reclaimed",
+          66
+        ],
+        [
+          "state",
+          29
+        ],
+        [
+          "scenario",
+          14
+        ],
+        [
+          "unquant",
+          8
+        ]
+      ],
+      "num_stop_n": 1,
+      "num_target_n": 35,
+      "examples": [
+        {
+          "chrono_id": "TB-003",
+          "plan_id": "S2623ZXKHOw-P8",
+          "published_at_utc": "2024-01-04T06:38:47Z",
+          "grade": "B2",
+          "direction": "long",
+          "stated_tf": "未明确说明",
+          "trigger_price": "40168.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "09:02",
+          "original_quote": "我是覺得它有一個小回調的預期",
+          "trigger_text": "回調之後如果說把這樣一些底部跌破收回我會覺得是一個做多的時機",
+          "screenshot": "raw/keyframes/2024/TB-003_2024-01-04_S2623ZXKHOw/285.jpg"
+        },
+        {
+          "chrono_id": "TB-257",
+          "plan_id": "z4uh3DhCRFc-P1",
+          "published_at_utc": "2025-01-01T15:19:52Z",
+          "grade": "B2",
+          "direction": "long",
+          "stated_tf": "1D",
+          "trigger_price": "92230.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "01:15",
+          "original_quote": "我們嘗試做多看看",
+          "trigger_text": "那麼如果說這一帶失敗的話，我們留意下面這一帶，但目前來說仍然是有成功的可能性",
+          "screenshot": "raw/keyframes/2025/TB-257_2025-01-01_z4uh3DhCRFc/8.jpg"
+        },
+        {
+          "chrono_id": "TB-516",
+          "plan_id": "-kIJ_YiEPhk-P2",
+          "published_at_utc": "2026-01-08T19:39:16Z",
+          "grade": "B1",
+          "direction": "long_bias",
+          "stated_tf": "1H",
+          "trigger_price": "90555.0",
+          "stop_price_raw": "",
+          "target_price_raw": 94560,
+          "timestamp_hms": "02:54",
+          "original_quote": "那麼就目前來說如果說這一帶它能夠撐住的話這個小級別的AMD形態有可能會把價格帶到這樣一個位置來",
+          "trigger_text": "目前來說只要是這一帶不跌破",
+          "screenshot": "raw/keyframes/2026/TB-516_2026-01-08_-kIJ_YiEPhk/127.jpg"
+        },
+        {
+          "chrono_id": "TB-004",
+          "plan_id": "gKqo_Ek9F0E-P10",
+          "published_at_utc": "2024-01-05T10:39:40Z",
+          "grade": "B2",
+          "direction": "long_small",
+          "stated_tf": "1H",
+          "trigger_price": "42677.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "07:49",
+          "original_quote": "如果說它往下面來",
+          "trigger_text": "那麼留意前面這樣一個低點因為它是急跌的低點這種k線有可能回補如果說來到這邊跌破收回這是一個做短多的時機",
+          "screenshot": "raw/keyframes/2024/TB-004_2024-01-05_gKqo_Ek9F0E/465.jpg"
+        }
+      ]
+    },
+    "F2_support_pullback_long": {
+      "name": "回踩支撑/缺口/斐波那契后看强势做多",
+      "n_dedup": 373,
+      "n_ab_exec": 122,
+      "top_stated_tfs": [
+        [
+          "1D",
+          140
+        ],
+        [
+          "1H",
+          126
+        ],
+        [
+          "4H",
+          35
+        ],
+        [
+          "小级别",
+          27
+        ],
+        [
+          "15m",
+          20
+        ]
+      ],
+      "top_trigger_kinds": [
+        [
+          "pullback_to_level",
+          103
+        ],
+        [
+          "state",
+          74
+        ],
+        [
+          "scenario",
+          55
+        ],
+        [
+          "hold",
+          22
+        ],
+        [
+          "touch_hold_long",
+          18
+        ]
+      ],
+      "num_stop_n": 2,
+      "num_target_n": 29,
+      "examples": [
+        {
+          "chrono_id": "TB-018",
+          "plan_id": "wH3Z0JUpsZU-P6",
+          "published_at_utc": "2024-01-25T14:49:22Z",
+          "grade": "B2",
+          "direction": "long",
+          "stated_tf": "1H",
+          "trigger_price": "40168.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "06:24",
+          "original_quote": "好不好這個就是合約和現貨的一個分析給大家看",
+          "trigger_text": "而是直接往上面站回去有一根比較大的一小時級別k線甚至留一些空缺任何時候回踩都是考慮做多的時機",
+          "screenshot": "raw/keyframes/2024/TB-018_2024-01-25_wH3Z0JUpsZU/18.jpg"
+        },
+        {
+          "chrono_id": "TB-262",
+          "plan_id": "-N-dPCUcEKc-P5",
+          "published_at_utc": "2025-01-08T15:58:43Z",
+          "grade": "B2",
+          "direction": "long",
+          "stated_tf": "1H",
+          "trigger_price": "100000.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "03:32",
+          "original_quote": "我會認為這一帶會成為非常堅實的基礎，任何時候回踩測試都可以考慮去做多",
+          "trigger_text": "如果來到這邊是直接漲上去的，重新站到了10萬以上，我會認為這一帶會成為非常堅實的基礎，任何時候回踩測試都可以考慮去做多",
+          "screenshot": "raw/keyframes/2025/TB-262_2025-01-08_-N-dPCUcEKc/225.jpg"
+        },
+        {
+          "chrono_id": "TB-513",
+          "plan_id": "I_HlGSnF01I-P6",
+          "published_at_utc": "2026-01-05T21:22:44Z",
+          "grade": "B1",
+          "direction": "long_bias",
+          "stated_tf": "1D",
+          "trigger_price": "90590.0",
+          "stop_price_raw": "",
+          "target_price_raw": 96777,
+          "timestamp_hms": "06:20",
+          "original_quote": "那麼任何時候如果說有回踩的話我也會認為它有可能會得到支撐然後繼續往上來測試至少第一個目標位是前面的這一帶",
+          "trigger_text": "那麼任何時候如果說有回踩的話我也會認為它有可能會得到支撐",
+          "screenshot": "raw/keyframes/2026/TB-513_2026-01-05_I_HlGSnF01I/356.jpg"
+        },
+        {
+          "chrono_id": "TB-019",
+          "plan_id": "iNFRHrKW_fQ-P4",
+          "published_at_utc": "2024-01-26T14:52:56Z",
+          "grade": "B2",
+          "direction": "long",
+          "stated_tf": "小级别",
+          "trigger_price": "40565.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "06:16",
+          "original_quote": "我會覺得如果說回踩甚至如果說在這邊盤整比較久",
+          "trigger_text": "這一帶在我看來都是一個可以嘗試去做多的區間跌破了就止損非常的清晰",
+          "screenshot": "raw/keyframes/2024/TB-019_2024-01-26_iNFRHrKW_fQ/359.jpg"
+        }
+      ]
+    },
+    "F3_reclaim_level_long": {
+      "name": "重新站回跌破的关键位才做多",
+      "n_dedup": 104,
+      "n_ab_exec": 76,
+      "top_stated_tfs": [
+        [
+          "1D",
+          42
+        ],
+        [
+          "1H",
+          38
+        ],
+        [
+          "4H",
+          9
+        ],
+        [
+          "1W",
+          5
+        ],
+        [
+          "15m/1H",
+          2
+        ]
+      ],
+      "top_trigger_kinds": [
+        [
+          "reclaim_above",
+          29
+        ],
+        [
+          "reclaim",
+          27
+        ],
+        [
+          "close_above",
+          19
+        ],
+        [
+          "scenario",
+          7
+        ],
+        [
+          "state",
+          7
+        ]
+      ],
+      "num_stop_n": 0,
+      "num_target_n": 12,
+      "examples": [
+        {
+          "chrono_id": "TB-016",
+          "plan_id": "XhGeptDs8jI-P3",
+          "published_at_utc": "2024-01-23T14:56:35Z",
+          "grade": "B2",
+          "direction": "long",
+          "stated_tf": "1D",
+          "trigger_price": "40168.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "02:12",
+          "original_quote": "但是如果做多的話還是最好等到它站回去出現這種強勢的k線",
+          "trigger_text": "那麼也就是說這樣跌破然後有一根大k線然後甚至還有一些空缺任何時候回踩在這個地方建立去做多的倉位",
+          "screenshot": "raw/keyframes/2024/TB-016_2024-01-23_XhGeptDs8jI/105.jpg"
+        },
+        {
+          "chrono_id": "TB-299",
+          "plan_id": "C0hFsk4DuZY-P1",
+          "published_at_utc": "2025-02-28T17:54:18Z",
+          "grade": "B2",
+          "direction": "long",
+          "stated_tf": "1D",
+          "trigger_price": "85150.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "00:46",
+          "original_quote": "如果說最後能夠把日線級別，收到這個上面去，我會說這是一個非常強勢的顯現",
+          "trigger_text": "如果說最後能夠把日線級別，收到這個上面去，我會說這是一個非常強勢的顯現，很有可能這個反攻就開始了",
+          "screenshot": "raw/keyframes/2025/TB-299_2025-02-28_C0hFsk4DuZY/15.jpg"
+        },
+        {
+          "chrono_id": "TB-527",
+          "plan_id": "LQSjldjhiqw-P2",
+          "published_at_utc": "2026-01-23T19:13:28Z",
+          "grade": "B2",
+          "direction": "long",
+          "stated_tf": "4H",
+          "trigger_price": "89200.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "01:10",
+          "original_quote": "然後後來站上去測試測試一直都沒有跌下來好像這一帶確實有一種收回去的感覺而且你可以看到這邊也創出了高點對不對",
+          "trigger_text": "然後後來站上去測試測試一直都沒有跌下來好像這一帶確實有一種收回去的感覺",
+          "screenshot": "raw/keyframes/2026/TB-527_2026-01-23_LQSjldjhiqw/64.jpg"
+        },
+        {
+          "chrono_id": "TB-017",
+          "plan_id": "HgJOtGbZaDI-P1",
+          "published_at_utc": "2024-01-24T14:42:48Z",
+          "grade": "B1",
+          "direction": "long_bias",
+          "stated_tf": "1D",
+          "trigger_price": "40168.0",
+          "stop_price_raw": "",
+          "target_price_raw": 44000,
+          "timestamp_hms": "00:58",
+          "original_quote": "第一個目標位就是前面這個高點就是44000左右",
+          "trigger_text": "只要是站回這樣一個區間內我都覺得下面是一個空頭的陷阱它可能會利用這樣的一些空頭燃料帶它到更高的地方去",
+          "screenshot": "raw/keyframes/2024/TB-017_2024-01-24_HgJOtGbZaDI/25.jpg"
+        }
+      ]
+    },
+    "F4_resistance_short": {
+      "name": "阻力/区间上沿/前高/斐波那契受阻做空或止盈",
+      "n_dedup": 590,
+      "n_ab_exec": 282,
+      "top_stated_tfs": [
+        [
+          "1D",
+          224
+        ],
+        [
+          "1H",
+          223
+        ],
+        [
+          "4H",
+          51
+        ],
+        [
+          "小级别",
+          35
+        ],
+        [
+          "1W",
+          21
+        ]
+      ],
+      "top_trigger_kinds": [
+        [
+          "sweep_reject",
+          267
+        ],
+        [
+          "rebound_to_level",
+          80
+        ],
+        [
+          "scenario",
+          50
+        ],
+        [
+          "state",
+          45
+        ],
+        [
+          "reach_level",
+          44
+        ]
+      ],
+      "num_stop_n": 1,
+      "num_target_n": 42,
+      "examples": [
+        {
+          "chrono_id": "TB-003",
+          "plan_id": "S2623ZXKHOw-P4",
+          "published_at_utc": "2024-01-04T06:38:47Z",
+          "grade": "B2",
+          "direction": "short",
+          "stated_tf": "小级别",
+          "trigger_price": "44774.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "05:36",
+          "original_quote": "也就是44774 bybit usdt貨幣對也就是上方M的頸線",
+          "trigger_text": "所以說我會覺得這樣的一個區間也就是這樣一個三角形的上邊緣以及m頸線這樣的一個區間可能你要去找更小級別的頹勢去做空看看重新站到這個地方的poc的上面那就考慮止損離場",
+          "screenshot": "raw/keyframes/2024/TB-003_2024-01-04_S2623ZXKHOw/315.jpg"
+        },
+        {
+          "chrono_id": "TB-258",
+          "plan_id": "eW4OIk3KVhc-P3",
+          "published_at_utc": "2025-01-02T16:32:08Z",
+          "grade": "B2",
+          "direction": "short",
+          "stated_tf": "4H",
+          "trigger_price": "99480.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "02:08",
+          "original_quote": "如果說是來到這邊，把前高突破流動性拿到，來補，這樣的一個空缺，我個人是覺得小級別如果你出現頹勢的話，甚至可以考慮做一個短空去對沖一下",
+          "trigger_text": "如果說突破了，然後又重新跌回來，這個地方做一個止盈是沒有什麼問題的",
+          "screenshot": "raw/keyframes/2025/TB-258_2025-01-02_eW4OIk3KVhc/102.jpg"
+        },
+        {
+          "chrono_id": "TB-513",
+          "plan_id": "I_HlGSnF01I-P2",
+          "published_at_utc": "2026-01-05T21:22:44Z",
+          "grade": "B2",
+          "direction": "short",
+          "stated_tf": "1D",
+          "trigger_price": "96777.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "03:19",
+          "original_quote": "如果說來到上面把前面的高點都打掉然後來一個假突破並且測試支撐阻力互換線然後又跌回來我會覺得這個地方就可以嘗試去做空看看",
+          "trigger_text": "如果說來到上面把前面的高點都打掉然後來一個假突破並且測試支撐阻力互換線然後又跌回來",
+          "screenshot": "raw/keyframes/2026/TB-513_2026-01-05_I_HlGSnF01I/179.jpg"
+        },
+        {
+          "chrono_id": "TB-004",
+          "plan_id": "gKqo_Ek9F0E-P8",
+          "published_at_utc": "2024-01-05T10:39:40Z",
+          "grade": "B2",
+          "direction": "short",
+          "stated_tf": "1H",
+          "trigger_price": "45294.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "06:58",
+          "original_quote": "尤其是在M頸線這一帶去做空",
+          "trigger_text": "如果說急速的來插針poc再跌回是一個做空的機會",
+          "screenshot": "raw/keyframes/2024/TB-004_2024-01-05_gKqo_Ek9F0E/396.jpg"
+        }
+      ]
+    },
+    "F5_range_fade": {
+      "name": "盘整区上下边缘高抛低吸",
+      "n_dedup": 18,
+      "n_ab_exec": 3,
+      "top_stated_tfs": [
+        [
+          "1H",
+          8
+        ],
+        [
+          "1D",
+          8
+        ],
+        [
+          "小级别",
+          1
+        ],
+        [
+          "4H",
+          1
+        ]
+      ],
+      "top_trigger_kinds": [
+        [
+          "state",
+          5
+        ],
+        [
+          "range_edges",
+          4
+        ],
+        [
+          "scenario",
+          2
+        ],
+        [
+          "sweep_reclaim",
+          2
+        ],
+        [
+          "touch_reject_short",
+          2
+        ]
+      ],
+      "num_stop_n": 0,
+      "num_target_n": 1,
+      "examples": [
+        {
+          "chrono_id": "TB-507",
+          "plan_id": "nU3A0TTD25k-P2",
+          "published_at_utc": "2025-12-19T19:24:31Z",
+          "grade": "B2",
+          "direction": "short",
+          "stated_tf": "1H",
+          "trigger_price": "89484.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "03:03",
+          "original_quote": "那麼任何時候來到這邊然後又重新跌回來嘗試去做短空然後再繼續往下面跌跌破再收回去做短多",
+          "trigger_text": "那麼任何時候來到這邊然後又重新跌回來嘗試去做短空",
+          "screenshot": "raw/keyframes/2025/TB-507_2025-12-19_nU3A0TTD25k/170.jpg"
+        },
+        {
+          "chrono_id": "TB-561",
+          "plan_id": "SQ8i1FXQ3lk-P4",
+          "published_at_utc": "2026-03-13T18:23:22Z",
+          "grade": "B2",
+          "direction": "short",
+          "stated_tf": "4H",
+          "trigger_price": "74000.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "06:26",
+          "original_quote": "其實這邊是可以嘗試一下的做什麼呢做這種盤整區的高拋和低吸那麼在合約這邊其實止損是比較的窄的",
+          "trigger_text": "那我們來看一看它如果說再繼續往上面漲來到這邊然後做出假突破把平行的高點假突破之後跌回",
+          "screenshot": "raw/keyframes/2026/TB-561_2026-03-13_SQ8i1FXQ3lk/402.jpg"
+        },
+        {
+          "chrono_id": "TB-761",
+          "plan_id": "BvTXZoX9uXk-P2",
+          "published_at_utc": "2026-12-22T20:34:07Z",
+          "grade": "B2",
+          "direction": "short",
+          "stated_tf": "1D",
+          "trigger_price": "51100.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "06:33",
+          "original_quote": "任何時候，情緒有點上來往上衝的時候我們看它能否站得住，如果不能站住，跌回來這個就是盤整區間非常好的高拋低吸的交易",
+          "trigger_text": "情绪上来往上冲到上边缘但站不住、跌回来",
+          "screenshot": "raw/keyframes/2026/TB-761_2026-12-22_BvTXZoX9uXk/209.jpg"
+        }
+      ]
+    },
+    "F6_breakdown_continuation": {
+      "name": "跌破支撑/收回失败后继续下行（方向判断）",
+      "n_dedup": 292,
+      "n_ab_exec": 136,
+      "top_stated_tfs": [
+        [
+          "1D",
+          147
+        ],
+        [
+          "1H",
+          86
+        ],
+        [
+          "4H",
+          20
+        ],
+        [
+          "1W",
+          19
+        ],
+        [
+          "15m",
+          9
+        ]
+      ],
+      "top_trigger_kinds": [
+        [
+          "break_below",
+          84
+        ],
+        [
+          "state",
+          43
+        ],
+        [
+          "close_below",
+          41
+        ],
+        [
+          "scenario",
+          40
+        ],
+        [
+          "no_reclaim",
+          40
+        ]
+      ],
+      "num_stop_n": 0,
+      "num_target_n": 28,
+      "examples": [
+        {
+          "chrono_id": "TB-015",
+          "plan_id": "RSu_Z8rnFSk-P3",
+          "published_at_utc": "2024-01-22T14:40:27Z",
+          "grade": "B2",
+          "direction": "short_bias",
+          "stated_tf": "1D",
+          "trigger_price": "40168.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "03:28",
+          "original_quote": "看它到什麼地方去",
+          "trigger_text": "但如果說那跌到這邊回抽沒有站上去然後直接往下跌我們會說在這個地方假突破前高同時測試0.618這樣的一個空頭倉位我們將會穩穩的繼續持有",
+          "screenshot": "raw/keyframes/2024/TB-015_2024-01-22_RSu_Z8rnFSk/135.jpg"
+        },
+        {
+          "chrono_id": "TB-260",
+          "plan_id": "409RMJD6TJw-P2",
+          "published_at_utc": "2025-01-06T16:58:08Z",
+          "grade": "B2",
+          "direction": "short",
+          "stated_tf": "1D",
+          "trigger_price": "100000.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "01:17",
+          "original_quote": "它又重新跌到10萬以下了，我可能會認為比較的頹勢，否則的話我會繼續不動",
+          "trigger_text": "但如果說很短期，也就是說在今天或者說幾個小時左右，它又重新跌到10萬以下了，我可能會認為比較的頹勢，否則的話我會繼續不動",
+          "screenshot": "raw/keyframes/2025/TB-260_2025-01-06_409RMJD6TJw/105.jpg"
+        },
+        {
+          "chrono_id": "TB-514",
+          "plan_id": "LcX3kFd4kAY-P5",
+          "published_at_utc": "2026-01-06T19:23:16Z",
+          "grade": "B2",
+          "direction": "short",
+          "stated_tf": "1H",
+          "trigger_price": "94560.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "02:47",
+          "original_quote": "但如果說前面的這一帶的高點給它跌破了然後跌回到這樣一個位置我會認為任何時候在下跌的過程中只要是守住這條線沒有站回來我都認為你可以嘗試去做空止損就放在這個上面",
+          "trigger_text": "但如果說前面的這一帶的高點給它跌破了然後跌回到這樣一個位置……只要是守住這條線沒有站回來",
+          "screenshot": "raw/keyframes/2026/TB-514_2026-01-06_LcX3kFd4kAY/165.jpg"
+        },
+        {
+          "chrono_id": "TB-016",
+          "plan_id": "XhGeptDs8jI-P2",
+          "published_at_utc": "2024-01-23T14:56:35Z",
+          "grade": "B2",
+          "direction": "short_bias",
+          "stated_tf": "1D",
+          "trigger_price": "40168.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "01:08",
+          "original_quote": "而且今天有一個向上回抽的動作回抽不過然後再繼續下跌這個好像也是蠻頹勢",
+          "trigger_text": "但是如果說跌破了沒有站回去還出現這種測試了一下我會覺得在這個上面開的空頭倉位我會繼續持有",
+          "screenshot": "raw/keyframes/2024/TB-016_2024-01-23_XhGeptDs8jI/67.jpg"
+        }
+      ]
+    },
+    "F7_exit_target_management": {
+      "name": "出场/止盈管理",
+      "n_dedup": 64,
+      "n_ab_exec": 0,
+      "top_stated_tfs": [
+        [
+          "1H",
+          28
+        ],
+        [
+          "1D",
+          26
+        ],
+        [
+          "4H",
+          5
+        ],
+        [
+          "15m",
+          2
+        ],
+        [
+          "5m",
+          1
+        ]
+      ],
+      "top_trigger_kinds": [
+        [
+          "target_only",
+          19
+        ],
+        [
+          "reach_level",
+          13
+        ],
+        [
+          "state",
+          9
+        ],
+        [
+          "unquant",
+          6
+        ],
+        [
+          "scenario",
+          5
+        ]
+      ],
+      "num_stop_n": 1,
+      "num_target_n": 27,
+      "examples": [
+        {
+          "chrono_id": "TB-004",
+          "plan_id": "gKqo_Ek9F0E-P3",
+          "published_at_utc": "2024-01-05T10:39:40Z",
+          "grade": "D",
+          "direction": "take_profit",
+          "stated_tf": "1H",
+          "trigger_price": "44633.0",
+          "stop_price_raw": "",
+          "target_price_raw": 44633,
+          "timestamp_hms": "04:09",
+          "original_quote": "這個時候不要去坐過山車一定要去做一些階段性的止盈並保護性的止損",
+          "trigger_text": "你可以看到它是一個標志性的低點跌破收回這個時候去做一些止盈是完全沒有問題的然後在這個地方設定保護性的止損",
+          "screenshot": "raw/keyframes/2024/TB-004_2024-01-05_gKqo_Ek9F0E/233.jpg"
+        },
+        {
+          "chrono_id": "TB-257",
+          "plan_id": "z4uh3DhCRFc-P4",
+          "published_at_utc": "2025-01-01T15:19:52Z",
+          "grade": "D",
+          "direction": "long",
+          "stated_tf": "4H",
+          "trigger_price": "95700.0",
+          "stop_price_raw": "",
+          "target_price_raw": 95700,
+          "timestamp_hms": "01:40",
+          "original_quote": "所以表明著說這一帶確實是有阻礙",
+          "trigger_text": "我們就覺得有可能來到這個高點附近，做一下階段性的止盈是還不錯的",
+          "screenshot": "raw/keyframes/2025/TB-257_2025-01-01_z4uh3DhCRFc/100.jpg"
+        },
+        {
+          "chrono_id": "TB-515",
+          "plan_id": "IUOlk0OFBlg-P4",
+          "published_at_utc": "2026-01-07T20:19:44Z",
+          "grade": "D",
+          "direction": "take_profit",
+          "stated_tf": "1H",
+          "trigger_price": "90554.0",
+          "stop_price_raw": "",
+          "target_price_raw": 90554,
+          "timestamp_hms": "03:01",
+          "original_quote": "那麼如果說你有在這邊做空的話我會認為來到這個下面反倒是一個考慮階段性止盈的位置",
+          "trigger_text": "那麼如果說你有在這邊做空的話我會認為來到這個下面",
+          "screenshot": "raw/keyframes/2026/TB-515_2026-01-07_IUOlk0OFBlg/183.jpg"
+        },
+        {
+          "chrono_id": "TB-009",
+          "plan_id": "8s17p5_ekJU-P4",
+          "published_at_utc": "2024-01-12T09:13:19Z",
+          "grade": "D",
+          "direction": "take_profit",
+          "stated_tf": "15m",
+          "trigger_price": "45772.0",
+          "stop_price_raw": "",
+          "target_price_raw": 45772,
+          "timestamp_hms": "03:50",
+          "original_quote": "然後你開倉價如果在這個上面可能就有點冒進",
+          "trigger_text": "那位置剛好是在這個地方前面的低點來到這裡測試了一下這個地方是一個第一止盈",
+          "screenshot": "raw/keyframes/2024/TB-009_2024-01-12_8s17p5_ekJU/219.jpg"
+        }
+      ]
+    },
+    "F8_bias_filter_scenario": {
+      "name": "非入场计划：方向偏向、不做的过滤、情景描述",
+      "n_dedup": 1340,
+      "n_ab_exec": 0,
+      "top_stated_tfs": [
+        [
+          "1D",
+          683
+        ],
+        [
+          "1H",
+          315
+        ],
+        [
+          "1W",
+          149
+        ],
+        [
+          "4H",
+          65
+        ],
+        [
+          "小级别",
+          33
+        ]
+      ],
+      "top_trigger_kinds": [
+        [
+          "state",
+          641
+        ],
+        [
+          "scenario",
+          408
+        ],
+        [
+          "divergence",
+          62
+        ],
+        [
+          "scenario_either",
+          61
+        ],
+        [
+          "volume",
+          48
+        ]
+      ],
+      "num_stop_n": 0,
+      "num_target_n": 114,
+      "examples": [
+        {
+          "chrono_id": "TB-001",
+          "plan_id": "W6SKSWgvrXs-P3",
+          "published_at_utc": "2024-01-02T06:11:10Z",
+          "grade": "D",
+          "direction": "long_bias",
+          "stated_tf": "1D",
+          "trigger_price": "",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "03:03",
+          "original_quote": "並沒有跌破也沒有走壞",
+          "trigger_text": "它有沒有來測試呢其實並沒有，還差那麼一點點但是它確實測試了這樣的一個三角盤整的下邊緣",
+          "screenshot": "raw/keyframes/2024/TB-001_2024-01-02_W6SKSWgvrXs/99.jpg"
+        },
+        {
+          "chrono_id": "TB-257",
+          "plan_id": "z4uh3DhCRFc-P2",
+          "published_at_utc": "2025-01-01T15:19:52Z",
+          "grade": "D",
+          "direction": "neutral",
+          "stated_tf": "1D",
+          "trigger_price": "90840.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "01:04",
+          "original_quote": "那麼如果說這一帶失敗的話，我們留意下面這一帶",
+          "trigger_text": "那麼如果說這一帶失敗的話，我們留意下面這一帶",
+          "screenshot": "raw/keyframes/2025/TB-257_2025-01-01_z4uh3DhCRFc/8.jpg"
+        },
+        {
+          "chrono_id": "TB-513",
+          "plan_id": "I_HlGSnF01I-P1",
+          "published_at_utc": "2026-01-05T21:22:44Z",
+          "grade": "D",
+          "direction": "short_bias",
+          "stated_tf": "1W",
+          "trigger_price": "98125.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "02:20",
+          "original_quote": "也就是說有可能會在這邊受到阻礙這是第一個第二個當然就是這邊的0.618左右",
+          "trigger_text": "反彈到一定的地方可能仍然會受到阻礙",
+          "screenshot": "raw/keyframes/2026/TB-513_2026-01-05_I_HlGSnF01I/126.jpg"
+        },
+        {
+          "chrono_id": "TB-002",
+          "plan_id": "rqbW6eD6trg-P2",
+          "published_at_utc": "2024-01-03T04:32:53Z",
+          "grade": "D",
+          "direction": "long_bias",
+          "stated_tf": "1D",
+          "trigger_price": "",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "02:01",
+          "original_quote": "但是這樣的下跌完全沒有影響到比特幣",
+          "trigger_text": "也就是說如果結合Coinbase出現這樣的信號然後比特幣跌回三角形內這是一個危險的信號",
+          "screenshot": "raw/keyframes/2024/TB-002_2024-01-03_rqbW6eD6trg/55.jpg"
+        }
+      ]
+    },
+    "F9_breakout_continuation_long": {
+      "name": "突破关键位后站稳/不跌回，顺势做多",
+      "n_dedup": 230,
+      "n_ab_exec": 66,
+      "top_stated_tfs": [
+        [
+          "1D",
+          103
+        ],
+        [
+          "1H",
+          64
+        ],
+        [
+          "4H",
+          19
+        ],
+        [
+          "1W",
+          15
+        ],
+        [
+          "15m",
+          10
+        ]
+      ],
+      "top_trigger_kinds": [
+        [
+          "scenario",
+          62
+        ],
+        [
+          "state",
+          45
+        ],
+        [
+          "breakout_hold",
+          43
+        ],
+        [
+          "close_above",
+          37
+        ],
+        [
+          "hold_above",
+          27
+        ]
+      ],
+      "num_stop_n": 0,
+      "num_target_n": 45,
+      "examples": [
+        {
+          "chrono_id": "TB-005",
+          "plan_id": "nL5J0vDoC7A-P6",
+          "published_at_utc": "2024-01-06T09:37:16Z",
+          "grade": "B2",
+          "direction": "long_bias",
+          "stated_tf": "1H",
+          "trigger_price": "44876.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "03:14",
+          "original_quote": "也就是說來到這邊沒有做假突破的情況",
+          "trigger_text": "如果說下次來到這邊突破站穩就是說沒有來到這邊測試之前的poc來打一下然後跌回的這樣一個動作我會覺得它大概率還會創出新高",
+          "screenshot": "raw/keyframes/2024/TB-005_2024-01-06_nL5J0vDoC7A/175.jpg"
+        },
+        {
+          "chrono_id": "TB-261",
+          "plan_id": "Kq8WlMu6UkE-P7",
+          "published_at_utc": "2025-01-07T17:30:03Z",
+          "grade": "B2",
+          "direction": "long",
+          "stated_tf": "4H",
+          "trigger_price": "102741.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "05:33",
+          "original_quote": "對你沒有聽錯，這一帶仍然是可以嘗試杯柄去做多",
+          "trigger_text": "如果說突破的話，你把它視作一個杯柄的突破，是一個做多的機會",
+          "screenshot": "raw/keyframes/2025/TB-261_2025-01-07_Kq8WlMu6UkE/245.jpg"
+        },
+        {
+          "chrono_id": "TB-513",
+          "plan_id": "I_HlGSnF01I-P4",
+          "published_at_utc": "2026-01-05T21:22:44Z",
+          "grade": "B1",
+          "direction": "long_bias",
+          "stated_tf": "1D",
+          "trigger_price": "100670.0",
+          "stop_price_raw": "",
+          "target_price_raw": 108790,
+          "timestamp_hms": "04:22",
+          "original_quote": "如果說來到這邊沒有頹勢的價格行為那麼直接站上去有可能會來測試0.618 0.66而且也是前面這一帶的poc我會認為它有可能在這邊受到阻礙然後再繼續往下走",
+          "trigger_text": "如果說來到這邊沒有頹勢的價格行為那麼直接站上去",
+          "screenshot": "raw/keyframes/2026/TB-513_2026-01-05_I_HlGSnF01I/249.jpg"
+        },
+        {
+          "chrono_id": "TB-006",
+          "plan_id": "pVWvsrZvpx8-P2",
+          "published_at_utc": "2024-01-09T08:38:29Z",
+          "grade": "B2",
+          "direction": "long_bias",
+          "stated_tf": "1W",
+          "trigger_price": "48185.0",
+          "stop_price_raw": "",
+          "target_price_raw": "",
+          "timestamp_hms": "01:46",
+          "original_quote": "我會認為這個上方是有一定的吸引力的",
+          "trigger_text": "但是如果說來到這個上面阻力變成支撐有可能還會上漲",
+          "screenshot": "raw/keyframes/2024/TB-006_2024-01-09_pVWvsrZvpx8/60.jpg"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+ "_note": "playbook_type（细分变体）→ 家族。家族是粗分类，变体保留原名；新变体在后续批次追加到这里。 batch2 新增变体已追加；F9/F10 为 batch2 新出现的家族。",
+ "families": {
+  "F1_sweep_reclaim_long": {
+   "name": "跌破收回做多（扫掉前低/平行低下方止损后收回）",
+   "variants": [
+    "sweep_reclaim_prior_low",
+    "sweep_reclaim_parallel_lows",
+    "final_shakeout_reclaim",
+    "sweep_then_poc_return",
+    "sweep_reclaim_range_low"
+   ]
+  },
+  "F2_support_pullback_long": {
+   "name": "回踩支撑/缺口/斐波那契后看强势做多",
+   "variants": [
+    "prior_low_retest_strength",
+    "two_step_support_strength",
+    "pullback_gap_fib_divergence",
+    "pullback_to_support_continuation",
+    "confluence_support_long",
+    "support_retest_divergence",
+    "pattern_at_level",
+    "breakout_retest_long",
+    "pullback_retest_long",
+    "pullback_to_level",
+    "support_hold_long",
+    "rebound_without_sweep"
+   ]
+  },
+  "F3_reclaim_level_long": {
+   "name": "重新站回跌破的关键位才做多",
+   "variants": [
+    "reclaim_broken_level"
+   ]
+  },
+  "F4_resistance_short": {
+   "name": "阻力/区间上沿/前高/斐波那契受阻做空或止盈",
+   "variants": [
+    "range_high_reject_or_takeprofit",
+    "sweep_reject_range_high",
+    "resistance_reject_after_weakness",
+    "fib_resistance_short",
+    "prior_high_reject_short",
+    "sweep_reject_prior_high",
+    "pullback_to_gap_short",
+    "rebound_retest_resistance",
+    "breakdown_retest_short"
+   ]
+  },
+  "F5_range_fade": {
+   "name": "盘整区上下边缘高抛低吸",
+   "variants": [
+    "range_edge_fade"
+   ]
+  },
+  "F6_breakdown_continuation": {
+   "name": "跌破支撑/收回失败后继续下行（方向判断）",
+   "variants": [
+    "breakdown_continuation",
+    "breakout_retest_fail_short"
+   ]
+  },
+  "F7_exit_target_management": {
+   "name": "出场/止盈管理",
+   "variants": [
+    "target_takeprofit_at_support",
+    "exit_on_engulf_of_strength_candle"
+   ]
+  },
+  "F8_bias_filter_scenario": {
+   "name": "非入场计划：方向偏向、不做的过滤、情景描述",
+   "variants": [
+    "volume_dominance_bias",
+    "orderflow_divergence",
+    "no_trade_filter",
+    "scenario_only",
+    "scenario_short_medium"
+   ]
+  },
+  "F9_breakout_continuation_long": {
+   "name": "突破关键位后站稳/不跌回，顺势做多",
+   "variants": [
+    "breakout_continuation",
+    "breakout_hold_continuation"
+   ]
+  },
+  "F10_post_sweep_followthrough": {
+   "name": "已完成跌破收回之后的后续预期（先测上方再…，方向不一）",
+   "variants": [
+    "sweep_then_target_parallel_high",
+    "sweep_then_test_then_down"
+   ]
+  }
+ }
+}

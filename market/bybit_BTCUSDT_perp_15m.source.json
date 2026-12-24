@@ -1,0 +1,16 @@
+{
+  "count": 105312,
+  "first": "2023-12-23T00:00:00Z",
+  "last": "2026-12-23T23:45:00Z",
+  "strictly_ascending": true,
+  "duplicates": 0,
+  "missing_intervals": 0,
+  "missing_list": [],
+  "ohlc_bad": 0,
+  "edge_notes": [],
+  "expected_count": 105312,
+  "source": "https://api.bybit.com/v5/market/kline?category=linear&symbol=BTCUSDT&interval=15",
+  "fetched_at_utc": "2026-12-24T00:41:15Z",
+  "file": "bybit_BTCUSDT_perp_15m.csv",
+  "bytes": 9406477
+}

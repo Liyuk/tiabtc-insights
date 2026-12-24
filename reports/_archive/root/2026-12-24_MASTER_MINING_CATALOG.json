@@ -1,0 +1,513 @@
+{
+  "title": "全量挖掘成果总图谱",
+  "generated_date": "2026-12-24",
+  "purpose": "供其他下游项目做参考、特征提炼与再训练。证真、条件成立、证伪避坑、样本不足按同一标准标注。",
+  "read_only_note": "只新增本 JSON 与同名 Markdown；dataset/、index/、market/、raw/ 与既有报告均未改动。",
+  "number_source_note": "全部指标从 reports/ 下实际存在的 Markdown / JSON / JSONL / CSV 读取核对。不同报告的成本口径与引擎不完全相同，引用时必须带来源路径。",
+  "overview": {
+    "corpus": {
+      "n_videos": 762,
+      "videos_by_year": {"2024": 256, "2025": 256, "2026": 250},
+      "range_utc": ["2024-01-02T06:11:10Z", "2026-12-22T22:44:01Z"],
+      "range_pt": ["2024-01-01", "2026-12-22"],
+      "transcript_chars_total": 1768826,
+      "duration_median_sec": 404.0,
+      "duration_mean_sec": 432.88,
+      "missing_transcripts": 0,
+      "plans_raw": 3653,
+      "plans_dedup_representative": 3557,
+      "plans_rep_clean": 3554,
+      "records_full": 145,
+      "records_full_range": ["TB-618", "TB-762"],
+      "records_meta_only": 617,
+      "records_meta_only_range": ["TB-001", "TB-617"],
+      "stop_price_disclosed": 5,
+      "target_price_disclosed": 377,
+      "dup_setup_id_after_dedup": 52,
+      "empty_frames": 4,
+      "hard_direction_family_conflicts": 17,
+      "source": "reports/profile/2026-12-24_corpus_3y_summary.json"
+    },
+    "family_dedup_counts": {
+      "F1（跌破收回做多）": 512,
+      "F2（回踩支撑做多）": 373,
+      "F3（站回关键位做多）": 104,
+      "F4（阻力受阻做空）": 590,
+      "F5（区间高抛低吸）": 18,
+      "F6（跌破延续做空）": 292,
+      "F7（出场/止盈管理）": 64,
+      "F8（宏观偏向与不做过滤）": 1340,
+      "F9（突破顺势做多）": 230,
+      "F10（扫低收回后的后续预期）": 34
+    },
+    "family_clean_counts": {
+      "F1（跌破收回做多）": 519,
+      "F2（回踩支撑做多）": 376,
+      "F3（站回关键位做多）": 106,
+      "F4（阻力受阻做空）": 607,
+      "F5（区间高抛低吸）": 20,
+      "F6（跌破延续做空）": 301,
+      "F7（出场/止盈管理）": 69,
+      "F8（宏观偏向与不做过滤）": 1390,
+      "F9（突破顺势做多）": 231,
+      "F10（扫低收回后的后续预期）": 34,
+      "source": "reports/profile/2026-12-24_trade_plans_cleaned_v1.jsonl"
+    },
+    "research_window": {
+      "is": "2024-2025",
+      "oos": "2026",
+      "market": "Bybit BTCUSDT perp 15m resampled to 15m/1H/4H/1D",
+      "cost_early": "VIP0 Maker 0.02% / Taker 0.055% + slippage 0.03%",
+      "cost_later": "early cost plus 0.01%/8h funding, long pays short receives",
+      "same_bar_conflict": "SL_first",
+      "exogenous_indicators": "none"
+    },
+    "inventory_counts": {
+      "markdown_reports": 22,
+      "json_files": 20,
+      "jsonl_files": 4,
+      "csv_files": 3,
+      "tier1_entries": 9,
+      "tier2_entries": 20,
+      "tier3_entries": 28,
+      "tier4_entries": 22,
+      "total_entries": 79
+    },
+    "markdown_reports": [
+      "reports/profile/2026-12-22_tiabtc_relation_forge_report.md",
+      "reports/profile/2026-12-24_corpus_3y_profile_and_audit.md",
+      "reports/profile/2026-12-24_clean_and_macro_enrichment_report.md",
+      "reports/profile/2026-12-24_grok_missing_macro_prompt.md",
+      "reports/distillation/tiabtc_3y_native_strategies_and_plans.md",
+      "reports/distillation/2026-12-24_timing_level_distillation.md",
+      "reports/distillation/2026-12-24_valid_level_and_alpha_gap.md",
+      "reports/distillation/2026-12-24_f8_mtf_semantics.md",
+      "reports/distillation/2026-12-24_charting_style_and_level_engine_spec.md",
+      "reports/distillation/2026-12-24_final_04_human_guided_playbook_and_backtest.md",
+      "reports/backtests/tiabtc_3y_bybit_perp_4tf_backtest.md",
+      "reports/backtests/2026-12-24_realism_oos_exit_backtest.md",
+      "reports/backtests/2026-12-24_final_01_distilled_strategy_backtest.md",
+      "reports/backtests/2026-12-24_final_02_follow_tiabtc_backtest.md",
+      "reports/experiments/2026-12-24_strategy_vs_human_attribution.md",
+      "reports/experiments/2026-12-24_final_03_human_alpha_attribution.md",
+      "reports/experiments/2026-12-24_deep_engine_alpha_mining.md",
+      "reports/experiments/2026-12-24_microstructure_mfe_mae.md",
+      "reports/experiments/2026-12-24_spot_perp_basis_and_volume_alpha.md",
+      "reports/experiments/2026-12-24_sequence_conviction_and_video_free_rules.md",
+      "reports/experiments/2026-12-24_omitted_families_f2_f3_f6_f9.md",
+      "reports/experiments/2026-12-24_f7_f10_and_sar_mining.md"
+    ]
+  },
+  "family_final_verdicts": [
+    {
+      "family": "F1（跌破收回做多）",
+      "verdict": "条件成立",
+      "summary": "博主精确位可独立正期望；纯机械扫位证伪。",
+      "key_metrics": "早期四周期 15m +0.124R n=171；1H +0.133R n=168；4H +0.080R n=159；1D +0.214R n=159。安慰剂机械轨 10/10 负期望。",
+      "source": "reports/backtests/tiabtc_3y_bybit_perp_4tf_backtest.md"
+    },
+    {
+      "family": "F2（回踩支撑做多）",
+      "verdict": "整体证伪",
+      "summary": "Maker 优于 Taker，但净期望仍为负。",
+      "key_metrics": "15m Maker -0.071R n=118，IS -0.051 / OOS -0.124；叠加 F8（宏观偏向与不做过滤）后 15m -0.073R n=42。",
+      "source": "reports/experiments/2026-12-24_omitted_families_f2_f3_f6_f9.md"
+    },
+    {
+      "family": "F3（站回关键位做多）",
+      "verdict": "整体不成立 / IS-OOS 分裂",
+      "summary": "早期四周期全负；后续无过滤部分周期全样本转正，但 OOS 全面转负。",
+      "key_metrics": "早期 15m -0.234R。遗漏家族 15m fixed_2R -0.007R n=57，OOS -0.734R n=10；1H +0.048R n=59，OOS -0.482R n=11。",
+      "source": "reports/backtests/tiabtc_3y_bybit_perp_4tf_backtest.md; reports/experiments/2026-12-24_omitted_families_f2_f3_f6_f9.md"
+    },
+    {
+      "family": "F4（阻力受阻做空）",
+      "verdict": "条件成立",
+      "summary": "无过滤多数周期负；F8（宏观偏向与不做过滤）过滤后转正。子类 sweep_reject_prior_high 证伪。",
+      "key_metrics": "早期无过滤 15m -0.100R、1H -0.157R、1D -0.129R；4H 无过滤 +0.064R。sweep_reject_prior_high 15m -0.330R n=57。",
+      "source": "reports/backtests/tiabtc_3y_bybit_perp_4tf_backtest.md; reports/distillation/2026-12-24_valid_level_and_alpha_gap.md"
+    },
+    {
+      "family": "F5（区间高抛低吸）",
+      "verdict": "样本不足",
+      "summary": "去重 18 条，A/B 可执行 3 条。",
+      "key_metrics": "去重 18；A/B 3。",
+      "source": "reports/distillation/tiabtc_3y_native_strategies_and_plans.md"
+    },
+    {
+      "family": "F6（跌破延续做空）",
+      "verdict": "整体证伪",
+      "summary": "原方向负期望；所谓反指高噪音、不稳健。",
+      "key_metrics": "15m fixed_2R -0.282R n=117；1H -0.278R n=108。",
+      "source": "reports/experiments/2026-12-24_omitted_families_f2_f3_f6_f9.md"
+    },
+    {
+      "family": "F7（出场/止盈管理）",
+      "verdict": "强势吞没早退证伪",
+      "summary": "15m 强势吞没早退显著伤害净期望；分批止盈在部分模式有效。",
+      "key_metrics": "15m L3 强势吞没早退 Δ=-0.221R p=0.0080，触发率 78.4%。",
+      "source": "reports/experiments/2026-12-24_f7_f10_and_sar_mining.md"
+    },
+    {
+      "family": "F8（宏观偏向与不做过滤）",
+      "verdict": "条件成立，核心过滤器",
+      "summary": "独立 f8_plan/grok_patch 有效；同视频计划共识会稀释。",
+      "key_metrics": "L3_grok_enriched 15m +0.404R n=81，IS +0.359 / OOS +0.500。plan_consensus 扩容后 4H OOS -0.141R。",
+      "source": "reports/distillation/2026-12-24_final_04_human_guided_playbook_and_backtest.md; reports/profile/2026-12-24_clean_and_macro_enrichment_report.md"
+    },
+    {
+      "family": "F9（突破顺势做多）",
+      "verdict": "整体证伪",
+      "summary": "多数周期负期望；所谓反指高噪音、不稳健。1H 叠加 F8（宏观偏向与不做过滤）后仅有局部口袋。",
+      "key_metrics": "早期 15m -0.319R、1H -0.241R、4H -0.092R、1D -0.384R。遗漏家族 15m fixed_2R -0.240R n=60。1H+F8（宏观偏向与不做过滤）+0.318R n=29，OOS +0.065R。",
+      "source": "reports/backtests/tiabtc_3y_bybit_perp_4tf_backtest.md; reports/experiments/2026-12-24_omitted_families_f2_f3_f6_f9.md"
+    },
+    {
+      "family": "F10（扫低收回后的后续预期）",
+      "verdict": "路径可描述，样本不足",
+      "summary": "两段路径兑现率可描述，但不能外推。",
+      "key_metrics": "14D n=32：一段到位 71.9%，两段完整兑现 62.5%；IS/OOS 各自 n<20。",
+      "source": "reports/experiments/2026-12-24_f7_f10_and_sar_mining.md"
+    }
+  ],
+  "tier1": [
+    {
+      "id": "T1-01",
+      "name": "1H D4 + 现货-永续基差偏移 + 现货放量>1.0",
+      "module": "experiments / 现货-永续基差与放量",
+      "conclusion": "在 1H D4 上，基差 7D 偏移方向对齐且现货相对成交量 >1.0 时，IS 与 OOS 均正。",
+      "metrics": {"n": 39, "exp_net_r": 0.4183, "wr_pct": 53.8, "pf": 1.851, "is_n": 25, "is_exp_net_r": 0.2136, "oos_n": 14, "oos_exp_net_r": 0.7838, "p_pass_vs_fail": 0.063, "p_oos": 0.003},
+      "limitations": "全样本 p=0.0630 未过 0.05；OOS n=14。同一过滤器叠到 L0 / D6 上经常转负。",
+      "sources": ["reports/experiments/2026-12-24_spot_perp_basis_and_volume_alpha.md", "reports/experiments/2026-12-24_spot_perp_basis_alpha.json"]
+    },
+    {
+      "id": "T1-02",
+      "name": "1H D4 + 三因子共振（基差偏移 + 放量 + 现货领涨/领跌）",
+      "module": "experiments / 现货-永续基差与放量",
+      "conclusion": "1H D4 三因子同时对齐时，IS 与 OOS 均正。",
+      "metrics": {"n": 24, "exp_net_r": 0.5011, "wr_pct": 58.3, "pf": 2.154, "is_n": 13, "is_exp_net_r": 0.3007, "oos_n": 11, "oos_exp_net_r": 0.738, "p_pass_vs_fail": 0.0775, "p_oos": 0.009},
+      "limitations": "IS n=13、OOS n=11，均低于 20。全样本 p=0.0775。",
+      "sources": ["reports/experiments/2026-12-24_spot_perp_basis_and_volume_alpha.md", "reports/experiments/2026-12-24_spot_perp_basis_alpha.json"]
+    },
+    {
+      "id": "T1-03",
+      "name": "4H D4 + Maker 回踩中价 / 刺穿<=1.5% / 放量>=1.5x",
+      "module": "experiments / 微观结构与 MFE/MAE",
+      "conclusion": "4H D4 用 Maker 中价回踩 4 根，并限制刺穿深度与放量后，IS 与 OOS 均正。",
+      "metrics": {"n": 22, "exp_net_r": 0.9099, "wr_pct": 68.2, "pf": 3.934, "is_n": 17, "is_exp_net_r": 0.7666, "oos_n": 5, "oos_exp_net_r": 1.3972, "p_vs_base": 0.0055, "fill_rate_pct": 45.8, "n_signals": 48},
+      "limitations": "OOS 仅 5 笔。成交率不足一半。",
+      "sources": ["reports/experiments/2026-12-24_microstructure_mfe_mae.md", "reports/experiments/2026-12-24_microstructure_mfe_mae.json"]
+    },
+    {
+      "id": "T1-04",
+      "name": "4H D4 + Maker 挂关键位 / 刺穿<=1.5% / 放量>=1.5x",
+      "module": "experiments / 微观结构与 MFE/MAE",
+      "conclusion": "4H D4 的 combo_mkr4_p1.5_v1.5 同样 IS/OOS 双正。",
+      "metrics": {"n": 31, "exp_net_r": 0.4202, "wr_pct": 51.6, "pf": 1.847, "is_n": 23, "is_exp_net_r": 0.376, "oos_n": 8, "oos_exp_net_r": 0.5475, "p_vs_base": 0.1329},
+      "limitations": "OOS n=8；相对基线 p 未过 0.05。",
+      "sources": ["reports/experiments/2026-12-24_microstructure_mfe_mae.json"]
+    },
+    {
+      "id": "T1-05",
+      "name": "4H D4 + Maker 中价回踩 4 根",
+      "module": "experiments / 微观结构与 MFE/MAE",
+      "conclusion": "不加刺穿/放量过滤时，4H D4 maker_mid_4b 仍保持 IS/OOS 双正。",
+      "metrics": {"n": 52, "exp_net_r": 0.3432, "wr_pct": 48.1, "pf": 1.681, "is_n": 37, "is_exp_net_r": 0.3545, "oos_n": 15, "oos_exp_net_r": 0.3154, "p_vs_base": 0.1539},
+      "limitations": "OOS n=15；p 未过 0.05。优势主要来自挂单执行，而不是 D4 几何本身。",
+      "sources": ["reports/experiments/2026-12-24_microstructure_mfe_mae.json", "reports/backtests/2026-12-24_final_01_distilled_strategy_backtest.md"]
+    },
+    {
+      "id": "T1-06",
+      "name": "4H D4 + 7D 基差方向对齐",
+      "module": "experiments / 现货-永续基差与放量",
+      "conclusion": "4H D4 仅叠加基差 7D 方向对齐后，IS 与 OOS 均正。",
+      "metrics": {"n": 41, "exp_net_r": 0.3055, "wr_pct": 53.7, "pf": 1.635, "is_n": 27, "is_exp_net_r": 0.4258, "oos_n": 14, "oos_exp_net_r": 0.0737, "p_pass_vs_fail": 0.069, "p_oos": 0.1419},
+      "limitations": "OOS 期望接近零；OOS p 不显著。",
+      "sources": ["reports/experiments/2026-12-24_spot_perp_basis_alpha.json"]
+    },
+    {
+      "id": "T1-07",
+      "name": "15m D6 + Maker 中价回踩 4 根",
+      "module": "experiments / 微观结构与 MFE/MAE",
+      "conclusion": "15m D6 追价基线为负，改为 Maker 中价回踩后 IS 与 OOS 均转正。",
+      "metrics": {"n": 154, "exp_net_r": 0.0669, "wr_pct": 41.6, "pf": 1.11, "is_n": 100, "is_exp_net_r": 0.0874, "oos_n": 54, "oos_exp_net_r": 0.029, "p_vs_base": 0.4873},
+      "limitations": "全样本与 OOS 期望都很薄；p 不显著。",
+      "sources": ["reports/experiments/2026-12-24_microstructure_mfe_mae.md", "reports/experiments/2026-12-24_microstructure_mfe_mae.json"]
+    },
+    {
+      "id": "T1-08",
+      "name": "15m D6 + Maker 中价回踩 / 刺穿<=1.5% / 放量>=1.5x",
+      "module": "experiments / 微观结构与 MFE/MAE",
+      "conclusion": "15m D6 组合挂单过滤后 IS 与 OOS 均正。",
+      "metrics": {"n": 122, "exp_net_r": 0.0918, "wr_pct": 41.8, "pf": 1.154, "is_n": 79, "is_exp_net_r": 0.1336, "oos_n": 43, "oos_exp_net_r": 0.015, "p_vs_base": 0.3803},
+      "limitations": "OOS +0.015R 接近零；p 不显著。",
+      "sources": ["reports/experiments/2026-12-24_microstructure_mfe_mae.md", "reports/experiments/2026-12-24_microstructure_mfe_mae.json"]
+    },
+    {
+      "id": "T1-09",
+      "name": "15m V4a_V1V2：区间压缩脱离 + Top-1 聚焦",
+      "module": "experiments / 序列、确信度与脱离视频规则",
+      "conclusion": "15m 上唯一同时满足 IS/OOS 双正且组合盈利的序列规则是 V4a_V1V2。1H / 4H 同规则为负。",
+      "metrics": {"n": 142, "exp_net_r": 0.046, "wr_pct": 39.4, "pf": 1.072, "is_n": 95, "is_exp_net_r": 0.058, "oos_n": 47, "oos_exp_net_r": 0.023, "portfolio_ret_pct": 9.0, "max_dd_pct": 17.31, "sharpe": 0.35, "short_n": 65, "short_exp_net_r": 0.12, "long_n": 77, "long_exp_net_r": -0.017, "long_oos_exp_net_r": -0.086},
+      "limitations": "期望很薄。多头腿 OOS 为负。V1 / V2 / V3 单独均未正期望。",
+      "sources": ["reports/experiments/2026-12-24_sequence_conviction_and_video_free_rules.md", "reports/experiments/2026-12-24_sequence_conviction_mining.json"]
+    }
+  ],
+  "tier2": [
+    {
+      "id": "T2-01",
+      "name": "L3_grok_enriched",
+      "module": "distillation / 人机协同作战手册",
+      "conclusion": "清洗后 F1（跌破收回做多）+ F4（阻力受阻做空），叠加独立 F8（宏观偏向与不做过滤）与 Grok 精补后，四周期全量与 IS/OOS 均为正。",
+      "metrics": {"tf_15m_n": 81, "tf_15m_exp_net_r": 0.4044, "tf_15m_is": 0.3592, "tf_15m_oos": 0.4999, "tf_15m_portfolio_ret_pct": 29.58, "tf_15m_max_dd_pct": 5.79, "tf_15m_sharpe": 1.08, "tf_1h_n": 80, "tf_1h_exp_net_r": 0.319, "tf_4h_n": 75, "tf_4h_exp_net_r": 0.237, "tf_1d_n": 73, "tf_1d_exp_net_r": 0.207},
+      "limitations": "依赖视频计划与宏观判向。另一引擎口径给出 15m +0.393R n=80。",
+      "sources": ["reports/distillation/2026-12-24_final_04_human_guided_playbook_and_backtest.md", "reports/distillation/2026-12-24_hybrid_playbook_results.json", "reports/experiments/2026-12-24_final_03_human_alpha_attribution.md"]
+    },
+    {
+      "id": "T2-02",
+      "name": "L3_orig：独立非回顾 F8（宏观偏向与不做过滤）",
+      "module": "experiments / 人机 Alpha 归因",
+      "conclusion": "只用原版独立 F8（宏观偏向与不做过滤）时，L3 已在四周期正期望；相对 L0 的总增量在 15m / 1H 显著。",
+      "metrics": {"tf_15m_l3_orig_n": 72, "tf_15m_l3_orig_exp": 0.351, "tf_15m_l3_grok_n": 80, "tf_15m_l3_grok_exp": 0.393, "tf_15m_l3_minus_l0": 0.453, "tf_15m_p": 0.003, "tf_1h_l3_minus_l0": 0.354, "tf_1h_p": 0.033},
+      "limitations": "F8（宏观偏向与不做过滤）相对 L2 的单独增量 p 均不显著。",
+      "sources": ["reports/experiments/2026-12-24_final_03_human_alpha_attribution.md"]
+    },
+    {
+      "id": "T2-03",
+      "name": "TTL<=96h + 触发距离 1%–7%",
+      "module": "experiments / 深挖隐性规则",
+      "conclusion": "在 15m / 1H L3_grok_enriched 上，挂单时效上限 96h 与黄金距离带叠加后，期望与组合指标同时改善。",
+      "metrics": {"tf_15m_n_before": 80, "tf_15m_n_after": 43, "tf_15m_exp_before": 0.393, "tf_15m_exp_after": 0.614, "tf_15m_is": 0.496, "tf_15m_is_n": 31, "tf_15m_oos": 0.918, "tf_15m_oos_n": 12, "tf_1h_n_after": 42, "tf_1h_exp_after": 0.383},
+      "limitations": "OOS n=12。单独 TTL 置换检验不显著（15m <=96h vs >96h p=0.2214）。",
+      "sources": ["reports/experiments/2026-12-24_deep_engine_alpha_mining.md"]
+    },
+    {
+      "id": "T2-04",
+      "name": "模式 B：人工/LLM 判向 + D6 自动选位（锁定 1H）",
+      "module": "distillation / 人机协同作战手册",
+      "conclusion": "丢掉博主具体价位后，仅保留宏观判向并由 D6 在 1H 扫描平行位，IS 与 OOS 双正。15m / 4H 转负。",
+      "metrics": {"tf_1h_n": 59, "tf_1h_exp_net_r": 0.169, "tf_1h_is": 0.161, "tf_1h_oos": 0.188, "tf_1h_oos_n": 19, "tf_15m_exp_net_r": -0.039, "tf_4h_exp_net_r": -0.062},
+      "limitations": "必须锁定 1H。OOS n=19。",
+      "sources": ["reports/distillation/2026-12-24_final_04_human_guided_playbook_and_backtest.md"]
+    },
+    {
+      "id": "T2-05",
+      "name": "模式 C：博主计划 + 剔除负期望子类 + 顺 F8（宏观偏向与不做过滤）",
+      "module": "distillation / 人机协同作战手册",
+      "conclusion": "剔除 F4（阻力受阻做空）单点扫前高空与 structure_tf ∈ {1W, 15m} 后，15m 分批出场是综合稳健性最高的半自动路径。",
+      "metrics": {"tf_15m_n": 67, "tf_15m_exp_net_r": 0.4462, "tf_15m_wr_pct": 70.15, "tf_15m_pf": 2.523, "tf_15m_is": 0.3623, "tf_15m_oos": 0.6178, "tf_15m_portfolio_ret_pct": 30.75, "tf_15m_max_dd_pct": 3.54, "tf_15m_sharpe": 1.52, "tf_1h_n": 66, "tf_1h_exp_net_r": 0.368},
+      "limitations": "仍依赖博主计划。年均约 22 笔。",
+      "sources": ["reports/distillation/2026-12-24_final_04_human_guided_playbook_and_backtest.md", "reports/distillation/2026-12-24_hybrid_playbook_results.json"]
+    },
+    {
+      "id": "T2-06",
+      "name": "模式 C + D6 四因子 A+ 层",
+      "module": "distillation / 人机协同作战手册",
+      "conclusion": "在模式 C 上再叠加 D6 后，15m / 1H 期望显著抬升，但样本极小。",
+      "metrics": {"tf_15m_n": 16, "tf_15m_exp_net_r": 1.104, "tf_15m_is": 0.785, "tf_15m_oos": 1.423, "tf_1h_exp_net_r": 0.927},
+      "limitations": "3 年仅 16 笔，IS/OOS 各 8 笔。",
+      "sources": ["reports/distillation/2026-12-24_final_04_human_guided_playbook_and_backtest.md"]
+    },
+    {
+      "id": "T2-07",
+      "name": "F8（宏观偏向与不做过滤）语义：range_no_trade",
+      "module": "distillation / F8（宏观偏向与不做过滤）多周期语义",
+      "conclusion": "盘整区间与中段不做过滤在 15m / 1H 上相对无该标签样本有显著增益。",
+      "metrics": {"corpus_n": 978, "corpus_pct": 71.8, "non_retro_f8_plans": 1363, "tf_15m_n": 48, "tf_15m_exp": 0.717, "tf_15m_delta": 0.745, "tf_15m_p": 0.04, "tf_1h_n": 47, "tf_1h_exp": 0.55, "tf_1h_p": 0.04},
+      "limitations": "标签可多选。纯价格代理不能替代博主 F8（宏观偏向与不做过滤）。",
+      "sources": ["reports/distillation/2026-12-24_f8_mtf_semantics.md"]
+    },
+    {
+      "id": "T2-08",
+      "name": "F8（宏观偏向与不做过滤）语义：liquidity_magnet",
+      "module": "distillation / F8（宏观偏向与不做过滤）多周期语义",
+      "conclusion": "关键流动性目标/磁吸位标签对应的 L3 交易在四周期均为正期望，但相对无该标签的差值不显著。",
+      "metrics": {"corpus_n": 710, "corpus_pct": 52.1, "tf_15m_n": 47, "tf_15m_exp": 0.553, "tf_15m_delta": 0.214, "tf_15m_p": 0.57, "tf_1h_exp": 0.4, "tf_4h_exp": 0.214, "tf_1d_exp": 0.347},
+      "limitations": "正期望成立，增量显著性不足。",
+      "sources": ["reports/distillation/2026-12-24_f8_mtf_semantics.md"]
+    },
+    {
+      "id": "T2-09",
+      "name": "F8（宏观偏向与不做过滤）语义：trend_structure",
+      "module": "distillation / F8（宏观偏向与不做过滤）多周期语义",
+      "conclusion": "大周期趋势结构是最高频语义，对应交易正期望，但相对无该标签并不显著更好。",
+      "metrics": {"corpus_n": 1032, "corpus_pct": 75.7, "tf_15m_n": 62, "tf_15m_exp": 0.444, "tf_15m_delta": -0.344, "tf_15m_p": 0.55},
+      "limitations": "几乎覆盖大多数计划，区分度弱。",
+      "sources": ["reports/distillation/2026-12-24_f8_mtf_semantics.md"]
+    },
+    {
+      "id": "T2-10",
+      "name": "D6 四因子作为博主计划过滤器",
+      "module": "distillation / 有效关键位",
+      "conclusion": "D6 四条件在博主已选计划上能切出显著增益；放到全市场无视频扫描时不能独立成立。",
+      "metrics": {"pass_n": 76, "pass_exp": 0.416, "fail_n": 211, "fail_exp": 0.016, "delta": 0.4001, "p": 0.032},
+      "limitations": "过滤器不等于无视频选位器。无视频 D6 基线 IS 为负。",
+      "sources": ["reports/distillation/2026-12-24_valid_level_and_alpha_gap.md"]
+    },
+    {
+      "id": "T2-11",
+      "name": "划线颜色富集与看盘动线",
+      "module": "distillation / 划线风格与引擎规范",
+      "conclusion": "彩色水平线相对背景更常落在口播触发价上；灰色线更像网格噪声。",
+      "metrics": {"total_hlines": 143512, "lift_yellow": 2.71, "lift_orange": 2.5, "lift_blue": 1.42, "lift_grey": 0.66, "ocr_tf_button_videos": 436},
+      "limitations": "Lift 是富集描述，不是交易期望。跨视频持久度检验 p 不显著。",
+      "sources": ["reports/distillation/2026-12-24_charting_style_and_level_engine_spec.md"]
+    },
+    {
+      "id": "T2-12",
+      "name": "S/A 级结构位与多结构共振",
+      "module": "distillation / 划线风格与引擎规范",
+      "conclusion": "缺口/FVG、测量目标、斐波那契 0.618/0.66、支撑阻力互换列为 S 级；fib / range_edge / equal_hl 优于 prior_hl。",
+      "metrics": {"fib_exp": 0.747, "range_edge_exp": 0.524, "equal_hl_exp": 0.204, "prior_hl_exp": 0.019, "structure_tf_1d_15m": 0.302, "structure_tf_1w_15m": -0.511, "structure_tf_15m_15m": -0.59},
+      "limitations": "部分 S 级格子 n 很小，例如斐波那契 15m n=13。",
+      "sources": ["reports/distillation/2026-12-24_charting_style_and_level_engine_spec.md", "reports/distillation/2026-12-24_valid_level_and_alpha_gap.md"]
+    },
+    {
+      "id": "T2-13",
+      "name": "话术确信度作为 F4（阻力受阻做空）风控",
+      "module": "experiments / 序列与确信度",
+      "conclusion": "逐字稿低确信时的 F4（阻力受阻做空）显著更差；该信号主要充当做空风控。",
+      "metrics": {"tf_15m_high_n": 16, "tf_15m_high_exp": 0.473, "tf_15m_low_n": 17, "tf_15m_low_exp": -0.698, "tf_15m_p": 0.009, "tf_1h_high_exp": 0.471, "tf_1h_low_exp": -0.832, "tf_1h_p": 0.0035, "tf_4h_p": 0.1114},
+      "limitations": "高低确信格子 n 均小于 20。计划原话命中高确信仅 15 条、低确信 2 条。",
+      "sources": ["reports/experiments/2026-12-24_sequence_conviction_and_video_free_rules.md"]
+    },
+    {
+      "id": "T2-14",
+      "name": "计划聚焦度",
+      "module": "experiments / 序列与确信度",
+      "conclusion": "F4（阻力受阻做空）在 4H 上，单期聚焦 1–2 条优于散乱 ≥5 条；其他家族与周期多数不显著。",
+      "metrics": {"tf_4h_f4_focus_n": 39, "tf_4h_f4_focus_exp": 0.58, "tf_4h_f4_scatter_n": 22, "tf_4h_f4_scatter_exp": -0.246, "tf_4h_p": 0.0325, "tf_15m_p": 0.1464, "tf_1h_p": 0.1434},
+      "limitations": "OOS 分侧 n 常小于 20。不能写成全家族硬过滤。",
+      "sources": ["reports/experiments/2026-12-24_sequence_conviction_and_video_free_rules.md"]
+    },
+    {
+      "id": "T2-15",
+      "name": "F10（扫低收回后的后续预期）两段路径",
+      "module": "experiments / F7（出场/止盈管理）、F10（扫低收回后的后续预期）与 SAR",
+      "conclusion": "扫低收回后先上测目标、再回落的两段路径在 14 日窗内有可描述兑现率。",
+      "metrics": {"n": 32, "d14_first_leg_pct": 71.9, "d14_second_leg_pct": 62.5, "d14_full_pct": 62.5, "subvariant_n": 8, "subvariant_full_pct": 37.5},
+      "limitations": "样本不足。IS/OOS 各自 n<20。只能描述，不能外推。",
+      "sources": ["reports/experiments/2026-12-24_f7_f10_and_sar_mining.md"]
+    },
+    {
+      "id": "T2-16",
+      "name": "F1（跌破收回做多）博主精确位",
+      "module": "backtests / 四周期与安慰剂",
+      "conclusion": "F1（跌破收回做多）的正期望来自博主择时与选位，而不是跌破前低收回这一机械形态本身。",
+      "metrics": {"tf_15m_n": 171, "tf_15m_exp": 0.124, "tf_1h_n": 168, "tf_1h_exp": 0.133, "tf_4h_n": 159, "tf_4h_exp": 0.08, "tf_1d_n": 159, "tf_1d_exp": 0.214, "placebo_exact_15m_exp": 0.283, "placebo_blind_72h_15m_exp": 0.078},
+      "limitations": "早期回测未计资金费率。4H 同规则精确点位在安慰剂表中为 -0.016R n=147。",
+      "sources": ["reports/backtests/tiabtc_3y_bybit_perp_4tf_backtest.md"]
+    },
+    {
+      "id": "T2-17",
+      "name": "口播价优于轴标签单点",
+      "module": "distillation / 有效关键位",
+      "conclusion": "高信度结构区域更多由口播/框定给出；被精确轴标签盯死的单点更容易拥挤。",
+      "metrics": {"spoken_exp": 0.524, "axis_label_exp": -0.096, "axis_near_loss": 0.421, "axis_near_win": 0.268, "p": 0.006},
+      "limitations": "这是选位质量特征，不是独立策略。",
+      "sources": ["reports/distillation/2026-12-24_valid_level_and_alpha_gap.md"]
+    },
+    {
+      "id": "T2-18",
+      "name": "周一窗口仅作标签",
+      "module": "experiments / 深挖隐性规则",
+      "conclusion": "周一发布的 L3 计划期望更高，但跳过周一会摧毁收益。",
+      "metrics": {"n": 23, "wr_pct": 69.6, "exp_net_r": 0.879, "is": 1.12, "is_n": 15, "oos": 0.427, "oos_n": 8, "p_mon_vs_rest": 0.0595},
+      "limitations": "p 未过 0.05；OOS n=8。只作高优先级标签。",
+      "sources": ["reports/experiments/2026-12-24_deep_engine_alpha_mining.md"]
+    },
+    {
+      "id": "T2-19",
+      "name": "F4（阻力受阻做空）有效子类：缺口回抽 / 反弹再测 / 区间上沿扫高拒绝",
+      "module": "distillation / 有效关键位",
+      "conclusion": "F4（阻力受阻做空）内部并不均匀；真正较好的是回抽缺口、反弹再测阻力、区间上沿扫高拒绝。",
+      "metrics": {"pullback_to_gap_short_15m": 0.49, "rebound_retest_resistance_15m": 0.418, "sweep_reject_range_high_1h": 0.311, "sweep_reject_range_high_4h": 0.206},
+      "limitations": "子类样本需回源表核对 n；不能把整个 F4（阻力受阻做空）家族当成同质信号。",
+      "sources": ["reports/distillation/2026-12-24_valid_level_and_alpha_gap.md"]
+    },
+    {
+      "id": "T2-20",
+      "name": "F1（跌破收回做多）+ F4（阻力受阻做空）+ 同视频 F8（宏观偏向与不做过滤）真实性加固",
+      "module": "backtests / 资金费率、IS/OOS、动态出场",
+      "conclusion": "加入资金费率后，同视频 F8（宏观偏向与不做过滤）过滤的 F1（跌破收回做多）+ F4（阻力受阻做空）在四周期组合口径仍为正，且 IS/OOS 双正。",
+      "metrics": {"tf_15m_exp": 0.099, "tf_1h_exp": 0.182, "tf_4h_exp": 0.202, "tf_1d_exp": 0.263, "tf_15m_is": 0.019, "tf_15m_is_n": 47, "tf_15m_oos": 0.333, "tf_15m_oos_n": 16},
+      "limitations": "OOS 各周期 n=16。这是同视频 F8（宏观偏向与不做过滤），后续独立偏向口径更干净。",
+      "sources": ["reports/backtests/2026-12-24_realism_oos_exit_backtest.md"]
+    }
+  ],
+  "tier3": [
+    {"id": "T3-01", "name": "裸机械扫位 L0", "module": "backtests / 蒸馏策略与安慰剂", "conclusion": "不看视频、按 72h 前高前低机械扫位，四周期扣费后为负。", "metrics": {"tf_15m_n": 563, "tf_15m_exp": -0.06, "tf_1h_n": 535, "tf_1h_exp": -0.1, "tf_4h_n": 493, "tf_4h_exp": -0.087, "f1_placebo_mechanical": "10/10 negative"}, "limitations": "15m / 1H 的 L0 在 2026 偶发转正，不能据此翻案。", "sources": ["reports/distillation/2026-12-24_final_04_human_guided_playbook_and_backtest.md", "reports/backtests/tiabtc_3y_bybit_perp_4tf_backtest.md"]},
+    {"id": "T3-02", "name": "无方向保护下叠加现货放量确认", "module": "experiments / 现货-永续基差与放量", "conclusion": "放量/基差过滤只有叠在已有方向结构上才可能成立；叠到 L0 或无保护轨道上经常更差。", "metrics": {"l0_1h_n": 105, "l0_1h_exp": -0.243, "l0_1h_p": 0.0719, "d6_4h_n": 42, "d6_4h_exp": -0.642, "d6_4h_p": 0.007}, "limitations": "不要把 T1-01 的过滤器无条件迁移。", "sources": ["reports/experiments/2026-12-24_spot_perp_basis_and_volume_alpha.md"]},
+    {"id": "T3-03", "name": "F2（回踩支撑做多）整体", "module": "experiments / 遗漏家族", "conclusion": "F2（回踩支撑做多）四周期 Maker 基线为负；叠加 F8（宏观偏向与不做过滤）后 15m 仍为负。", "metrics": {"tf_15m_n": 118, "tf_15m_exp": -0.071, "tf_15m_is": -0.051, "tf_15m_oos": -0.124, "tf_15m_f8_n": 42, "tf_15m_f8_exp": -0.073}, "limitations": "support_hold_long 15m +0.090R n=49 只是相对最好，未构成独立正期望家族。", "sources": ["reports/experiments/2026-12-24_omitted_families_f2_f3_f6_f9.md"]},
+    {"id": "T3-04", "name": "F3（站回关键位做多）整体", "module": "backtests + experiments", "conclusion": "早期四周期全负；后续无过滤虽在部分周期全样本转正，但 OOS 全面转负。", "metrics": {"early_15m_exp": -0.234, "later_15m_n": 57, "later_15m_exp": -0.007, "later_15m_oos": -0.734, "later_15m_oos_n": 10, "later_1h_exp": 0.048, "later_1h_oos": -0.482}, "limitations": "OOS n 均小于 20，但方向一致为负。", "sources": ["reports/backtests/tiabtc_3y_bybit_perp_4tf_backtest.md", "reports/experiments/2026-12-24_omitted_families_f2_f3_f6_f9.md"]},
+    {"id": "T3-05", "name": "F6（跌破延续做空）整体", "module": "experiments / 遗漏家族", "conclusion": "F6（跌破延续做空）15m / 1H 显著为负；4H 全样本微正但 OOS 转负。", "metrics": {"tf_15m_n": 117, "tf_15m_exp": -0.282, "tf_15m_p": 0.016, "tf_1h_n": 108, "tf_1h_exp": -0.278, "tf_1h_p": 0.0215, "tf_4h_exp": 0.031, "tf_4h_oos": -0.104}, "limitations": "叠加 F8（宏观偏向与不做过滤）后样本掉到约 20 附近，且 IS 仍负。", "sources": ["reports/experiments/2026-12-24_omitted_families_f2_f3_f6_f9.md"]},
+    {"id": "T3-06", "name": "F9（突破顺势做多）整体", "module": "backtests + experiments", "conclusion": "F9（突破顺势做多）多数周期为负。1H 叠加 F8（宏观偏向与不做过滤）后出现局部正期望口袋，但家族整体仍不能当主策略。", "metrics": {"early_15m_exp": -0.319, "later_15m_n": 60, "later_15m_exp": -0.24, "later_1h_exp": 0.001, "later_1h_oos": -0.578, "f8_1h_n": 29, "f8_1h_exp": 0.318, "f8_1h_oos": 0.065}, "limitations": "局部口袋样本小，且 15m 叠加 F8（宏观偏向与不做过滤）后仍为 -0.021R n=31。", "sources": ["reports/backtests/tiabtc_3y_bybit_perp_4tf_backtest.md", "reports/experiments/2026-12-24_omitted_families_f2_f3_f6_f9.md"]},
+    {"id": "T3-07", "name": "所谓反指", "module": "experiments / 遗漏家族", "conclusion": "F6（跌破延续做空）/ F9（突破顺势做多）以及 72h 机械突破跌破的反手，均未同时满足稳健反指门槛。", "metrics": {"f6_15m_reverse_exp": 0.073, "f6_15m_reverse_is": -0.231, "f9_15m_reverse_exp": 0.069, "f9_15m_reverse_is": -0.046}, "limitations": "全样本偶发转正不能写成反指策略。", "sources": ["reports/experiments/2026-12-24_omitted_families_f2_f3_f6_f9.md"]},
+    {"id": "T3-08", "name": "F7（出场/止盈管理）强势吞没早退", "module": "experiments / F7（出场/止盈管理）、F10（扫低收回后的后续预期）与 SAR", "conclusion": "15m 上按强势吞没提前离场显著伤害 L3 净期望。", "metrics": {"tf_15m_delta": -0.221, "tf_15m_p": 0.008, "tf_15m_trigger_pct": 78.4, "tf_15m_exp_after": -0.026, "tf_1h_delta": -0.03, "tf_1h_p": 0.6067, "tf_4h_delta": 0.001, "tf_4h_p": 0.963}, "limitations": "1H 出现 IS 变差、OOS 变好的分裂。", "sources": ["reports/experiments/2026-12-24_f7_f10_and_sar_mining.md"]},
+    {"id": "T3-09", "name": "止损反手 SAR", "module": "experiments / F7（出场/止盈管理）、F10（扫低收回后的后续预期）与 SAR", "conclusion": "L3 失败后立刻反手，三周期反手腿期望均为负。", "metrics": {"tf_15m_reverse_exp": -0.133, "tf_15m_combo_delta": -0.065, "tf_15m_p": 0.3208, "tf_1h_reverse_exp": -0.068, "tf_4h_reverse_exp": -0.107}, "limitations": "脱离视频轨个别格子增量微正，但 p 均不显著。", "sources": ["reports/experiments/2026-12-24_f7_f10_and_sar_mining.md"]},
+    {"id": "T3-10", "name": "早段机械时间止损", "module": "experiments / 微观结构与 MFE/MAE", "conclusion": "12h/24h 且未达 0.3R 就离场的机械时间止损，多数情况下不优于原出场。", "metrics": {"l3_15m_early_ts_12h_0.3R_exp": 0.28, "l3_15m_delta": -0.113, "l3_15m_p": 0.5727, "f1_15m_delta": -0.166}, "limitations": "个别 early_ts_12h_0.0R 格子全样本略升，但 p 不显著。", "sources": ["reports/experiments/2026-12-24_microstructure_mfe_mae.md"]},
+    {"id": "T3-11", "name": "跨日重复提及", "module": "experiments / 深挖隐性规则", "conclusion": "7 日内同一结构位重复提及既不是蓄势加分，也不是稳定疲劳信号。", "metrics": {"f1f4_15m_p": 0.6632, "l3_15m_p": 0.2289, "l3_15m_mention2_n": 20, "l3_15m_mention2_exp": 0.015}, "limitations": "IS/OOS 符号会反转。", "sources": ["reports/experiments/2026-12-24_deep_engine_alpha_mining.md"]},
+    {"id": "T3-12", "name": "发布前 72h 波动率压缩", "module": "experiments / 深挖隐性规则", "conclusion": "72h 振幅过滤置换检验不显著，叠到 L3 后 IS 与 OOS 双降。", "metrics": {"vol_ge_4_delta_is": -0.011, "vol_ge_4_delta_oos": -0.184, "vol_4_8_delta_is": -0.073, "vol_4_8_delta_oos": -0.232}, "limitations": "U 型噪声，不能当压缩突破过滤器。", "sources": ["reports/experiments/2026-12-24_deep_engine_alpha_mining.md"]},
+    {"id": "T3-13", "name": "极端基差错位", "module": "experiments / 现货-永续基差与放量", "conclusion": "强基差偏移叠到 L3 上为负。", "metrics": {"tf_15m_n": 25, "tf_15m_exp": -0.208, "tf_15m_delta": -0.588, "tf_15m_p": 0.0595, "tf_15m_oos": -1.087, "tf_15m_oos_n": 2, "tf_1h_exp": -0.17, "tf_4h_exp": -0.307}, "limitations": "OOS n 很小，但方向与温和基差对齐相反。", "sources": ["reports/experiments/2026-12-24_spot_perp_basis_and_volume_alpha.md"]},
+    {"id": "T3-14", "name": "拥挤轴价签单点", "module": "distillation / 有效关键位", "conclusion": "精确轴标签单点更容易出现在亏损交易附近。", "metrics": {"axis_near_loss": 0.421, "axis_near_win": 0.268, "p": 0.006, "axis_label_exp": -0.096}, "limitations": "这是拥挤特征，不是单独开仓信号。", "sources": ["reports/distillation/2026-12-24_valid_level_and_alpha_gap.md"]},
+    {"id": "T3-15", "name": "F4（阻力受阻做空）单点扫前高空", "module": "distillation / 有效关键位", "conclusion": "sweep_reject_prior_high 在 15m / 1H 全面亏损，模式 C 已将其剔除。", "metrics": {"tf_15m_n": 57, "tf_15m_exp": -0.33, "tf_1h_n": 57, "tf_1h_exp": -0.318, "tf_4h_exp": -0.051, "tf_1d_exp": -0.034}, "limitations": "不要与 sweep_reject_range_high 混为一谈。", "sources": ["reports/distillation/2026-12-24_valid_level_and_alpha_gap.md"]},
+    {"id": "T3-16", "name": "POC / VAH / VAL 单用", "module": "distillation / 划线风格与有效关键位", "conclusion": "成交量分布位单独使用为负期望，引擎规范列为 C 级黑名单。", "metrics": {"poc_va_15m_n": 27, "poc_va_15m_exp": -0.4, "chart_poc_15m_exp": -0.221, "chart_poc_1h_exp": -0.081}, "limitations": "两份报告口径不同，数字不完全相同，但方向一致为负。", "sources": ["reports/distillation/2026-12-24_valid_level_and_alpha_gap.md", "reports/distillation/2026-12-24_charting_style_and_level_engine_spec.md"]},
+    {"id": "T3-17", "name": "颈线 / M顶W底 / 头肩 / 杯柄", "module": "distillation / 划线风格", "conclusion": "形态颈线类结构为负期望，且样本很小。", "metrics": {"tf_15m_n": 5, "tf_15m_exp": -0.516, "tf_1h_n": 5, "tf_1h_exp": -0.517, "tf_4h_exp": -0.348, "tf_1d_exp": 0.414}, "limitations": "样本不足，但 15m / 1H 方向为负。", "sources": ["reports/distillation/2026-12-24_charting_style_and_level_engine_spec.md"]},
+    {"id": "T3-18", "name": "F8（宏观偏向与不做过滤）资金费率主观背离", "module": "distillation / F8（宏观偏向与不做过滤）多周期语义", "conclusion": "orderflow_funding_div 对应交易期望弱，4H / 1D 为负，相对无该标签更差。", "metrics": {"tf_15m_n": 29, "tf_15m_exp": 0.125, "tf_15m_delta": -0.611, "tf_15m_p": 0.08, "tf_4h_exp": -0.176, "tf_4h_p": 0.06, "tf_1d_n": 19, "tf_1d_exp": -0.139}, "limitations": "主观费率叙事不能替代价格结构过滤。", "sources": ["reports/distillation/2026-12-24_f8_mtf_semantics.md"]},
+    {"id": "T3-19", "name": "F8（宏观偏向与不做过滤）情绪诱空叙事", "module": "distillation / F8（宏观偏向与不做过滤）多周期语义", "conclusion": "sentiment_trap 在 1H / 4H 为负，4H 相对无该标签显著更差。", "metrics": {"tf_15m_exp": 0.36, "tf_1h_exp": -0.022, "tf_4h_n": 27, "tf_4h_exp": -0.276, "tf_4h_delta": -0.882, "tf_4h_p": 0.02, "tf_1d_exp": 0.235}, "limitations": "情绪故事不稳定，不能当独立过滤器。", "sources": ["reports/distillation/2026-12-24_f8_mtf_semantics.md"]},
+    {"id": "T3-20", "name": "用同视频计划共识代替独立 F8（宏观偏向与不做过滤）", "module": "profile / 清洗与宏观扩充", "conclusion": "plan_consensus 与被过滤计划同源，扩容后稀释原版 L3。", "metrics": {"tf_15m_l3_orig": 0.385, "tf_15m_l3_orig_n": 73, "tf_15m_l3_high_med": 0.236, "tf_15m_l3_high_med_n": 114, "tf_4h_l3_orig": 0.188, "tf_4h_l3_high_med": 0.023, "tf_4h_oos": -0.141, "plan_consensus_n": 188}, "limitations": "轻量偏向 762 条中 plan_consensus 188 条，不能当独立宏观标签。", "sources": ["reports/profile/2026-12-24_clean_and_macro_enrichment_report.md"]},
+    {"id": "T3-21", "name": "无视频 D4 / D5 / D6 / D7 基线", "module": "distillation + backtests", "conclusion": "这些几何规则能解释一部分相对 L0 的改善，但没有一条在追价基线下同时做到 IS 与 OOS 双正。", "metrics": {"d4_15m_exp": -0.004, "d4_15m_is": 0.125, "d4_15m_oos": -0.313, "d4_1h_exp": 0.025, "d4_1h_is": 0.113, "d4_1h_oos": -0.164, "d6_15m_exp": -0.032, "d7_15m_exp": -0.149}, "limitations": "全样本接近零或微正，不能写成脱离视频主策略。有效变体见 Tier 1。", "sources": ["reports/backtests/2026-12-24_final_01_distilled_strategy_backtest.md", "reports/distillation/2026-12-24_valid_level_and_alpha_gap.md"]},
+    {"id": "T3-22", "name": "模式 A 纯客观零视频", "module": "distillation / 人机协同作战手册", "conclusion": "模式 A 样本骤降，15m 偶发正期望，1H / 4H 大多为负，IS/OOS 不稳。", "metrics": {"tf_15m_n": 11, "tf_15m_exp": 0.392, "tf_15m_is": -0.075, "tf_1h_exp": -0.043, "tf_4h_exp": -0.121}, "limitations": "n 普遍小于 20。", "sources": ["reports/distillation/2026-12-24_final_04_human_guided_playbook_and_backtest.md"]},
+    {"id": "T3-23", "name": "模式 B 用于 15m / 4H", "module": "distillation / 人机协同作战手册", "conclusion": "模式 B 只在 1H 成立；15m / 4H 全量为负。", "metrics": {"tf_15m_n": 65, "tf_15m_exp": -0.039, "tf_15m_is": -0.432, "tf_4h_n": 55, "tf_4h_exp": -0.062, "tf_4h_is": -0.159}, "limitations": "15m OOS +0.845R 不能掩盖 IS 深亏。", "sources": ["reports/distillation/2026-12-24_final_04_human_guided_playbook_and_backtest.md"]},
+    {"id": "T3-24", "name": "跳过周一 / 周五", "module": "experiments / 深挖隐性规则", "conclusion": "星期跳过规则摧毁收益或丢掉正期望样本。", "metrics": {"l3_15m_ret_before": 17.1, "l3_15m_ret_after_skip_mon": 4.19, "friday_f1f4_n": 57, "friday_f1f4_exp": 0.247}, "limitations": "周一只能当标签，见 T2-18。", "sources": ["reports/experiments/2026-12-24_deep_engine_alpha_mining.md"]},
+    {"id": "T3-25", "name": "F5（区间高抛低吸）样本不足", "module": "distillation / 原生策略", "conclusion": "F5（区间高抛低吸）去重仅 18 条，A/B 可执行 3 条，无法形成可回测家族。", "metrics": {"dedup_n": 18, "ab_n": 3, "numeric_stop": 0, "numeric_target": 1}, "limitations": "样本不足。", "sources": ["reports/distillation/tiabtc_3y_native_strategies_and_plans.md"]},
+    {"id": "T3-26", "name": "F1（跌破收回做多）高确信反向", "module": "experiments / 序列与确信度", "conclusion": "4H 上 F1（跌破收回做多）高确信反而更差，说明口头高确信不能直接当加分项。", "metrics": {"high_n": 25, "high_exp": -0.541, "low_n": 16, "low_exp": 0.336, "p": 0.0335}, "limitations": "低确信 n=16。该结果与 F4（阻力受阻做空）风控方向相反。", "sources": ["reports/experiments/2026-12-24_sequence_conviction_and_video_free_rules.md"]},
+    {"id": "T3-27", "name": "把划线持久度当成 Alpha", "module": "distillation / 划线风格", "conclusion": "高持久度线相对单期线的期望差在四周期均不显著。", "metrics": {"tf_15m_delta": -0.067, "tf_15m_p": 0.982, "tf_1h_delta": -0.282, "tf_1h_p": 0.6394, "tf_4h_delta": 0.03, "tf_4h_p": 0.8931, "tf_1d_delta": 0.09, "tf_1d_p": 0.9491, "single_period_matched_n": 3}, "limitations": "颜色 Lift 仍可作视觉特征；持久度不能当硬过滤。", "sources": ["reports/distillation/2026-12-24_charting_style_and_level_engine_spec.md"]},
+    {"id": "T3-28", "name": "structure_tf = 1W / 15m", "module": "distillation / 有效关键位", "conclusion": "结构周期落在 1W 或 15m 的计划为负期望，模式 C 已剔除。", "metrics": {"structure_tf_1w_15m_exec": -0.511, "structure_tf_15m_15m_exec": -0.59, "structure_tf_1d_15m_exec": 0.302}, "limitations": "这是结构周期过滤，不是否定 15m 执行周期本身。", "sources": ["reports/distillation/2026-12-24_valid_level_and_alpha_gap.md"]}
+  ],
+  "tier4": [
+    {"id": "T4-01", "path": "reports/profile/2026-12-24_trade_plans_cleaned_v1.jsonl", "scale": "3653 lines", "purpose": "清洗后计划主表；rep_clean=3554，is_tp_only=30。", "quality_notes": "清洗后家族计数与原始去重计数不同。"},
+    {"id": "T4-02", "path": "reports/profile/2026-12-24_video_macro_bias_762.jsonl", "scale": "762 lines", "purpose": "轻量宏观偏向初版。f8_plan 494，records_bias 73，plan_consensus 188，transcript_lexicon 7；needs_llm_review 78。", "quality_notes": "含 plan_consensus，不能直接当独立 F8（宏观偏向与不做过滤）。"},
+    {"id": "T4-03", "path": "reports/profile/2026-12-24_video_macro_bias_762_final.jsonl", "scale": "762 lines", "purpose": "终版宏观偏向。f8_plan 494，plan_consensus 138，grok_patch 78，records_bias 52。high 546 / medium 216。both 111，long 416，short 200，neutral 35。", "quality_notes": "仍残留 138 条 plan_consensus。"},
+    {"id": "T4-04", "path": "reports/profile/grok_macro_bias_patch.jsonl", "scale": "78 lines", "purpose": "补齐 needs_llm_review=True 的 78 条视频宏观偏向。", "quality_notes": "覆盖面有限。"},
+    {"id": "T4-05", "path": "reports/profile/2026-12-24_grok_missing_macro_prompt.md", "scale": "prompt + 78-item queue", "purpose": "复现 Grok 宏观精补的 Prompt 蒸馏模板。", "quality_notes": "流程资产，不是回测结果。"},
+    {"id": "T4-06", "path": "reports/distillation/2026-12-24_strategy_engine_level_spec.json", "scale": "videos 762; ocr_frames 28270; ocr_calib_frames 17712; total_plans 3653; f14_quant_candidates 522", "purpose": "结构位分层、黑名单、看盘顺序的机器可读规范。", "quality_notes": "高持久度线优先与持久度检验 p 不显著并存。"},
+    {"id": "T4-07", "path": "reports/distillation/native_trade_plans_mapped.csv", "scale": "3557 rows", "purpose": "去重代表计划的原话、时间戳、截图路径映射。", "quality_notes": "清洗前去重口径；4 条缺截图。"},
+    {"id": "T4-08", "path": "reports/profile/2026-12-24_corpus_3y_summary.json", "scale": "3y profile and audit summary", "purpose": "语料规模、家族演化、records 完整/残缺切分、计划缺失字段。", "quality_notes": "trigger.level 缺失 2046（56.01%）；his_exit.stop_price 缺失 3648（99.86%）。"},
+    {"id": "T4-09", "path": "reports/profile/2026-12-22_corpus_summary.json; reports/profile/2026-12-22_corpus_video_metrics.json", "scale": "2y 513 baseline", "purpose": "历史对照。", "quality_notes": "已被 3 年 762 条画像覆盖。"},
+    {"id": "T4-10", "path": "reports/backtests/bybit_4tf_strategy_matrix.csv", "scale": "162 rows", "purpose": "早期四周期策略矩阵。", "quality_notes": "未含后续资金费率与 Grok 精补口径。"},
+    {"id": "T4-11", "path": "reports/backtests/bybit_4tf_trades_detail.csv", "scale": "2315 rows", "purpose": "早期四周期逐笔明细。", "quality_notes": "成本口径早于后续报告。"},
+    {"id": "T4-12", "path": "reports/backtests/bybit_4tf_summary.json; reports/backtests/f1_placebo_ablation_results.json", "scale": "early 4tf summary + F1 placebo", "purpose": "复现 F1（跌破收回做多）正期望与机械轨证伪。", "quality_notes": "早期口径。"},
+    {"id": "T4-13", "path": "reports/backtests/2026-12-24_realism_oos_results.json", "scale": "funding / IS-OOS / regime / exit scan", "purpose": "真实性加固结果。", "quality_notes": "F8（宏观偏向与不做过滤）仍为同视频口径。"},
+    {"id": "T4-14", "path": "reports/backtests/2026-12-24_final_wrapup_results.json", "scale": "deliverable 1/2/3 summary", "purpose": "脱离视频蒸馏、跟随博主、人机归因的统一结果入口。", "quality_notes": "与 hybrid 手册的 n / 期望因引擎与计划集合略有差异。"},
+    {"id": "T4-15", "path": "reports/distillation/2026-12-24_hybrid_playbook_results.json", "scale": "L0 / L3_grok_enriched / Mode A/B/C; l3_grok_enriched_plans 161; mode_c_nod6_plans 124; mode_c_d6_plans 38", "purpose": "半自动作战手册的主结果表。", "quality_notes": "Mode C D6 层 n=16。"},
+    {"id": "T4-16", "path": "reports/distillation/2026-12-24_f8_mtf_semantics_results.json", "scale": "1363 non-retrospective F8（宏观偏向与不做过滤） plans", "purpose": "Prompt 蒸馏与语义标签训练。", "quality_notes": "多标签；部分语义增量不显著。"},
+    {"id": "T4-17", "path": "reports/distillation/2026-12-24_distillation_rules_results.json; reports/distillation/2026-12-24_valid_level_and_d7_results.json; reports/distillation/native_distillation_stats.json", "scale": "timing/level distillation, valid levels/D7, native stats", "purpose": "特征工程与规则对照。", "quality_notes": "D4/D6/D7 无视频基线未达 IS+OOS 双正。"},
+    {"id": "T4-18", "path": "reports/experiments/2026-12-24_microstructure_mfe_mae.json", "scale": "creator tracks + video-free L0/D4/D6 maker/pierce/volume/early-exit scan", "purpose": "Tier 1 执行层特征的主数据源。", "quality_notes": "对应 Markdown 缺少独立结论章；数字以 JSON 为准。"},
+    {"id": "T4-19", "path": "reports/experiments/2026-12-24_spot_perp_basis_alpha.json", "scale": "creator signals + L0/D4/D6 basis/volume filters", "purpose": "Tier 1 基差共振与 Tier 3 无保护叠加的主数据源。", "quality_notes": "同一过滤器在不同底仓上符号会反转。"},
+    {"id": "T4-20", "path": "reports/experiments/2026-12-24_sequence_conviction_mining.json", "scale": "sequence, conviction, focus, V1-V4", "purpose": "话术风控与 15m V4a 特征。", "quality_notes": "确信度高低组 n 常小于 20。"},
+    {"id": "T4-21", "path": "reports/experiments/2026-12-24_deep_engine_alpha_mining.json; reports/experiments/2026-12-24_omitted_families_f2_f3_f6_f9.json; reports/experiments/2026-12-24_f7_f10_sar_mining.json; reports/experiments/2026-12-24_full_attribution_results.json", "scale": "TTL/distance/mentions/weekday/vol; omitted families; F7（出场/止盈管理）/F10（扫低收回后的后续预期）/SAR; early attribution", "purpose": "条件规则与避坑清单的机器可读结果。", "quality_notes": "F10（扫低收回后的后续预期）n=32；F5（区间高抛低吸）未形成独立回测表。"},
+    {"id": "T4-22", "path": "dataset/records.jsonl", "scale": "762 lines; full 145; meta-only 617", "purpose": "完整视频级结构、偏向、路径回放。训练完整字段模型时只能用 TB-618～TB-762。", "quality_notes": "617 条缺完整抽取。本盘点未改动该文件。"}
+  ],
+  "downstream_cheatsheet": {
+    "quant_strategy": {
+      "copy": ["T1-01", "T1-02", "T1-03", "T1-04", "T1-05", "T1-07", "T1-08", "T1-09", "T2-04", "T2-05"],
+      "avoid": ["T3-01", "T3-02", "T3-03", "T3-04", "T3-05", "T3-06", "T3-07", "T3-08", "T3-09", "T3-15", "T3-16", "T3-17", "T3-21", "T3-22"]
+    },
+    "llm_trading_agent": {
+      "copy": ["T2-01", "T2-02", "T2-03", "T2-05", "T2-06", "T2-07", "T2-08", "T2-10", "T2-13", "T4-03", "T4-04", "T4-05"],
+      "avoid": ["T3-11", "T3-12", "T3-18", "T3-19", "T3-20", "T3-24", "T3-27"]
+    },
+    "finetune_and_retrain": {
+      "copy": ["T4-01", "T4-03", "T4-04", "T4-06", "T4-07", "T4-16"],
+      "avoid_or_clean_first": ["T4-02", "T4-09", "T4-22", "T3-25", "T2-15"]
+    }
+  },
+  "reading_notes": [
+    "L3_grok_enriched 15m 在手册中为 +0.404R n=81，在归因/深挖中为 +0.393R n=80。两者都来自真实报告，差异来自计划集合与引擎。",
+    "早期四周期回测未计资金费率；2026-12-24 之后的主结论默认含 0.01%/8h。",
+    "清洗前后家族计数不同：去重代表计划用 3557 口径，清洗表用 3653 / family_clean 口径。",
+    "2 年 513 条报告只作历史基线。",
+    "凡 OOS n<20 或全样本 n<20，本图谱保留数字，但不把该条上升为可单独放大的规则。"
+  ]
+}

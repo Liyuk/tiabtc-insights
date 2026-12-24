@@ -1,0 +1,358 @@
+{
+  "same_day_placebo": [
+    {
+      "label": "TiaBTC F1 exact level",
+      "tf": "15m",
+      "kind": "tia_exact",
+      "n": 166,
+      "win_rate_net_pct": 48.8,
+      "exp_gross_r": 0.368,
+      "exp_net_r": 0.2832,
+      "sum_net_r": 47.0,
+      "pf_net": 1.521,
+      "by_year_net_r": {
+        "2024": 0.396,
+        "2025": 0.233,
+        "2026": 0.231
+      }
+    },
+    {
+      "label": "Placebo: same-day Prior-72h Low",
+      "tf": "15m",
+      "kind": "placebo_72h",
+      "n": 170,
+      "win_rate_net_pct": 43.53,
+      "exp_gross_r": 0.1674,
+      "exp_net_r": 0.078,
+      "sum_net_r": 13.27,
+      "pf_net": 1.126,
+      "by_year_net_r": {
+        "2024": 0.066,
+        "2025": 0.09,
+        "2026": 0.078
+      }
+    },
+    {
+      "label": "Placebo: same-day Prior-7D Low",
+      "tf": "15m",
+      "kind": "placebo_7d",
+      "n": 145,
+      "win_rate_net_pct": 40.69,
+      "exp_gross_r": 0.1176,
+      "exp_net_r": 0.0284,
+      "sum_net_r": 4.12,
+      "pf_net": 1.044,
+      "by_year_net_r": {
+        "2024": 0.061,
+        "2025": -0.053,
+        "2026": 0.062
+      }
+    },
+    {
+      "label": "TiaBTC F1 exact level",
+      "tf": "1H",
+      "kind": "tia_exact",
+      "n": 162,
+      "win_rate_net_pct": 44.44,
+      "exp_gross_r": 0.2496,
+      "exp_net_r": 0.1597,
+      "sum_net_r": 25.87,
+      "pf_net": 1.266,
+      "by_year_net_r": {
+        "2024": 0.308,
+        "2025": 0.044,
+        "2026": 0.121
+      }
+    },
+    {
+      "label": "Placebo: same-day Prior-72h Low",
+      "tf": "1H",
+      "kind": "placebo_72h",
+      "n": 167,
+      "win_rate_net_pct": 40.72,
+      "exp_gross_r": 0.134,
+      "exp_net_r": 0.0451,
+      "sum_net_r": 7.54,
+      "pf_net": 1.07,
+      "by_year_net_r": {
+        "2024": -0.096,
+        "2025": 0.199,
+        "2026": 0.051
+      }
+    },
+    {
+      "label": "Placebo: same-day Prior-7D Low",
+      "tf": "1H",
+      "kind": "placebo_7d",
+      "n": 141,
+      "win_rate_net_pct": 40.43,
+      "exp_gross_r": 0.1246,
+      "exp_net_r": 0.0378,
+      "sum_net_r": 5.32,
+      "pf_net": 1.059,
+      "by_year_net_r": {
+        "2024": -0.06,
+        "2025": 0.158,
+        "2026": 0.023
+      }
+    },
+    {
+      "label": "TiaBTC F1 exact level",
+      "tf": "4H",
+      "kind": "tia_exact",
+      "n": 147,
+      "win_rate_net_pct": 37.41,
+      "exp_gross_r": 0.0719,
+      "exp_net_r": -0.0159,
+      "sum_net_r": -2.34,
+      "pf_net": 0.976,
+      "by_year_net_r": {
+        "2024": 0.13,
+        "2025": 0.015,
+        "2026": -0.168
+      }
+    },
+    {
+      "label": "Placebo: same-day Prior-72h Low",
+      "tf": "4H",
+      "kind": "placebo_72h",
+      "n": 154,
+      "win_rate_net_pct": 42.21,
+      "exp_gross_r": 0.1547,
+      "exp_net_r": 0.0678,
+      "sum_net_r": 10.44,
+      "pf_net": 1.107,
+      "by_year_net_r": {
+        "2024": 0.009,
+        "2025": 0.088,
+        "2026": 0.108
+      }
+    },
+    {
+      "label": "Placebo: same-day Prior-7D Low",
+      "tf": "4H",
+      "kind": "placebo_7d",
+      "n": 132,
+      "win_rate_net_pct": 37.12,
+      "exp_gross_r": 0.0218,
+      "exp_net_r": -0.0658,
+      "sum_net_r": -8.68,
+      "pf_net": 0.904,
+      "by_year_net_r": {
+        "2024": -0.099,
+        "2025": 0.119,
+        "2026": -0.184
+      }
+    },
+    {
+      "label": "TiaBTC F1 exact level",
+      "tf": "1D",
+      "kind": "tia_exact",
+      "n": 145,
+      "win_rate_net_pct": 41.38,
+      "exp_gross_r": 0.2185,
+      "exp_net_r": 0.1385,
+      "sum_net_r": 20.08,
+      "pf_net": 1.217,
+      "by_year_net_r": {
+        "2024": 0.029,
+        "2025": 0.441,
+        "2026": -0.03
+      }
+    },
+    {
+      "label": "Placebo: same-day Prior-72h Low",
+      "tf": "1D",
+      "kind": "placebo_72h",
+      "n": 156,
+      "win_rate_net_pct": 40.38,
+      "exp_gross_r": 0.1985,
+      "exp_net_r": 0.119,
+      "sum_net_r": 18.56,
+      "pf_net": 1.183,
+      "by_year_net_r": {
+        "2024": -0.041,
+        "2025": 0.383,
+        "2026": 0.025
+      }
+    },
+    {
+      "label": "Placebo: same-day Prior-7D Low",
+      "tf": "1D",
+      "kind": "placebo_7d",
+      "n": 135,
+      "win_rate_net_pct": 38.52,
+      "exp_gross_r": 0.1387,
+      "exp_net_r": 0.0578,
+      "sum_net_r": 7.8,
+      "pf_net": 1.086,
+      "by_year_net_r": {
+        "2024": 0.197,
+        "2025": 0.242,
+        "2026": -0.178
+      }
+    }
+  ],
+  "pure_mechanical": [
+    {
+      "label": "Pure Mechanical Sweep Low (LB=96 bars)",
+      "tf": "15m",
+      "kind": "mech_lb96",
+      "n": 523,
+      "win_rate_net_pct": 35.95,
+      "exp_gross_r": -0.0409,
+      "exp_net_r": -0.1288,
+      "sum_net_r": -67.36,
+      "pf_net": 0.811,
+      "by_year_net_r": {
+        "2024": -0.053,
+        "2025": -0.077,
+        "2026": -0.245
+      }
+    },
+    {
+      "label": "Pure Mechanical Sweep Low (LB=288 bars)",
+      "tf": "15m",
+      "kind": "mech_lb288",
+      "n": 270,
+      "win_rate_net_pct": 40.0,
+      "exp_gross_r": 0.0715,
+      "exp_net_r": -0.0176,
+      "sum_net_r": -4.75,
+      "pf_net": 0.972,
+      "by_year_net_r": {
+        "2024": -0.076,
+        "2025": 0.045,
+        "2026": -0.03
+      }
+    },
+    {
+      "label": "Pure Mechanical Sweep Low (LB=24 bars)",
+      "tf": "1H",
+      "kind": "mech_lb24",
+      "n": 494,
+      "win_rate_net_pct": 36.03,
+      "exp_gross_r": -0.0463,
+      "exp_net_r": -0.1365,
+      "sum_net_r": -67.42,
+      "pf_net": 0.799,
+      "by_year_net_r": {
+        "2024": -0.083,
+        "2025": -0.055,
+        "2026": -0.267
+      }
+    },
+    {
+      "label": "Pure Mechanical Sweep Low (LB=72 bars)",
+      "tf": "1H",
+      "kind": "mech_lb72",
+      "n": 259,
+      "win_rate_net_pct": 38.22,
+      "exp_gross_r": 0.0328,
+      "exp_net_r": -0.0596,
+      "sum_net_r": -15.42,
+      "pf_net": 0.909,
+      "by_year_net_r": {
+        "2024": -0.127,
+        "2025": -0.029,
+        "2026": -0.032
+      }
+    },
+    {
+      "label": "Pure Mechanical Sweep Low (LB=168 bars)",
+      "tf": "1H",
+      "kind": "mech_lb168",
+      "n": 153,
+      "win_rate_net_pct": 33.99,
+      "exp_gross_r": -0.0629,
+      "exp_net_r": -0.1563,
+      "sum_net_r": -23.92,
+      "pf_net": 0.78,
+      "by_year_net_r": {
+        "2024": -0.084,
+        "2025": -0.152,
+        "2026": -0.218
+      }
+    },
+    {
+      "label": "Pure Mechanical Sweep Low (LB=18 bars)",
+      "tf": "4H",
+      "kind": "mech_lb18",
+      "n": 235,
+      "win_rate_net_pct": 33.62,
+      "exp_gross_r": -0.0911,
+      "exp_net_r": -0.1816,
+      "sum_net_r": -42.69,
+      "pf_net": 0.741,
+      "by_year_net_r": {
+        "2024": -0.015,
+        "2025": -0.19,
+        "2026": -0.298
+      }
+    },
+    {
+      "label": "Pure Mechanical Sweep Low (LB=42 bars)",
+      "tf": "4H",
+      "kind": "mech_lb42",
+      "n": 142,
+      "win_rate_net_pct": 35.21,
+      "exp_gross_r": -0.0202,
+      "exp_net_r": -0.1079,
+      "sum_net_r": -15.32,
+      "pf_net": 0.842,
+      "by_year_net_r": {
+        "2024": 0.067,
+        "2025": -0.178,
+        "2026": -0.179
+      }
+    },
+    {
+      "label": "Pure Mechanical Sweep Low (LB=5 bars)",
+      "tf": "1D",
+      "kind": "mech_lb5",
+      "n": 99,
+      "win_rate_net_pct": 30.3,
+      "exp_gross_r": -0.1066,
+      "exp_net_r": -0.1927,
+      "sum_net_r": -19.08,
+      "pf_net": 0.748,
+      "by_year_net_r": {
+        "2024": -0.114,
+        "2025": -0.169,
+        "2026": -0.279
+      }
+    },
+    {
+      "label": "Pure Mechanical Sweep Low (LB=10 bars)",
+      "tf": "1D",
+      "kind": "mech_lb10",
+      "n": 76,
+      "win_rate_net_pct": 32.89,
+      "exp_gross_r": -0.0235,
+      "exp_net_r": -0.1061,
+      "sum_net_r": -8.06,
+      "pf_net": 0.855,
+      "by_year_net_r": {
+        "2024": 0.256,
+        "2025": -0.075,
+        "2026": -0.362
+      }
+    },
+    {
+      "label": "Pure Mechanical Sweep Low (LB=20 bars)",
+      "tf": "1D",
+      "kind": "mech_lb20",
+      "n": 45,
+      "win_rate_net_pct": 33.33,
+      "exp_gross_r": -0.0174,
+      "exp_net_r": -0.1,
+      "sum_net_r": -4.5,
+      "pf_net": 0.863,
+      "by_year_net_r": {
+        "2024": 0.288,
+        "2025": 0.365,
+        "2026": -0.639
+      }
+    }
+  ]
+}

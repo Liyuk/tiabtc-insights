@@ -1,0 +1,4366 @@
+{
+  "meta": {
+    "generated_date": "2026-12-24",
+    "market_data": "market/bybit_BTCUSDT_perp_15m.csv",
+    "plans_cleaned": "reports/profile/2026-12-24_trade_plans_cleaned_v1.jsonl",
+    "macro_final": "reports/profile/2026-12-24_video_macro_bias_762_final.jsonl",
+    "cost_model": {
+      "maker_fee_pct": 0.02,
+      "taker_fee_plus_slippage_pct": 0.085,
+      "funding_rate_8h_pct": 0.01,
+      "funding_sign": "long_pays_short_receives",
+      "stop_buffer_pct": 0.3,
+      "same_bar_conflict": "SL_first"
+    },
+    "portfolio_params": {
+      "risk_per_trade_pct": 1.0,
+      "max_concurrent": 2,
+      "max_leverage": 5.0
+    },
+    "counts": {
+      "f8_plus_grok_videos": 572,
+      "f8_plus_grok_long": 312,
+      "f8_plus_grok_short": 135,
+      "f8_plus_grok_both": 105,
+      "f8_plus_grok_neutral": 20,
+      "cand_f1_f4_cleaned_ab": 522,
+      "l3_grok_enriched_plans": 161,
+      "mode_c_nod6_plans": 124,
+      "mode_c_d6_plans": 38
+    }
+  },
+  "strategies": {
+    "L0_72h": {
+      "desc": "纯机械基准：72h前低/前高扫损收回/受阻 (固定2R)",
+      "timeframes": {
+        "15m": {
+          "signal": {
+            "full": {
+              "n": 563,
+              "win_rate_net_pct": 38.54,
+              "exp_gross_r": 0.0262,
+              "exp_net_r_nofund": -0.0619,
+              "avg_funding_r": -0.0017,
+              "exp_net_r": -0.0603,
+              "sum_net_r": -33.94,
+              "pf_net": 0.908
+            },
+            "is_2024_2025": {
+              "n": 375,
+              "win_rate_net_pct": 36.27,
+              "exp_gross_r": -0.0414,
+              "exp_net_r_nofund": -0.1299,
+              "avg_funding_r": -0.0026,
+              "exp_net_r": -0.1272,
+              "sum_net_r": -47.71,
+              "pf_net": 0.813
+            },
+            "oos_2026": {
+              "n": 188,
+              "win_rate_net_pct": 43.09,
+              "exp_gross_r": 0.1608,
+              "exp_net_r_nofund": 0.0735,
+              "avg_funding_r": 0.0003,
+              "exp_net_r": 0.0732,
+              "sum_net_r": 13.76,
+              "pf_net": 1.122
+            },
+            "f1": {
+              "n": 270,
+              "win_rate_net_pct": 40.0,
+              "exp_gross_r": 0.0715,
+              "exp_net_r_nofund": -0.0176,
+              "avg_funding_r": 0.0192,
+              "exp_net_r": -0.0368,
+              "sum_net_r": -9.93,
+              "pf_net": 0.943
+            },
+            "f4": {
+              "n": 293,
+              "win_rate_net_pct": 37.2,
+              "exp_gross_r": -0.0156,
+              "exp_net_r_nofund": -0.1028,
+              "avg_funding_r": -0.0208,
+              "exp_net_r": -0.082,
+              "sum_net_r": -24.02,
+              "pf_net": 0.875
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 563,
+              "n_taken": 536,
+              "n_skipped_conc": 27,
+              "n_capped_5x": 0,
+              "total_return_pct": -34.25,
+              "max_dd_pct": 45.98,
+              "sharpe": -0.69,
+              "pf": 0.896,
+              "win_rate_pct": 38.25
+            },
+            "is_2024_2025": {
+              "n_signals": 375,
+              "n_taken": 357,
+              "n_skipped_conc": 18,
+              "n_capped_5x": 0,
+              "total_return_pct": -41.2,
+              "max_dd_pct": 45.98,
+              "sharpe": -1.38,
+              "pf": 0.796,
+              "win_rate_pct": 35.85
+            },
+            "oos_2026": {
+              "n_signals": 188,
+              "n_taken": 179,
+              "n_skipped_conc": 9,
+              "n_capped_5x": 0,
+              "total_return_pct": 11.81,
+              "max_dd_pct": 15.31,
+              "sharpe": 0.74,
+              "pf": 1.12,
+              "win_rate_pct": 43.02
+            }
+          }
+        },
+        "1H": {
+          "signal": {
+            "full": {
+              "n": 535,
+              "win_rate_net_pct": 36.26,
+              "exp_gross_r": -0.0095,
+              "exp_net_r_nofund": -0.1008,
+              "avg_funding_r": -0.001,
+              "exp_net_r": -0.0998,
+              "sum_net_r": -53.4,
+              "pf_net": 0.853
+            },
+            "is_2024_2025": {
+              "n": 354,
+              "win_rate_net_pct": 33.05,
+              "exp_gross_r": -0.0944,
+              "exp_net_r_nofund": -0.187,
+              "avg_funding_r": -0.0022,
+              "exp_net_r": -0.1848,
+              "sum_net_r": -65.41,
+              "pf_net": 0.742
+            },
+            "oos_2026": {
+              "n": 181,
+              "win_rate_net_pct": 42.54,
+              "exp_gross_r": 0.1564,
+              "exp_net_r_nofund": 0.0678,
+              "avg_funding_r": 0.0014,
+              "exp_net_r": 0.0664,
+              "sum_net_r": 12.01,
+              "pf_net": 1.109
+            },
+            "f1": {
+              "n": 259,
+              "win_rate_net_pct": 37.84,
+              "exp_gross_r": 0.0328,
+              "exp_net_r_nofund": -0.0596,
+              "avg_funding_r": 0.0202,
+              "exp_net_r": -0.0797,
+              "sum_net_r": -20.65,
+              "pf_net": 0.88
+            },
+            "f4": {
+              "n": 276,
+              "win_rate_net_pct": 34.78,
+              "exp_gross_r": -0.0492,
+              "exp_net_r_nofund": -0.1395,
+              "avg_funding_r": -0.0208,
+              "exp_net_r": -0.1186,
+              "sum_net_r": -32.75,
+              "pf_net": 0.829
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 535,
+              "n_taken": 520,
+              "n_skipped_conc": 15,
+              "n_capped_5x": 0,
+              "total_return_pct": -45.44,
+              "max_dd_pct": 54.85,
+              "sharpe": -1.04,
+              "pf": 0.844,
+              "win_rate_pct": 35.96
+            },
+            "is_2024_2025": {
+              "n_signals": 354,
+              "n_taken": 345,
+              "n_skipped_conc": 9,
+              "n_capped_5x": 0,
+              "total_return_pct": -50.99,
+              "max_dd_pct": 54.85,
+              "sharpe": -1.9,
+              "pf": 0.727,
+              "win_rate_pct": 32.46
+            },
+            "oos_2026": {
+              "n_signals": 181,
+              "n_taken": 175,
+              "n_skipped_conc": 6,
+              "n_capped_5x": 0,
+              "total_return_pct": 11.32,
+              "max_dd_pct": 12.44,
+              "sharpe": 0.7,
+              "pf": 1.119,
+              "win_rate_pct": 42.86
+            }
+          }
+        },
+        "4H": {
+          "signal": {
+            "full": {
+              "n": 493,
+              "win_rate_net_pct": 36.92,
+              "exp_gross_r": 0.0026,
+              "exp_net_r_nofund": -0.0884,
+              "avg_funding_r": -0.0017,
+              "exp_net_r": -0.0867,
+              "sum_net_r": -42.74,
+              "pf_net": 0.872
+            },
+            "is_2024_2025": {
+              "n": 328,
+              "win_rate_net_pct": 36.59,
+              "exp_gross_r": -0.0013,
+              "exp_net_r_nofund": -0.0927,
+              "avg_funding_r": -0.0027,
+              "exp_net_r": -0.09,
+              "sum_net_r": -29.51,
+              "pf_net": 0.868
+            },
+            "oos_2026": {
+              "n": 165,
+              "win_rate_net_pct": 37.58,
+              "exp_gross_r": 0.0104,
+              "exp_net_r_nofund": -0.0798,
+              "avg_funding_r": 0.0004,
+              "exp_net_r": -0.0802,
+              "sum_net_r": -13.23,
+              "pf_net": 0.879
+            },
+            "f1": {
+              "n": 235,
+              "win_rate_net_pct": 33.62,
+              "exp_gross_r": -0.0911,
+              "exp_net_r_nofund": -0.1816,
+              "avg_funding_r": 0.0216,
+              "exp_net_r": -0.2032,
+              "sum_net_r": -47.76,
+              "pf_net": 0.715
+            },
+            "f4": {
+              "n": 258,
+              "win_rate_net_pct": 39.92,
+              "exp_gross_r": 0.088,
+              "exp_net_r_nofund": -0.0034,
+              "avg_funding_r": -0.0228,
+              "exp_net_r": 0.0194,
+              "sum_net_r": 5.01,
+              "pf_net": 1.03
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 493,
+              "n_taken": 482,
+              "n_skipped_conc": 11,
+              "n_capped_5x": 0,
+              "total_return_pct": -35.84,
+              "max_dd_pct": 44.98,
+              "sharpe": -0.78,
+              "pf": 0.876,
+              "win_rate_pct": 36.93
+            },
+            "is_2024_2025": {
+              "n_signals": 328,
+              "n_taken": 322,
+              "n_skipped_conc": 6,
+              "n_capped_5x": 0,
+              "total_return_pct": -27.56,
+              "max_dd_pct": 39.11,
+              "sharpe": -0.88,
+              "pf": 0.866,
+              "win_rate_pct": 36.34
+            },
+            "oos_2026": {
+              "n_signals": 165,
+              "n_taken": 160,
+              "n_skipped_conc": 5,
+              "n_capped_5x": 0,
+              "total_return_pct": -11.44,
+              "max_dd_pct": 17.84,
+              "sharpe": -0.6,
+              "pf": 0.897,
+              "win_rate_pct": 38.12
+            }
+          }
+        },
+        "1D": {
+          "signal": {
+            "full": {
+              "n": 187,
+              "win_rate_net_pct": 31.55,
+              "exp_gross_r": -0.074,
+              "exp_net_r_nofund": -0.1595,
+              "avg_funding_r": -0.0023,
+              "exp_net_r": -0.1572,
+              "sum_net_r": -29.39,
+              "pf_net": 0.789
+            },
+            "is_2024_2025": {
+              "n": 128,
+              "win_rate_net_pct": 32.81,
+              "exp_gross_r": -0.032,
+              "exp_net_r_nofund": -0.1152,
+              "avg_funding_r": -0.0063,
+              "exp_net_r": -0.109,
+              "sum_net_r": -13.95,
+              "pf_net": 0.849
+            },
+            "oos_2026": {
+              "n": 59,
+              "win_rate_net_pct": 28.81,
+              "exp_gross_r": -0.1651,
+              "exp_net_r_nofund": -0.2556,
+              "avg_funding_r": 0.0063,
+              "exp_net_r": -0.2618,
+              "sum_net_r": -15.45,
+              "pf_net": 0.669
+            },
+            "f1": {
+              "n": 92,
+              "win_rate_net_pct": 31.52,
+              "exp_gross_r": -0.0822,
+              "exp_net_r_nofund": -0.1669,
+              "avg_funding_r": 0.0351,
+              "exp_net_r": -0.202,
+              "sum_net_r": -18.58,
+              "pf_net": 0.738
+            },
+            "f4": {
+              "n": 95,
+              "win_rate_net_pct": 31.58,
+              "exp_gross_r": -0.066,
+              "exp_net_r_nofund": -0.1523,
+              "avg_funding_r": -0.0385,
+              "exp_net_r": -0.1138,
+              "sum_net_r": -10.81,
+              "pf_net": 0.842
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 187,
+              "n_taken": 187,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -26.77,
+              "max_dd_pct": 30.66,
+              "sharpe": -0.91,
+              "pf": 0.789,
+              "win_rate_pct": 31.55
+            },
+            "is_2024_2025": {
+              "n_signals": 128,
+              "n_taken": 128,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -14.08,
+              "max_dd_pct": 22.29,
+              "sharpe": -0.63,
+              "pf": 0.849,
+              "win_rate_pct": 32.81
+            },
+            "oos_2026": {
+              "n_signals": 59,
+              "n_taken": 59,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -14.77,
+              "max_dd_pct": 17.04,
+              "sharpe": -1.52,
+              "pf": 0.669,
+              "win_rate_pct": 28.81
+            }
+          }
+        }
+      }
+    },
+    "L3_grok_enriched": {
+      "desc": "全跟参考线：清洗后F1/F4 + f8_plan+grok_patch 偏向 (固定2R)",
+      "timeframes": {
+        "15m": {
+          "signal": {
+            "full": {
+              "n": 81,
+              "win_rate_net_pct": 53.09,
+              "exp_gross_r": 0.4956,
+              "exp_net_r_nofund": 0.4114,
+              "avg_funding_r": 0.007,
+              "exp_net_r": 0.4044,
+              "sum_net_r": 32.75,
+              "pf_net": 1.864
+            },
+            "is_2024_2025": {
+              "n": 55,
+              "win_rate_net_pct": 52.73,
+              "exp_gross_r": 0.4533,
+              "exp_net_r_nofund": 0.3677,
+              "avg_funding_r": 0.0085,
+              "exp_net_r": 0.3592,
+              "sum_net_r": 19.76,
+              "pf_net": 1.755
+            },
+            "oos_2026": {
+              "n": 26,
+              "win_rate_net_pct": 53.85,
+              "exp_gross_r": 0.5853,
+              "exp_net_r_nofund": 0.5038,
+              "avg_funding_r": 0.0039,
+              "exp_net_r": 0.4999,
+              "sum_net_r": 13.0,
+              "pf_net": 2.109
+            },
+            "f1": {
+              "n": 55,
+              "win_rate_net_pct": 50.91,
+              "exp_gross_r": 0.5037,
+              "exp_net_r_nofund": 0.4184,
+              "avg_funding_r": 0.0212,
+              "exp_net_r": 0.3972,
+              "sum_net_r": 21.85,
+              "pf_net": 1.819
+            },
+            "f4": {
+              "n": 26,
+              "win_rate_net_pct": 57.69,
+              "exp_gross_r": 0.4785,
+              "exp_net_r_nofund": 0.3966,
+              "avg_funding_r": -0.023,
+              "exp_net_r": 0.4196,
+              "sum_net_r": 10.91,
+              "pf_net": 1.972
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 81,
+              "n_taken": 78,
+              "n_skipped_conc": 3,
+              "n_capped_5x": 0,
+              "total_return_pct": 29.58,
+              "max_dd_pct": 5.79,
+              "sharpe": 1.08,
+              "pf": 1.711,
+              "win_rate_pct": 51.28
+            },
+            "is_2024_2025": {
+              "n_signals": 55,
+              "n_taken": 53,
+              "n_skipped_conc": 2,
+              "n_capped_5x": 0,
+              "total_return_pct": 16.54,
+              "max_dd_pct": 5.79,
+              "sharpe": 1.03,
+              "pf": 1.607,
+              "win_rate_pct": 50.94
+            },
+            "oos_2026": {
+              "n_signals": 26,
+              "n_taken": 25,
+              "n_skipped_conc": 1,
+              "n_capped_5x": 0,
+              "total_return_pct": 11.18,
+              "max_dd_pct": 5.1,
+              "sharpe": 1.2,
+              "pf": 1.942,
+              "win_rate_pct": 52.0
+            }
+          }
+        },
+        "1H": {
+          "signal": {
+            "full": {
+              "n": 80,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.4144,
+              "exp_net_r_nofund": 0.3263,
+              "avg_funding_r": 0.0079,
+              "exp_net_r": 0.3185,
+              "sum_net_r": 25.48,
+              "pf_net": 1.622
+            },
+            "is_2024_2025": {
+              "n": 54,
+              "win_rate_net_pct": 51.85,
+              "exp_gross_r": 0.3874,
+              "exp_net_r_nofund": 0.2987,
+              "avg_funding_r": 0.0102,
+              "exp_net_r": 0.2885,
+              "sum_net_r": 15.58,
+              "pf_net": 1.562
+            },
+            "oos_2026": {
+              "n": 26,
+              "win_rate_net_pct": 46.15,
+              "exp_gross_r": 0.4704,
+              "exp_net_r_nofund": 0.3838,
+              "avg_funding_r": 0.0031,
+              "exp_net_r": 0.3806,
+              "sum_net_r": 9.9,
+              "pf_net": 1.747
+            },
+            "f1": {
+              "n": 55,
+              "win_rate_net_pct": 50.91,
+              "exp_gross_r": 0.4395,
+              "exp_net_r_nofund": 0.3528,
+              "avg_funding_r": 0.0233,
+              "exp_net_r": 0.3296,
+              "sum_net_r": 18.13,
+              "pf_net": 1.651
+            },
+            "f4": {
+              "n": 25,
+              "win_rate_net_pct": 48.0,
+              "exp_gross_r": 0.3593,
+              "exp_net_r_nofund": 0.2681,
+              "avg_funding_r": -0.026,
+              "exp_net_r": 0.294,
+              "sum_net_r": 7.35,
+              "pf_net": 1.561
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 80,
+              "n_taken": 77,
+              "n_skipped_conc": 3,
+              "n_capped_5x": 0,
+              "total_return_pct": 22.13,
+              "max_dd_pct": 6.36,
+              "sharpe": 0.85,
+              "pf": 1.513,
+              "win_rate_pct": 48.05
+            },
+            "is_2024_2025": {
+              "n_signals": 54,
+              "n_taken": 52,
+              "n_skipped_conc": 2,
+              "n_capped_5x": 0,
+              "total_return_pct": 13.33,
+              "max_dd_pct": 5.4,
+              "sharpe": 0.87,
+              "pf": 1.471,
+              "win_rate_pct": 50.0
+            },
+            "oos_2026": {
+              "n_signals": 26,
+              "n_taken": 25,
+              "n_skipped_conc": 1,
+              "n_capped_5x": 0,
+              "total_return_pct": 7.77,
+              "max_dd_pct": 5.22,
+              "sharpe": 0.85,
+              "pf": 1.599,
+              "win_rate_pct": 44.0
+            }
+          }
+        },
+        "4H": {
+          "signal": {
+            "full": {
+              "n": 75,
+              "win_rate_net_pct": 44.0,
+              "exp_gross_r": 0.3308,
+              "exp_net_r_nofund": 0.2418,
+              "avg_funding_r": 0.0049,
+              "exp_net_r": 0.2369,
+              "sum_net_r": 17.77,
+              "pf_net": 1.411
+            },
+            "is_2024_2025": {
+              "n": 49,
+              "win_rate_net_pct": 44.9,
+              "exp_gross_r": 0.334,
+              "exp_net_r_nofund": 0.2444,
+              "avg_funding_r": 0.0062,
+              "exp_net_r": 0.2381,
+              "sum_net_r": 11.67,
+              "pf_net": 1.415
+            },
+            "oos_2026": {
+              "n": 26,
+              "win_rate_net_pct": 42.31,
+              "exp_gross_r": 0.3247,
+              "exp_net_r_nofund": 0.2371,
+              "avg_funding_r": 0.0024,
+              "exp_net_r": 0.2347,
+              "sum_net_r": 6.1,
+              "pf_net": 1.403
+            },
+            "f1": {
+              "n": 51,
+              "win_rate_net_pct": 45.1,
+              "exp_gross_r": 0.3348,
+              "exp_net_r_nofund": 0.2479,
+              "avg_funding_r": 0.019,
+              "exp_net_r": 0.2288,
+              "sum_net_r": 11.67,
+              "pf_net": 1.391
+            },
+            "f4": {
+              "n": 24,
+              "win_rate_net_pct": 41.67,
+              "exp_gross_r": 0.3223,
+              "exp_net_r_nofund": 0.229,
+              "avg_funding_r": -0.025,
+              "exp_net_r": 0.2541,
+              "sum_net_r": 6.1,
+              "pf_net": 1.455
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 75,
+              "n_taken": 73,
+              "n_skipped_conc": 2,
+              "n_capped_5x": 0,
+              "total_return_pct": 13.73,
+              "max_dd_pct": 10.96,
+              "sharpe": 0.57,
+              "pf": 1.321,
+              "win_rate_pct": 42.47
+            },
+            "is_2024_2025": {
+              "n_signals": 49,
+              "n_taken": 48,
+              "n_skipped_conc": 1,
+              "n_capped_5x": 0,
+              "total_return_pct": 9.61,
+              "max_dd_pct": 5.7,
+              "sharpe": 0.66,
+              "pf": 1.347,
+              "win_rate_pct": 43.75
+            },
+            "oos_2026": {
+              "n_signals": 26,
+              "n_taken": 25,
+              "n_skipped_conc": 1,
+              "n_capped_5x": 0,
+              "total_return_pct": 3.76,
+              "max_dd_pct": 8.11,
+              "sharpe": 0.45,
+              "pf": 1.273,
+              "win_rate_pct": 40.0
+            }
+          }
+        },
+        "1D": {
+          "signal": {
+            "full": {
+              "n": 73,
+              "win_rate_net_pct": 43.84,
+              "exp_gross_r": 0.3012,
+              "exp_net_r_nofund": 0.2207,
+              "avg_funding_r": 0.0136,
+              "exp_net_r": 0.2071,
+              "sum_net_r": 15.12,
+              "pf_net": 1.336
+            },
+            "is_2024_2025": {
+              "n": 47,
+              "win_rate_net_pct": 38.3,
+              "exp_gross_r": 0.1489,
+              "exp_net_r_nofund": 0.0697,
+              "avg_funding_r": 0.0175,
+              "exp_net_r": 0.0522,
+              "sum_net_r": 2.45,
+              "pf_net": 1.077
+            },
+            "oos_2026": {
+              "n": 26,
+              "win_rate_net_pct": 53.85,
+              "exp_gross_r": 0.5765,
+              "exp_net_r_nofund": 0.4937,
+              "avg_funding_r": 0.0066,
+              "exp_net_r": 0.4871,
+              "sum_net_r": 12.66,
+              "pf_net": 1.965
+            },
+            "f1": {
+              "n": 51,
+              "win_rate_net_pct": 45.1,
+              "exp_gross_r": 0.3331,
+              "exp_net_r_nofund": 0.2567,
+              "avg_funding_r": 0.0336,
+              "exp_net_r": 0.2231,
+              "sum_net_r": 11.38,
+              "pf_net": 1.365
+            },
+            "f4": {
+              "n": 22,
+              "win_rate_net_pct": 40.91,
+              "exp_gross_r": 0.2273,
+              "exp_net_r_nofund": 0.1374,
+              "avg_funding_r": -0.0325,
+              "exp_net_r": 0.1699,
+              "sum_net_r": 3.74,
+              "pf_net": 1.271
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 73,
+              "n_taken": 68,
+              "n_skipped_conc": 5,
+              "n_capped_5x": 0,
+              "total_return_pct": 7.69,
+              "max_dd_pct": 13.7,
+              "sharpe": 0.35,
+              "pf": 1.193,
+              "win_rate_pct": 41.18
+            },
+            "is_2024_2025": {
+              "n_signals": 47,
+              "n_taken": 45,
+              "n_skipped_conc": 2,
+              "n_capped_5x": 0,
+              "total_return_pct": 0.99,
+              "max_dd_pct": 13.7,
+              "sharpe": 0.1,
+              "pf": 1.053,
+              "win_rate_pct": 37.78
+            },
+            "oos_2026": {
+              "n_signals": 26,
+              "n_taken": 23,
+              "n_skipped_conc": 3,
+              "n_capped_5x": 0,
+              "total_return_pct": 6.63,
+              "max_dd_pct": 4.36,
+              "sharpe": 0.8,
+              "pf": 1.521,
+              "win_rate_pct": 47.83
+            }
+          }
+        }
+      }
+    },
+    "ModeA_h4mid_fix2R": {
+      "desc": "模式A：4H摆动中枢+跳过14D中段+D6自动选位 (固定2R)",
+      "timeframes": {
+        "15m": {
+          "signal": {
+            "full": {
+              "n": 11,
+              "win_rate_net_pct": 54.55,
+              "exp_gross_r": 0.4695,
+              "exp_net_r_nofund": 0.3863,
+              "avg_funding_r": -0.0055,
+              "exp_net_r": 0.3917,
+              "sum_net_r": 4.31,
+              "pf_net": 1.792
+            },
+            "is_2024_2025": {
+              "n": 6,
+              "win_rate_net_pct": 33.33,
+              "exp_gross_r": 0.0,
+              "exp_net_r_nofund": -0.0911,
+              "avg_funding_r": -0.0157,
+              "exp_net_r": -0.0754,
+              "sum_net_r": -0.45,
+              "pf_net": 0.896
+            },
+            "oos_2026": {
+              "n": 5,
+              "win_rate_net_pct": 80.0,
+              "exp_gross_r": 1.0329,
+              "exp_net_r_nofund": 0.9591,
+              "avg_funding_r": 0.0069,
+              "exp_net_r": 0.9523,
+              "sum_net_r": 4.76,
+              "pf_net": 5.418
+            },
+            "f1": {
+              "n": 3,
+              "win_rate_net_pct": 66.67,
+              "exp_gross_r": 0.3882,
+              "exp_net_r_nofund": 0.3133,
+              "avg_funding_r": 0.0207,
+              "exp_net_r": 0.2926,
+              "sum_net_r": 0.88,
+              "pf_net": 1.823
+            },
+            "f4": {
+              "n": 8,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.5,
+              "exp_net_r_nofund": 0.4136,
+              "avg_funding_r": -0.0153,
+              "exp_net_r": 0.4289,
+              "sum_net_r": 3.43,
+              "pf_net": 1.784
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 11,
+              "n_taken": 11,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 4.27,
+              "max_dd_pct": 2.43,
+              "sharpe": 0.52,
+              "pf": 1.792,
+              "win_rate_pct": 54.55
+            },
+            "is_2024_2025": {
+              "n_signals": 6,
+              "n_taken": 6,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -0.51,
+              "max_dd_pct": 2.43,
+              "sharpe": -0.1,
+              "pf": 0.896,
+              "win_rate_pct": 33.33
+            },
+            "oos_2026": {
+              "n_signals": 5,
+              "n_taken": 5,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 4.81,
+              "max_dd_pct": 1.08,
+              "sharpe": 1.77,
+              "pf": 5.418,
+              "win_rate_pct": 80.0
+            }
+          }
+        },
+        "1H": {
+          "signal": {
+            "full": {
+              "n": 17,
+              "win_rate_net_pct": 35.29,
+              "exp_gross_r": 0.0386,
+              "exp_net_r_nofund": -0.0487,
+              "avg_funding_r": -0.0061,
+              "exp_net_r": -0.0426,
+              "sum_net_r": -0.72,
+              "pf_net": 0.934
+            },
+            "is_2024_2025": {
+              "n": 11,
+              "win_rate_net_pct": 36.36,
+              "exp_gross_r": -0.0236,
+              "exp_net_r_nofund": -0.11,
+              "avg_funding_r": -0.0047,
+              "exp_net_r": -0.1053,
+              "sum_net_r": -1.16,
+              "pf_net": 0.847
+            },
+            "oos_2026": {
+              "n": 6,
+              "win_rate_net_pct": 33.33,
+              "exp_gross_r": 0.1526,
+              "exp_net_r_nofund": 0.0637,
+              "avg_funding_r": -0.0086,
+              "exp_net_r": 0.0724,
+              "sum_net_r": 0.43,
+              "pf_net": 1.126
+            },
+            "f1": {
+              "n": 5,
+              "win_rate_net_pct": 40.0,
+              "exp_gross_r": -0.0519,
+              "exp_net_r_nofund": -0.1576,
+              "avg_funding_r": 0.0201,
+              "exp_net_r": -0.1777,
+              "sum_net_r": -0.89,
+              "pf_net": 0.734
+            },
+            "f4": {
+              "n": 12,
+              "win_rate_net_pct": 33.33,
+              "exp_gross_r": 0.0763,
+              "exp_net_r_nofund": -0.0033,
+              "avg_funding_r": -0.017,
+              "exp_net_r": 0.0137,
+              "sum_net_r": 0.16,
+              "pf_net": 1.021
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 17,
+              "n_taken": 17,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -0.88,
+              "max_dd_pct": 4.23,
+              "sharpe": -0.08,
+              "pf": 0.934,
+              "win_rate_pct": 35.29
+            },
+            "is_2024_2025": {
+              "n_signals": 11,
+              "n_taken": 11,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -1.25,
+              "max_dd_pct": 4.23,
+              "sharpe": -0.19,
+              "pf": 0.847,
+              "win_rate_pct": 36.36
+            },
+            "oos_2026": {
+              "n_signals": 6,
+              "n_taken": 6,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 0.38,
+              "max_dd_pct": 2.21,
+              "sharpe": 0.21,
+              "pf": 1.126,
+              "win_rate_pct": 33.33
+            }
+          }
+        },
+        "4H": {
+          "signal": {
+            "full": {
+              "n": 14,
+              "win_rate_net_pct": 42.86,
+              "exp_gross_r": -0.013,
+              "exp_net_r_nofund": -0.1066,
+              "avg_funding_r": 0.0141,
+              "exp_net_r": -0.1207,
+              "sum_net_r": -1.69,
+              "pf_net": 0.81
+            },
+            "is_2024_2025": {
+              "n": 10,
+              "win_rate_net_pct": 40.0,
+              "exp_gross_r": -0.2182,
+              "exp_net_r_nofund": -0.3116,
+              "avg_funding_r": 0.0181,
+              "exp_net_r": -0.3297,
+              "sum_net_r": -3.3,
+              "pf_net": 0.502
+            },
+            "oos_2026": {
+              "n": 4,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.5,
+              "exp_net_r_nofund": 0.406,
+              "avg_funding_r": 0.004,
+              "exp_net_r": 0.402,
+              "sum_net_r": 1.61,
+              "pf_net": 1.71
+            },
+            "f1": {
+              "n": 9,
+              "win_rate_net_pct": 44.44,
+              "exp_gross_r": -0.1314,
+              "exp_net_r_nofund": -0.2276,
+              "avg_funding_r": 0.0254,
+              "exp_net_r": -0.2531,
+              "sum_net_r": -2.28,
+              "pf_net": 0.591
+            },
+            "f4": {
+              "n": 5,
+              "win_rate_net_pct": 40.0,
+              "exp_gross_r": 0.2,
+              "exp_net_r_nofund": 0.1113,
+              "avg_funding_r": -0.0063,
+              "exp_net_r": 0.1177,
+              "sum_net_r": 0.59,
+              "pf_net": 1.178
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 14,
+              "n_taken": 14,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -1.78,
+              "max_dd_pct": 6.44,
+              "sharpe": -0.22,
+              "pf": 0.81,
+              "win_rate_pct": 42.86
+            },
+            "is_2024_2025": {
+              "n_signals": 10,
+              "n_taken": 10,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -3.3,
+              "max_dd_pct": 6.44,
+              "sharpe": -0.76,
+              "pf": 0.502,
+              "win_rate_pct": 40.0
+            },
+            "oos_2026": {
+              "n_signals": 4,
+              "n_taken": 4,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 1.57,
+              "max_dd_pct": 2.25,
+              "sharpe": 0.62,
+              "pf": 1.71,
+              "win_rate_pct": 50.0
+            }
+          }
+        },
+        "1D": {
+          "signal": {
+            "full": {
+              "n": 3,
+              "win_rate_net_pct": 33.33,
+              "exp_gross_r": 0.0,
+              "exp_net_r_nofund": -0.0849,
+              "avg_funding_r": -0.0007,
+              "exp_net_r": -0.0842,
+              "sum_net_r": -0.25,
+              "pf_net": 0.885
+            },
+            "is_2024_2025": {
+              "n": 0,
+              "win_rate_net_pct": 0.0,
+              "exp_gross_r": 0.0,
+              "exp_net_r_nofund": 0.0,
+              "avg_funding_r": 0.0,
+              "exp_net_r": 0.0,
+              "sum_net_r": 0.0,
+              "pf_net": 0.0
+            },
+            "oos_2026": {
+              "n": 3,
+              "win_rate_net_pct": 33.33,
+              "exp_gross_r": 0.0,
+              "exp_net_r_nofund": -0.0849,
+              "avg_funding_r": -0.0007,
+              "exp_net_r": -0.0842,
+              "sum_net_r": -0.25,
+              "pf_net": 0.885
+            },
+            "f1": {
+              "n": 1,
+              "win_rate_net_pct": 0.0,
+              "exp_gross_r": -1.0,
+              "exp_net_r_nofund": -1.0944,
+              "avg_funding_r": 0.0667,
+              "exp_net_r": -1.1611,
+              "sum_net_r": -1.16,
+              "pf_net": 0.0
+            },
+            "f4": {
+              "n": 2,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.5,
+              "exp_net_r_nofund": 0.4199,
+              "avg_funding_r": -0.0344,
+              "exp_net_r": 0.4543,
+              "sum_net_r": 0.91,
+              "pf_net": 1.87
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 3,
+              "n_taken": 3,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -0.28,
+              "max_dd_pct": 1.16,
+              "sharpe": -0.26,
+              "pf": 0.885,
+              "win_rate_pct": 33.33
+            },
+            "is_2024_2025": {
+              "n_signals": 0,
+              "n_taken": 0,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 0.0,
+              "max_dd_pct": 0.0,
+              "sharpe": 0.0,
+              "pf": 0.0,
+              "win_rate_pct": 0.0
+            },
+            "oos_2026": {
+              "n_signals": 3,
+              "n_taken": 3,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -0.28,
+              "max_dd_pct": 1.16,
+              "sharpe": -0.26,
+              "pf": 0.885,
+              "win_rate_pct": 33.33
+            }
+          }
+        }
+      }
+    },
+    "ModeA_h4mid_part": {
+      "desc": "模式A：4H摆动中枢+跳过14D中段+D6自动选位 (1R平半+BE+2.5R)",
+      "timeframes": {
+        "15m": {
+          "signal": {
+            "full": {
+              "n": 11,
+              "win_rate_net_pct": 54.55,
+              "exp_gross_r": 0.1945,
+              "exp_net_r_nofund": 0.1079,
+              "avg_funding_r": -0.0051,
+              "exp_net_r": 0.113,
+              "sum_net_r": 1.24,
+              "pf_net": 1.228
+            },
+            "is_2024_2025": {
+              "n": 6,
+              "win_rate_net_pct": 33.33,
+              "exp_gross_r": -0.1709,
+              "exp_net_r_nofund": -0.265,
+              "avg_funding_r": -0.0156,
+              "exp_net_r": -0.2495,
+              "sum_net_r": -1.5,
+              "pf_net": 0.657
+            },
+            "oos_2026": {
+              "n": 5,
+              "win_rate_net_pct": 80.0,
+              "exp_gross_r": 0.6329,
+              "exp_net_r_nofund": 0.5555,
+              "avg_funding_r": 0.0076,
+              "exp_net_r": 0.548,
+              "sum_net_r": 2.74,
+              "pf_net": 3.542
+            },
+            "f1": {
+              "n": 3,
+              "win_rate_net_pct": 66.67,
+              "exp_gross_r": 0.3049,
+              "exp_net_r_nofund": 0.2299,
+              "avg_funding_r": 0.0237,
+              "exp_net_r": 0.2062,
+              "sum_net_r": 0.62,
+              "pf_net": 1.58
+            },
+            "f4": {
+              "n": 8,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.1531,
+              "exp_net_r_nofund": 0.0622,
+              "avg_funding_r": -0.0158,
+              "exp_net_r": 0.078,
+              "sum_net_r": 0.62,
+              "pf_net": 1.143
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 11,
+              "n_taken": 11,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 1.17,
+              "max_dd_pct": 3.17,
+              "sharpe": 0.19,
+              "pf": 1.228,
+              "win_rate_pct": 54.55
+            },
+            "is_2024_2025": {
+              "n_signals": 6,
+              "n_taken": 6,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -1.53,
+              "max_dd_pct": 3.17,
+              "sharpe": -0.4,
+              "pf": 0.657,
+              "win_rate_pct": 33.33
+            },
+            "oos_2026": {
+              "n_signals": 5,
+              "n_taken": 5,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 2.74,
+              "max_dd_pct": 1.08,
+              "sharpe": 1.35,
+              "pf": 3.542,
+              "win_rate_pct": 80.0
+            }
+          }
+        },
+        "1H": {
+          "signal": {
+            "full": {
+              "n": 17,
+              "win_rate_net_pct": 41.18,
+              "exp_gross_r": -0.0584,
+              "exp_net_r_nofund": -0.1452,
+              "avg_funding_r": -0.0073,
+              "exp_net_r": -0.1378,
+              "sum_net_r": -2.34,
+              "pf_net": 0.765
+            },
+            "is_2024_2025": {
+              "n": 11,
+              "win_rate_net_pct": 45.45,
+              "exp_gross_r": -0.0144,
+              "exp_net_r_nofund": -0.0984,
+              "avg_funding_r": -0.0072,
+              "exp_net_r": -0.0912,
+              "sum_net_r": -1.0,
+              "pf_net": 0.846
+            },
+            "oos_2026": {
+              "n": 6,
+              "win_rate_net_pct": 33.33,
+              "exp_gross_r": -0.139,
+              "exp_net_r_nofund": -0.2309,
+              "avg_funding_r": -0.0076,
+              "exp_net_r": -0.2234,
+              "sum_net_r": -1.34,
+              "pf_net": 0.611
+            },
+            "f1": {
+              "n": 5,
+              "win_rate_net_pct": 40.0,
+              "exp_gross_r": -0.15,
+              "exp_net_r_nofund": -0.2503,
+              "avg_funding_r": 0.0103,
+              "exp_net_r": -0.2605,
+              "sum_net_r": -1.3,
+              "pf_net": 0.61
+            },
+            "f4": {
+              "n": 12,
+              "win_rate_net_pct": 41.67,
+              "exp_gross_r": -0.0202,
+              "exp_net_r_nofund": -0.1013,
+              "avg_funding_r": -0.0147,
+              "exp_net_r": -0.0867,
+              "sum_net_r": -1.04,
+              "pf_net": 0.843
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 17,
+              "n_taken": 17,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -2.42,
+              "max_dd_pct": 2.98,
+              "sharpe": -0.32,
+              "pf": 0.765,
+              "win_rate_pct": 41.18
+            },
+            "is_2024_2025": {
+              "n_signals": 11,
+              "n_taken": 11,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -1.07,
+              "max_dd_pct": 2.92,
+              "sharpe": -0.19,
+              "pf": 0.846,
+              "win_rate_pct": 45.45
+            },
+            "oos_2026": {
+              "n_signals": 6,
+              "n_taken": 6,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -1.36,
+              "max_dd_pct": 2.98,
+              "sharpe": -0.83,
+              "pf": 0.611,
+              "win_rate_pct": 33.33
+            }
+          }
+        },
+        "4H": {
+          "signal": {
+            "full": {
+              "n": 14,
+              "win_rate_net_pct": 42.86,
+              "exp_gross_r": -0.2033,
+              "exp_net_r_nofund": -0.2955,
+              "avg_funding_r": 0.0082,
+              "exp_net_r": -0.3037,
+              "sum_net_r": -4.25,
+              "pf_net": 0.521
+            },
+            "is_2024_2025": {
+              "n": 10,
+              "win_rate_net_pct": 40.0,
+              "exp_gross_r": -0.3097,
+              "exp_net_r_nofund": -0.3994,
+              "avg_funding_r": 0.0128,
+              "exp_net_r": -0.4122,
+              "sum_net_r": -4.12,
+              "pf_net": 0.377
+            },
+            "oos_2026": {
+              "n": 4,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.0625,
+              "exp_net_r_nofund": -0.0358,
+              "avg_funding_r": -0.0034,
+              "exp_net_r": -0.0324,
+              "sum_net_r": -0.13,
+              "pf_net": 0.943
+            },
+            "f1": {
+              "n": 9,
+              "win_rate_net_pct": 44.44,
+              "exp_gross_r": -0.3718,
+              "exp_net_r_nofund": -0.466,
+              "avg_funding_r": 0.0175,
+              "exp_net_r": -0.4835,
+              "sum_net_r": -4.35,
+              "pf_net": 0.219
+            },
+            "f4": {
+              "n": 5,
+              "win_rate_net_pct": 40.0,
+              "exp_gross_r": 0.1,
+              "exp_net_r_nofund": 0.0113,
+              "avg_funding_r": -0.0086,
+              "exp_net_r": 0.0199,
+              "sum_net_r": 0.1,
+              "pf_net": 1.03
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 14,
+              "n_taken": 14,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -4.24,
+              "max_dd_pct": 6.44,
+              "sharpe": -0.65,
+              "pf": 0.521,
+              "win_rate_pct": 42.86
+            },
+            "is_2024_2025": {
+              "n_signals": 10,
+              "n_taken": 10,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -4.09,
+              "max_dd_pct": 6.44,
+              "sharpe": -1.02,
+              "pf": 0.377,
+              "win_rate_pct": 40.0
+            },
+            "oos_2026": {
+              "n_signals": 4,
+              "n_taken": 4,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -0.16,
+              "max_dd_pct": 2.25,
+              "sharpe": -0.07,
+              "pf": 0.943,
+              "win_rate_pct": 50.0
+            }
+          }
+        },
+        "1D": {
+          "signal": {
+            "full": {
+              "n": 3,
+              "win_rate_net_pct": 66.67,
+              "exp_gross_r": 0.4167,
+              "exp_net_r_nofund": 0.3378,
+              "avg_funding_r": -0.016,
+              "exp_net_r": 0.3538,
+              "sum_net_r": 1.06,
+              "pf_net": 2.016
+            },
+            "is_2024_2025": {
+              "n": 0,
+              "win_rate_net_pct": 0.0,
+              "exp_gross_r": 0.0,
+              "exp_net_r_nofund": 0.0,
+              "avg_funding_r": 0.0,
+              "exp_net_r": 0.0,
+              "sum_net_r": 0.0,
+              "pf_net": 0.0
+            },
+            "oos_2026": {
+              "n": 3,
+              "win_rate_net_pct": 66.67,
+              "exp_gross_r": 0.4167,
+              "exp_net_r_nofund": 0.3378,
+              "avg_funding_r": -0.016,
+              "exp_net_r": 0.3538,
+              "sum_net_r": 1.06,
+              "pf_net": 2.016
+            },
+            "f1": {
+              "n": 1,
+              "win_rate_net_pct": 100.0,
+              "exp_gross_r": 0.5,
+              "exp_net_r_nofund": 0.4236,
+              "avg_funding_r": 0.0583,
+              "exp_net_r": 0.3653,
+              "sum_net_r": 0.37,
+              "pf_net": 99.0
+            },
+            "f4": {
+              "n": 2,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.375,
+              "exp_net_r_nofund": 0.2949,
+              "avg_funding_r": -0.0532,
+              "exp_net_r": 0.3481,
+              "sum_net_r": 0.7,
+              "pf_net": 1.667
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 3,
+              "n_taken": 3,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 1.05,
+              "max_dd_pct": 1.04,
+              "sharpe": 1.34,
+              "pf": 2.016,
+              "win_rate_pct": 66.67
+            },
+            "is_2024_2025": {
+              "n_signals": 0,
+              "n_taken": 0,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 0.0,
+              "max_dd_pct": 0.0,
+              "sharpe": 0.0,
+              "pf": 0.0,
+              "win_rate_pct": 0.0
+            },
+            "oos_2026": {
+              "n_signals": 3,
+              "n_taken": 3,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 1.05,
+              "max_dd_pct": 1.04,
+              "sharpe": 1.34,
+              "pf": 2.016,
+              "win_rate_pct": 66.67
+            }
+          }
+        }
+      }
+    },
+    "ModeA_d1h4_fix2R": {
+      "desc": "模式A：1D&4H同向+跳过14D中段+D6自动选位 (固定2R)",
+      "timeframes": {
+        "15m": {
+          "signal": {
+            "full": {
+              "n": 4,
+              "win_rate_net_pct": 75.0,
+              "exp_gross_r": 1.25,
+              "exp_net_r_nofund": 1.1739,
+              "avg_funding_r": -0.0202,
+              "exp_net_r": 1.1942,
+              "sum_net_r": 4.78,
+              "pf_net": 5.432
+            },
+            "is_2024_2025": {
+              "n": 2,
+              "win_rate_net_pct": 100.0,
+              "exp_gross_r": 2.0,
+              "exp_net_r_nofund": 1.9243,
+              "avg_funding_r": -0.0322,
+              "exp_net_r": 1.9564,
+              "sum_net_r": 3.91,
+              "pf_net": 99.0
+            },
+            "oos_2026": {
+              "n": 2,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.5,
+              "exp_net_r_nofund": 0.4236,
+              "avg_funding_r": -0.0083,
+              "exp_net_r": 0.4319,
+              "sum_net_r": 0.86,
+              "pf_net": 1.802
+            },
+            "f1": {
+              "n": 0,
+              "win_rate_net_pct": 0.0,
+              "exp_gross_r": 0.0,
+              "exp_net_r_nofund": 0.0,
+              "avg_funding_r": 0.0,
+              "exp_net_r": 0.0,
+              "sum_net_r": 0.0,
+              "pf_net": 0.0
+            },
+            "f4": {
+              "n": 4,
+              "win_rate_net_pct": 75.0,
+              "exp_gross_r": 1.25,
+              "exp_net_r_nofund": 1.1739,
+              "avg_funding_r": -0.0202,
+              "exp_net_r": 1.1942,
+              "sum_net_r": 4.78,
+              "pf_net": 5.432
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 4,
+              "n_taken": 4,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 4.83,
+              "max_dd_pct": 1.08,
+              "sharpe": 0.88,
+              "pf": 5.432,
+              "win_rate_pct": 75.0
+            },
+            "is_2024_2025": {
+              "n_signals": 2,
+              "n_taken": 2,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 3.95,
+              "max_dd_pct": 0.0,
+              "sharpe": 1.3,
+              "pf": 99.0,
+              "win_rate_pct": 100.0
+            },
+            "oos_2026": {
+              "n_signals": 2,
+              "n_taken": 2,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 0.84,
+              "max_dd_pct": 1.08,
+              "sharpe": 2.36,
+              "pf": 1.802,
+              "win_rate_pct": 50.0
+            }
+          }
+        },
+        "1H": {
+          "signal": {
+            "full": {
+              "n": 6,
+              "win_rate_net_pct": 33.33,
+              "exp_gross_r": 0.0,
+              "exp_net_r_nofund": -0.0814,
+              "avg_funding_r": -0.0185,
+              "exp_net_r": -0.0629,
+              "sum_net_r": -0.38,
+              "pf_net": 0.913
+            },
+            "is_2024_2025": {
+              "n": 5,
+              "win_rate_net_pct": 40.0,
+              "exp_gross_r": 0.2,
+              "exp_net_r_nofund": 0.12,
+              "avg_funding_r": -0.0211,
+              "exp_net_r": 0.1411,
+              "sum_net_r": 0.71,
+              "pf_net": 1.218
+            },
+            "oos_2026": {
+              "n": 1,
+              "win_rate_net_pct": 0.0,
+              "exp_gross_r": -1.0,
+              "exp_net_r_nofund": -1.0881,
+              "avg_funding_r": -0.0052,
+              "exp_net_r": -1.0829,
+              "sum_net_r": -1.08,
+              "pf_net": 0.0
+            },
+            "f1": {
+              "n": 1,
+              "win_rate_net_pct": 0.0,
+              "exp_gross_r": -1.0,
+              "exp_net_r_nofund": -1.0944,
+              "avg_funding_r": 0.0,
+              "exp_net_r": -1.0944,
+              "sum_net_r": -1.09,
+              "pf_net": 0.0
+            },
+            "f4": {
+              "n": 5,
+              "win_rate_net_pct": 40.0,
+              "exp_gross_r": 0.2,
+              "exp_net_r_nofund": 0.1213,
+              "avg_funding_r": -0.0221,
+              "exp_net_r": 0.1434,
+              "sum_net_r": 0.72,
+              "pf_net": 1.223
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 6,
+              "n_taken": 6,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -0.44,
+              "max_dd_pct": 2.17,
+              "sharpe": -0.08,
+              "pf": 0.913,
+              "win_rate_pct": 33.33
+            },
+            "is_2024_2025": {
+              "n_signals": 5,
+              "n_taken": 5,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 0.65,
+              "max_dd_pct": 2.13,
+              "sharpe": 0.17,
+              "pf": 1.218,
+              "win_rate_pct": 40.0
+            },
+            "oos_2026": {
+              "n_signals": 1,
+              "n_taken": 1,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -1.08,
+              "max_dd_pct": 1.08,
+              "sharpe": 0.0,
+              "pf": 0.0,
+              "win_rate_pct": 0.0
+            }
+          }
+        },
+        "4H": {
+          "signal": {
+            "full": {
+              "n": 6,
+              "win_rate_net_pct": 33.33,
+              "exp_gross_r": -0.4784,
+              "exp_net_r_nofund": -0.581,
+              "avg_funding_r": 0.0193,
+              "exp_net_r": -0.6003,
+              "sum_net_r": -3.6,
+              "pf_net": 0.188
+            },
+            "is_2024_2025": {
+              "n": 5,
+              "win_rate_net_pct": 40.0,
+              "exp_gross_r": -0.3741,
+              "exp_net_r_nofund": -0.4716,
+              "avg_funding_r": 0.0262,
+              "exp_net_r": -0.4978,
+              "sum_net_r": -2.49,
+              "pf_net": 0.251
+            },
+            "oos_2026": {
+              "n": 1,
+              "win_rate_net_pct": 0.0,
+              "exp_gross_r": -1.0,
+              "exp_net_r_nofund": -1.1277,
+              "avg_funding_r": -0.015,
+              "exp_net_r": -1.1127,
+              "sum_net_r": -1.11,
+              "pf_net": 0.0
+            },
+            "f1": {
+              "n": 5,
+              "win_rate_net_pct": 40.0,
+              "exp_gross_r": -0.3741,
+              "exp_net_r_nofund": -0.4716,
+              "avg_funding_r": 0.0262,
+              "exp_net_r": -0.4978,
+              "sum_net_r": -2.49,
+              "pf_net": 0.251
+            },
+            "f4": {
+              "n": 1,
+              "win_rate_net_pct": 0.0,
+              "exp_gross_r": -1.0,
+              "exp_net_r_nofund": -1.1277,
+              "avg_funding_r": -0.015,
+              "exp_net_r": -1.1127,
+              "sum_net_r": -1.11,
+              "pf_net": 0.0
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 6,
+              "n_taken": 6,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -3.56,
+              "max_dd_pct": 3.57,
+              "sharpe": -0.99,
+              "pf": 0.188,
+              "win_rate_pct": 33.33
+            },
+            "is_2024_2025": {
+              "n_signals": 5,
+              "n_taken": 5,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -2.48,
+              "max_dd_pct": 3.29,
+              "sharpe": -1.05,
+              "pf": 0.251,
+              "win_rate_pct": 40.0
+            },
+            "oos_2026": {
+              "n_signals": 1,
+              "n_taken": 1,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -1.11,
+              "max_dd_pct": 1.11,
+              "sharpe": 0.0,
+              "pf": 0.0,
+              "win_rate_pct": 0.0
+            }
+          }
+        },
+        "1D": {
+          "signal": {
+            "full": {
+              "n": 3,
+              "win_rate_net_pct": 33.33,
+              "exp_gross_r": 0.0,
+              "exp_net_r_nofund": -0.0849,
+              "avg_funding_r": -0.0007,
+              "exp_net_r": -0.0842,
+              "sum_net_r": -0.25,
+              "pf_net": 0.885
+            },
+            "is_2024_2025": {
+              "n": 0,
+              "win_rate_net_pct": 0.0,
+              "exp_gross_r": 0.0,
+              "exp_net_r_nofund": 0.0,
+              "avg_funding_r": 0.0,
+              "exp_net_r": 0.0,
+              "sum_net_r": 0.0,
+              "pf_net": 0.0
+            },
+            "oos_2026": {
+              "n": 3,
+              "win_rate_net_pct": 33.33,
+              "exp_gross_r": 0.0,
+              "exp_net_r_nofund": -0.0849,
+              "avg_funding_r": -0.0007,
+              "exp_net_r": -0.0842,
+              "sum_net_r": -0.25,
+              "pf_net": 0.885
+            },
+            "f1": {
+              "n": 1,
+              "win_rate_net_pct": 0.0,
+              "exp_gross_r": -1.0,
+              "exp_net_r_nofund": -1.0944,
+              "avg_funding_r": 0.0667,
+              "exp_net_r": -1.1611,
+              "sum_net_r": -1.16,
+              "pf_net": 0.0
+            },
+            "f4": {
+              "n": 2,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.5,
+              "exp_net_r_nofund": 0.4199,
+              "avg_funding_r": -0.0344,
+              "exp_net_r": 0.4543,
+              "sum_net_r": 0.91,
+              "pf_net": 1.87
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 3,
+              "n_taken": 3,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -0.28,
+              "max_dd_pct": 1.16,
+              "sharpe": -0.26,
+              "pf": 0.885,
+              "win_rate_pct": 33.33
+            },
+            "is_2024_2025": {
+              "n_signals": 0,
+              "n_taken": 0,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 0.0,
+              "max_dd_pct": 0.0,
+              "sharpe": 0.0,
+              "pf": 0.0,
+              "win_rate_pct": 0.0
+            },
+            "oos_2026": {
+              "n_signals": 3,
+              "n_taken": 3,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -0.28,
+              "max_dd_pct": 1.16,
+              "sharpe": -0.26,
+              "pf": 0.885,
+              "win_rate_pct": 33.33
+            }
+          }
+        }
+      }
+    },
+    "ModeA_d1h4_part": {
+      "desc": "模式A：1D&4H同向+跳过14D中段+D6自动选位 (1R平半+BE+2.5R)",
+      "timeframes": {
+        "15m": {
+          "signal": {
+            "full": {
+              "n": 4,
+              "win_rate_net_pct": 75.0,
+              "exp_gross_r": 0.9311,
+              "exp_net_r_nofund": 0.8506,
+              "avg_funding_r": -0.0207,
+              "exp_net_r": 0.8713,
+              "sum_net_r": 3.49,
+              "pf_net": 4.234
+            },
+            "is_2024_2025": {
+              "n": 2,
+              "win_rate_net_pct": 100.0,
+              "exp_gross_r": 1.4873,
+              "exp_net_r_nofund": 1.4025,
+              "avg_funding_r": -0.0316,
+              "exp_net_r": 1.4342,
+              "sum_net_r": 2.87,
+              "pf_net": 99.0
+            },
+            "oos_2026": {
+              "n": 2,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.375,
+              "exp_net_r_nofund": 0.2986,
+              "avg_funding_r": -0.0097,
+              "exp_net_r": 0.3083,
+              "sum_net_r": 0.62,
+              "pf_net": 1.572
+            },
+            "f1": {
+              "n": 0,
+              "win_rate_net_pct": 0.0,
+              "exp_gross_r": 0.0,
+              "exp_net_r_nofund": 0.0,
+              "avg_funding_r": 0.0,
+              "exp_net_r": 0.0,
+              "sum_net_r": 0.0,
+              "pf_net": 0.0
+            },
+            "f4": {
+              "n": 4,
+              "win_rate_net_pct": 75.0,
+              "exp_gross_r": 0.9311,
+              "exp_net_r_nofund": 0.8506,
+              "avg_funding_r": -0.0207,
+              "exp_net_r": 0.8713,
+              "sum_net_r": 3.49,
+              "pf_net": 4.234
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 4,
+              "n_taken": 4,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 3.5,
+              "max_dd_pct": 1.08,
+              "sharpe": 0.79,
+              "pf": 4.234,
+              "win_rate_pct": 75.0
+            },
+            "is_2024_2025": {
+              "n_signals": 2,
+              "n_taken": 2,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 2.89,
+              "max_dd_pct": 0.0,
+              "sharpe": 1.28,
+              "pf": 99.0,
+              "win_rate_pct": 100.0
+            },
+            "oos_2026": {
+              "n_signals": 2,
+              "n_taken": 2,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 0.6,
+              "max_dd_pct": 1.08,
+              "sharpe": 1.77,
+              "pf": 1.572,
+              "win_rate_pct": 50.0
+            }
+          }
+        },
+        "1H": {
+          "signal": {
+            "full": {
+              "n": 6,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.0986,
+              "exp_net_r_nofund": 0.0172,
+              "avg_funding_r": -0.0124,
+              "exp_net_r": 0.0297,
+              "sum_net_r": 0.18,
+              "pf_net": 1.054
+            },
+            "is_2024_2025": {
+              "n": 5,
+              "win_rate_net_pct": 60.0,
+              "exp_gross_r": 0.3183,
+              "exp_net_r_nofund": 0.2383,
+              "avg_funding_r": -0.0139,
+              "exp_net_r": 0.2522,
+              "sum_net_r": 1.26,
+              "pf_net": 1.576
+            },
+            "oos_2026": {
+              "n": 1,
+              "win_rate_net_pct": 0.0,
+              "exp_gross_r": -1.0,
+              "exp_net_r_nofund": -1.0881,
+              "avg_funding_r": -0.0052,
+              "exp_net_r": -1.0829,
+              "sum_net_r": -1.08,
+              "pf_net": 0.0
+            },
+            "f1": {
+              "n": 1,
+              "win_rate_net_pct": 0.0,
+              "exp_gross_r": -1.0,
+              "exp_net_r_nofund": -1.0944,
+              "avg_funding_r": 0.0,
+              "exp_net_r": -1.0944,
+              "sum_net_r": -1.09,
+              "pf_net": 0.0
+            },
+            "f4": {
+              "n": 5,
+              "win_rate_net_pct": 60.0,
+              "exp_gross_r": 0.3183,
+              "exp_net_r_nofund": 0.2396,
+              "avg_funding_r": -0.0149,
+              "exp_net_r": 0.2545,
+              "sum_net_r": 1.27,
+              "pf_net": 1.584
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 6,
+              "n_taken": 6,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 0.14,
+              "max_dd_pct": 2.17,
+              "sharpe": 0.04,
+              "pf": 1.054,
+              "win_rate_pct": 50.0
+            },
+            "is_2024_2025": {
+              "n_signals": 5,
+              "n_taken": 5,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 1.23,
+              "max_dd_pct": 1.09,
+              "sharpe": 0.37,
+              "pf": 1.576,
+              "win_rate_pct": 60.0
+            },
+            "oos_2026": {
+              "n_signals": 1,
+              "n_taken": 1,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -1.08,
+              "max_dd_pct": 1.08,
+              "sharpe": 0.0,
+              "pf": 0.0,
+              "win_rate_pct": 0.0
+            }
+          }
+        },
+        "4H": {
+          "signal": {
+            "full": {
+              "n": 6,
+              "win_rate_net_pct": 33.33,
+              "exp_gross_r": -0.5578,
+              "exp_net_r_nofund": -0.6573,
+              "avg_funding_r": 0.017,
+              "exp_net_r": -0.6743,
+              "sum_net_r": -4.05,
+              "pf_net": 0.088
+            },
+            "is_2024_2025": {
+              "n": 5,
+              "win_rate_net_pct": 40.0,
+              "exp_gross_r": -0.4693,
+              "exp_net_r_nofund": -0.5632,
+              "avg_funding_r": 0.0234,
+              "exp_net_r": -0.5866,
+              "sum_net_r": -2.93,
+              "pf_net": 0.117
+            },
+            "oos_2026": {
+              "n": 1,
+              "win_rate_net_pct": 0.0,
+              "exp_gross_r": -1.0,
+              "exp_net_r_nofund": -1.1277,
+              "avg_funding_r": -0.015,
+              "exp_net_r": -1.1127,
+              "sum_net_r": -1.11,
+              "pf_net": 0.0
+            },
+            "f1": {
+              "n": 5,
+              "win_rate_net_pct": 40.0,
+              "exp_gross_r": -0.4693,
+              "exp_net_r_nofund": -0.5632,
+              "avg_funding_r": 0.0234,
+              "exp_net_r": -0.5866,
+              "sum_net_r": -2.93,
+              "pf_net": 0.117
+            },
+            "f4": {
+              "n": 1,
+              "win_rate_net_pct": 0.0,
+              "exp_gross_r": -1.0,
+              "exp_net_r_nofund": -1.1277,
+              "avg_funding_r": -0.015,
+              "exp_net_r": -1.1127,
+              "sum_net_r": -1.11,
+              "pf_net": 0.0
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 6,
+              "n_taken": 6,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -3.99,
+              "max_dd_pct": 3.99,
+              "sharpe": -1.17,
+              "pf": 0.088,
+              "win_rate_pct": 33.33
+            },
+            "is_2024_2025": {
+              "n_signals": 5,
+              "n_taken": 5,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -2.91,
+              "max_dd_pct": 3.29,
+              "sharpe": -1.33,
+              "pf": 0.117,
+              "win_rate_pct": 40.0
+            },
+            "oos_2026": {
+              "n_signals": 1,
+              "n_taken": 1,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -1.11,
+              "max_dd_pct": 1.11,
+              "sharpe": 0.0,
+              "pf": 0.0,
+              "win_rate_pct": 0.0
+            }
+          }
+        },
+        "1D": {
+          "signal": {
+            "full": {
+              "n": 3,
+              "win_rate_net_pct": 66.67,
+              "exp_gross_r": 0.4167,
+              "exp_net_r_nofund": 0.3378,
+              "avg_funding_r": -0.016,
+              "exp_net_r": 0.3538,
+              "sum_net_r": 1.06,
+              "pf_net": 2.016
+            },
+            "is_2024_2025": {
+              "n": 0,
+              "win_rate_net_pct": 0.0,
+              "exp_gross_r": 0.0,
+              "exp_net_r_nofund": 0.0,
+              "avg_funding_r": 0.0,
+              "exp_net_r": 0.0,
+              "sum_net_r": 0.0,
+              "pf_net": 0.0
+            },
+            "oos_2026": {
+              "n": 3,
+              "win_rate_net_pct": 66.67,
+              "exp_gross_r": 0.4167,
+              "exp_net_r_nofund": 0.3378,
+              "avg_funding_r": -0.016,
+              "exp_net_r": 0.3538,
+              "sum_net_r": 1.06,
+              "pf_net": 2.016
+            },
+            "f1": {
+              "n": 1,
+              "win_rate_net_pct": 100.0,
+              "exp_gross_r": 0.5,
+              "exp_net_r_nofund": 0.4236,
+              "avg_funding_r": 0.0583,
+              "exp_net_r": 0.3653,
+              "sum_net_r": 0.37,
+              "pf_net": 99.0
+            },
+            "f4": {
+              "n": 2,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.375,
+              "exp_net_r_nofund": 0.2949,
+              "avg_funding_r": -0.0532,
+              "exp_net_r": 0.3481,
+              "sum_net_r": 0.7,
+              "pf_net": 1.667
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 3,
+              "n_taken": 3,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 1.05,
+              "max_dd_pct": 1.04,
+              "sharpe": 1.34,
+              "pf": 2.016,
+              "win_rate_pct": 66.67
+            },
+            "is_2024_2025": {
+              "n_signals": 0,
+              "n_taken": 0,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 0.0,
+              "max_dd_pct": 0.0,
+              "sharpe": 0.0,
+              "pf": 0.0,
+              "win_rate_pct": 0.0
+            },
+            "oos_2026": {
+              "n_signals": 3,
+              "n_taken": 3,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 1.05,
+              "max_dd_pct": 1.04,
+              "sharpe": 1.34,
+              "pf": 2.016,
+              "win_rate_pct": 66.67
+            }
+          }
+        }
+      }
+    },
+    "ModeB_d6_fix2R": {
+      "desc": "模式B：f8_plan+grok_patch判向(72h)+D6自动选位 (固定2R)",
+      "timeframes": {
+        "15m": {
+          "signal": {
+            "full": {
+              "n": 65,
+              "win_rate_net_pct": 38.46,
+              "exp_gross_r": 0.0584,
+              "exp_net_r_nofund": -0.0302,
+              "avg_funding_r": 0.0088,
+              "exp_net_r": -0.039,
+              "sum_net_r": -2.54,
+              "pf_net": 0.94
+            },
+            "is_2024_2025": {
+              "n": 45,
+              "win_rate_net_pct": 24.44,
+              "exp_gross_r": -0.3292,
+              "exp_net_r_nofund": -0.422,
+              "avg_funding_r": 0.0099,
+              "exp_net_r": -0.4318,
+              "sum_net_r": -19.43,
+              "pf_net": 0.451
+            },
+            "oos_2026": {
+              "n": 20,
+              "win_rate_net_pct": 70.0,
+              "exp_gross_r": 0.9305,
+              "exp_net_r_nofund": 0.8512,
+              "avg_funding_r": 0.0064,
+              "exp_net_r": 0.8448,
+              "sum_net_r": 16.9,
+              "pf_net": 3.567
+            },
+            "f1": {
+              "n": 48,
+              "win_rate_net_pct": 33.33,
+              "exp_gross_r": -0.0772,
+              "exp_net_r_nofund": -0.1676,
+              "avg_funding_r": 0.0188,
+              "exp_net_r": -0.1864,
+              "sum_net_r": -8.95,
+              "pf_net": 0.731
+            },
+            "f4": {
+              "n": 17,
+              "win_rate_net_pct": 52.94,
+              "exp_gross_r": 0.4412,
+              "exp_net_r_nofund": 0.3578,
+              "avg_funding_r": -0.0195,
+              "exp_net_r": 0.3773,
+              "sum_net_r": 6.41,
+              "pf_net": 1.739
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 65,
+              "n_taken": 65,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -3.11,
+              "max_dd_pct": 19.63,
+              "sharpe": -0.14,
+              "pf": 0.94,
+              "win_rate_pct": 38.46
+            },
+            "is_2024_2025": {
+              "n_signals": 45,
+              "n_taken": 45,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -17.95,
+              "max_dd_pct": 19.63,
+              "sharpe": -1.65,
+              "pf": 0.451,
+              "win_rate_pct": 24.44
+            },
+            "oos_2026": {
+              "n_signals": 20,
+              "n_taken": 20,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 18.09,
+              "max_dd_pct": 1.12,
+              "sharpe": 2.6,
+              "pf": 3.567,
+              "win_rate_pct": 70.0
+            }
+          }
+        },
+        "1H": {
+          "signal": {
+            "full": {
+              "n": 59,
+              "win_rate_net_pct": 47.46,
+              "exp_gross_r": 0.2716,
+              "exp_net_r_nofund": 0.185,
+              "avg_funding_r": 0.0156,
+              "exp_net_r": 0.1694,
+              "sum_net_r": 9.99,
+              "pf_net": 1.307
+            },
+            "is_2024_2025": {
+              "n": 40,
+              "win_rate_net_pct": 47.5,
+              "exp_gross_r": 0.2648,
+              "exp_net_r_nofund": 0.1771,
+              "avg_funding_r": 0.0165,
+              "exp_net_r": 0.1606,
+              "sum_net_r": 6.42,
+              "pf_net": 1.285
+            },
+            "oos_2026": {
+              "n": 19,
+              "win_rate_net_pct": 47.37,
+              "exp_gross_r": 0.2861,
+              "exp_net_r_nofund": 0.2015,
+              "avg_funding_r": 0.0137,
+              "exp_net_r": 0.1877,
+              "sum_net_r": 3.57,
+              "pf_net": 1.358
+            },
+            "f1": {
+              "n": 47,
+              "win_rate_net_pct": 46.81,
+              "exp_gross_r": 0.2133,
+              "exp_net_r_nofund": 0.1247,
+              "avg_funding_r": 0.0243,
+              "exp_net_r": 0.1003,
+              "sum_net_r": 4.72,
+              "pf_net": 1.181
+            },
+            "f4": {
+              "n": 12,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.5,
+              "exp_net_r_nofund": 0.4212,
+              "avg_funding_r": -0.0185,
+              "exp_net_r": 0.4397,
+              "sum_net_r": 5.28,
+              "pf_net": 1.818
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 59,
+              "n_taken": 59,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 9.82,
+              "max_dd_pct": 5.34,
+              "sharpe": 0.55,
+              "pf": 1.307,
+              "win_rate_pct": 47.46
+            },
+            "is_2024_2025": {
+              "n_signals": 40,
+              "n_taken": 40,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 6.21,
+              "max_dd_pct": 4.98,
+              "sharpe": 0.51,
+              "pf": 1.285,
+              "win_rate_pct": 47.5
+            },
+            "oos_2026": {
+              "n_signals": 19,
+              "n_taken": 19,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 3.4,
+              "max_dd_pct": 5.34,
+              "sharpe": 0.64,
+              "pf": 1.358,
+              "win_rate_pct": 47.37
+            }
+          }
+        },
+        "4H": {
+          "signal": {
+            "full": {
+              "n": 55,
+              "win_rate_net_pct": 38.18,
+              "exp_gross_r": 0.0415,
+              "exp_net_r_nofund": -0.0507,
+              "avg_funding_r": 0.0115,
+              "exp_net_r": -0.0622,
+              "sum_net_r": -3.42,
+              "pf_net": 0.899
+            },
+            "is_2024_2025": {
+              "n": 39,
+              "win_rate_net_pct": 35.9,
+              "exp_gross_r": -0.056,
+              "exp_net_r_nofund": -0.1472,
+              "avg_funding_r": 0.0117,
+              "exp_net_r": -0.1589,
+              "sum_net_r": -6.2,
+              "pf_net": 0.755
+            },
+            "oos_2026": {
+              "n": 16,
+              "win_rate_net_pct": 43.75,
+              "exp_gross_r": 0.2792,
+              "exp_net_r_nofund": 0.1844,
+              "avg_funding_r": 0.0112,
+              "exp_net_r": 0.1733,
+              "sum_net_r": 2.77,
+              "pf_net": 1.315
+            },
+            "f1": {
+              "n": 40,
+              "win_rate_net_pct": 37.5,
+              "exp_gross_r": 0.0,
+              "exp_net_r_nofund": -0.0932,
+              "avg_funding_r": 0.0242,
+              "exp_net_r": -0.1174,
+              "sum_net_r": -4.7,
+              "pf_net": 0.81
+            },
+            "f4": {
+              "n": 15,
+              "win_rate_net_pct": 40.0,
+              "exp_gross_r": 0.1521,
+              "exp_net_r_nofund": 0.0625,
+              "avg_funding_r": -0.0224,
+              "exp_net_r": 0.0849,
+              "sum_net_r": 1.27,
+              "pf_net": 1.136
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 55,
+              "n_taken": 55,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -3.81,
+              "max_dd_pct": 15.51,
+              "sharpe": -0.22,
+              "pf": 0.899,
+              "win_rate_pct": 38.18
+            },
+            "is_2024_2025": {
+              "n_signals": 39,
+              "n_taken": 39,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -6.3,
+              "max_dd_pct": 15.51,
+              "sharpe": -0.6,
+              "pf": 0.755,
+              "win_rate_pct": 35.9
+            },
+            "oos_2026": {
+              "n_signals": 16,
+              "n_taken": 16,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 2.66,
+              "max_dd_pct": 4.61,
+              "sharpe": 0.52,
+              "pf": 1.315,
+              "win_rate_pct": 43.75
+            }
+          }
+        },
+        "1D": {
+          "signal": {
+            "full": {
+              "n": 6,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.5,
+              "exp_net_r_nofund": 0.4159,
+              "avg_funding_r": 0.0231,
+              "exp_net_r": 0.3929,
+              "sum_net_r": 2.36,
+              "pf_net": 1.715
+            },
+            "is_2024_2025": {
+              "n": 4,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.5,
+              "exp_net_r_nofund": 0.4258,
+              "avg_funding_r": 0.012,
+              "exp_net_r": 0.4137,
+              "sum_net_r": 1.65,
+              "pf_net": 1.761
+            },
+            "oos_2026": {
+              "n": 2,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.5,
+              "exp_net_r_nofund": 0.3963,
+              "avg_funding_r": 0.0452,
+              "exp_net_r": 0.3511,
+              "sum_net_r": 0.7,
+              "pf_net": 1.625
+            },
+            "f1": {
+              "n": 4,
+              "win_rate_net_pct": 75.0,
+              "exp_gross_r": 1.25,
+              "exp_net_r_nofund": 1.1848,
+              "avg_funding_r": 0.0454,
+              "exp_net_r": 1.1394,
+              "sum_net_r": 4.56,
+              "pf_net": 5.15
+            },
+            "f4": {
+              "n": 2,
+              "win_rate_net_pct": 0.0,
+              "exp_gross_r": -1.0,
+              "exp_net_r_nofund": -1.1217,
+              "avg_funding_r": -0.0215,
+              "exp_net_r": -1.1003,
+              "sum_net_r": -2.2,
+              "pf_net": 0.0
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 6,
+              "n_taken": 6,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 2.31,
+              "max_dd_pct": 2.21,
+              "sharpe": 0.48,
+              "pf": 1.715,
+              "win_rate_pct": 50.0
+            },
+            "is_2024_2025": {
+              "n_signals": 4,
+              "n_taken": 4,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 1.62,
+              "max_dd_pct": 1.1,
+              "sharpe": 0.66,
+              "pf": 1.761,
+              "win_rate_pct": 50.0
+            },
+            "oos_2026": {
+              "n_signals": 2,
+              "n_taken": 2,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 0.68,
+              "max_dd_pct": 1.12,
+              "sharpe": 1.44,
+              "pf": 1.625,
+              "win_rate_pct": 50.0
+            }
+          }
+        }
+      }
+    },
+    "ModeB_d6_part": {
+      "desc": "模式B：f8_plan+grok_patch判向(72h)+D6自动选位 (1R平半+BE+2.5R)",
+      "timeframes": {
+        "15m": {
+          "signal": {
+            "full": {
+              "n": 65,
+              "win_rate_net_pct": 49.23,
+              "exp_gross_r": -0.0291,
+              "exp_net_r_nofund": -0.1174,
+              "avg_funding_r": 0.0066,
+              "exp_net_r": -0.1239,
+              "sum_net_r": -8.06,
+              "pf_net": 0.779
+            },
+            "is_2024_2025": {
+              "n": 45,
+              "win_rate_net_pct": 40.0,
+              "exp_gross_r": -0.2791,
+              "exp_net_r_nofund": -0.3697,
+              "avg_funding_r": 0.0064,
+              "exp_net_r": -0.3762,
+              "sum_net_r": -16.93,
+              "pf_net": 0.433
+            },
+            "oos_2026": {
+              "n": 20,
+              "win_rate_net_pct": 70.0,
+              "exp_gross_r": 0.5332,
+              "exp_net_r_nofund": 0.4504,
+              "avg_funding_r": 0.0068,
+              "exp_net_r": 0.4436,
+              "sum_net_r": 8.87,
+              "pf_net": 2.348
+            },
+            "f1": {
+              "n": 48,
+              "win_rate_net_pct": 41.67,
+              "exp_gross_r": -0.2451,
+              "exp_net_r_nofund": -0.3369,
+              "avg_funding_r": 0.0143,
+              "exp_net_r": -0.3513,
+              "sum_net_r": -16.86,
+              "pf_net": 0.456
+            },
+            "f4": {
+              "n": 17,
+              "win_rate_net_pct": 70.59,
+              "exp_gross_r": 0.5806,
+              "exp_net_r_nofund": 0.5025,
+              "avg_funding_r": -0.0154,
+              "exp_net_r": 0.5179,
+              "sum_net_r": 8.81,
+              "pf_net": 2.616
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 65,
+              "n_taken": 65,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -8.12,
+              "max_dd_pct": 17.01,
+              "sharpe": -0.55,
+              "pf": 0.779,
+              "win_rate_pct": 49.23
+            },
+            "is_2024_2025": {
+              "n_signals": 45,
+              "n_taken": 45,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -15.77,
+              "max_dd_pct": 17.01,
+              "sharpe": -1.82,
+              "pf": 0.433,
+              "win_rate_pct": 40.0
+            },
+            "oos_2026": {
+              "n_signals": 20,
+              "n_taken": 20,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 9.08,
+              "max_dd_pct": 1.81,
+              "sharpe": 1.73,
+              "pf": 2.348,
+              "win_rate_pct": 70.0
+            }
+          }
+        },
+        "1H": {
+          "signal": {
+            "full": {
+              "n": 59,
+              "win_rate_net_pct": 55.93,
+              "exp_gross_r": 0.1965,
+              "exp_net_r_nofund": 0.1112,
+              "avg_funding_r": 0.0124,
+              "exp_net_r": 0.0988,
+              "sum_net_r": 5.83,
+              "pf_net": 1.217
+            },
+            "is_2024_2025": {
+              "n": 40,
+              "win_rate_net_pct": 55.0,
+              "exp_gross_r": 0.1343,
+              "exp_net_r_nofund": 0.0473,
+              "avg_funding_r": 0.0115,
+              "exp_net_r": 0.0358,
+              "sum_net_r": 1.43,
+              "pf_net": 1.075
+            },
+            "oos_2026": {
+              "n": 19,
+              "win_rate_net_pct": 57.89,
+              "exp_gross_r": 0.3275,
+              "exp_net_r_nofund": 0.2458,
+              "avg_funding_r": 0.0143,
+              "exp_net_r": 0.2315,
+              "sum_net_r": 4.4,
+              "pf_net": 1.561
+            },
+            "f1": {
+              "n": 47,
+              "win_rate_net_pct": 53.19,
+              "exp_gross_r": 0.1101,
+              "exp_net_r_nofund": 0.0227,
+              "avg_funding_r": 0.0193,
+              "exp_net_r": 0.0034,
+              "sum_net_r": 0.16,
+              "pf_net": 1.007
+            },
+            "f4": {
+              "n": 12,
+              "win_rate_net_pct": 66.67,
+              "exp_gross_r": 0.5351,
+              "exp_net_r_nofund": 0.4578,
+              "avg_funding_r": -0.0148,
+              "exp_net_r": 0.4726,
+              "sum_net_r": 5.67,
+              "pf_net": 2.312
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 59,
+              "n_taken": 59,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 5.57,
+              "max_dd_pct": 5.2,
+              "sharpe": 0.41,
+              "pf": 1.217,
+              "win_rate_pct": 55.93
+            },
+            "is_2024_2025": {
+              "n_signals": 40,
+              "n_taken": 40,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 1.2,
+              "max_dd_pct": 5.2,
+              "sharpe": 0.15,
+              "pf": 1.075,
+              "win_rate_pct": 55.0
+            },
+            "oos_2026": {
+              "n_signals": 19,
+              "n_taken": 19,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 4.32,
+              "max_dd_pct": 3.29,
+              "sharpe": 0.93,
+              "pf": 1.561,
+              "win_rate_pct": 57.89
+            }
+          }
+        },
+        "4H": {
+          "signal": {
+            "full": {
+              "n": 55,
+              "win_rate_net_pct": 49.09,
+              "exp_gross_r": -0.0564,
+              "exp_net_r_nofund": -0.1478,
+              "avg_funding_r": 0.0106,
+              "exp_net_r": -0.1584,
+              "sum_net_r": -8.71,
+              "pf_net": 0.703
+            },
+            "is_2024_2025": {
+              "n": 39,
+              "win_rate_net_pct": 48.72,
+              "exp_gross_r": -0.1489,
+              "exp_net_r_nofund": -0.239,
+              "avg_funding_r": 0.0105,
+              "exp_net_r": -0.2496,
+              "sum_net_r": -9.73,
+              "pf_net": 0.55
+            },
+            "oos_2026": {
+              "n": 16,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.1689,
+              "exp_net_r_nofund": 0.0748,
+              "avg_funding_r": 0.0109,
+              "exp_net_r": 0.0639,
+              "sum_net_r": 1.02,
+              "pf_net": 1.133
+            },
+            "f1": {
+              "n": 40,
+              "win_rate_net_pct": 47.5,
+              "exp_gross_r": -0.0884,
+              "exp_net_r_nofund": -0.18,
+              "avg_funding_r": 0.0202,
+              "exp_net_r": -0.2002,
+              "sum_net_r": -8.01,
+              "pf_net": 0.638
+            },
+            "f4": {
+              "n": 15,
+              "win_rate_net_pct": 53.33,
+              "exp_gross_r": 0.0289,
+              "exp_net_r_nofund": -0.0619,
+              "avg_funding_r": -0.015,
+              "exp_net_r": -0.0469,
+              "sum_net_r": -0.7,
+              "pf_net": 0.902
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 55,
+              "n_taken": 55,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -8.59,
+              "max_dd_pct": 15.36,
+              "sharpe": -0.71,
+              "pf": 0.703,
+              "win_rate_pct": 49.09
+            },
+            "is_2024_2025": {
+              "n_signals": 39,
+              "n_taken": 39,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -9.43,
+              "max_dd_pct": 15.36,
+              "sharpe": -1.24,
+              "pf": 0.55,
+              "win_rate_pct": 48.72
+            },
+            "oos_2026": {
+              "n_signals": 16,
+              "n_taken": 16,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 0.93,
+              "max_dd_pct": 5.27,
+              "sharpe": 0.23,
+              "pf": 1.133,
+              "win_rate_pct": 50.0
+            }
+          }
+        },
+        "1D": {
+          "signal": {
+            "full": {
+              "n": 6,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.1075,
+              "exp_net_r_nofund": 0.0175,
+              "avg_funding_r": 0.0192,
+              "exp_net_r": -0.0016,
+              "sum_net_r": -0.01,
+              "pf_net": 0.997
+            },
+            "is_2024_2025": {
+              "n": 4,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.0625,
+              "exp_net_r_nofund": -0.0161,
+              "avg_funding_r": 0.0145,
+              "exp_net_r": -0.0306,
+              "sum_net_r": -0.12,
+              "pf_net": 0.944
+            },
+            "oos_2026": {
+              "n": 2,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.1975,
+              "exp_net_r_nofund": 0.0848,
+              "avg_funding_r": 0.0285,
+              "exp_net_r": 0.0563,
+              "sum_net_r": 0.11,
+              "pf_net": 1.1
+            },
+            "f1": {
+              "n": 4,
+              "win_rate_net_pct": 75.0,
+              "exp_gross_r": 0.6613,
+              "exp_net_r_nofund": 0.5872,
+              "avg_funding_r": 0.0395,
+              "exp_net_r": 0.5477,
+              "sum_net_r": 2.19,
+              "pf_net": 2.995
+            },
+            "f4": {
+              "n": 2,
+              "win_rate_net_pct": 0.0,
+              "exp_gross_r": -1.0,
+              "exp_net_r_nofund": -1.1217,
+              "avg_funding_r": -0.0215,
+              "exp_net_r": -1.1003,
+              "sum_net_r": -2.2,
+              "pf_net": 0.0
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 6,
+              "n_taken": 6,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -0.05,
+              "max_dd_pct": 2.21,
+              "sharpe": -0.0,
+              "pf": 0.997,
+              "win_rate_pct": 50.0
+            },
+            "is_2024_2025": {
+              "n_signals": 4,
+              "n_taken": 4,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -0.15,
+              "max_dd_pct": 1.1,
+              "sharpe": -0.07,
+              "pf": 0.944,
+              "win_rate_pct": 50.0
+            },
+            "oos_2026": {
+              "n_signals": 2,
+              "n_taken": 2,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 0.1,
+              "max_dd_pct": 1.12,
+              "sharpe": 0.3,
+              "pf": 1.1,
+              "win_rate_pct": 50.0
+            }
+          }
+        }
+      }
+    },
+    "ModeC_noD6_fix2R": {
+      "desc": "模式C：博主计划+剔除单点扫高&1W/15m+顺偏向 (无D6, 固定2R)",
+      "timeframes": {
+        "15m": {
+          "signal": {
+            "full": {
+              "n": 67,
+              "win_rate_net_pct": 55.22,
+              "exp_gross_r": 0.5764,
+              "exp_net_r_nofund": 0.4925,
+              "avg_funding_r": 0.0125,
+              "exp_net_r": 0.48,
+              "sum_net_r": 32.16,
+              "pf_net": 2.076
+            },
+            "is_2024_2025": {
+              "n": 45,
+              "win_rate_net_pct": 55.56,
+              "exp_gross_r": 0.5645,
+              "exp_net_r_nofund": 0.4799,
+              "avg_funding_r": 0.0148,
+              "exp_net_r": 0.465,
+              "sum_net_r": 20.93,
+              "pf_net": 2.03
+            },
+            "oos_2026": {
+              "n": 22,
+              "win_rate_net_pct": 54.55,
+              "exp_gross_r": 0.6008,
+              "exp_net_r_nofund": 0.5184,
+              "avg_funding_r": 0.0077,
+              "exp_net_r": 0.5107,
+              "sum_net_r": 11.24,
+              "pf_net": 2.174
+            },
+            "f1": {
+              "n": 53,
+              "win_rate_net_pct": 50.94,
+              "exp_gross_r": 0.5039,
+              "exp_net_r_nofund": 0.4182,
+              "avg_funding_r": 0.0214,
+              "exp_net_r": 0.3969,
+              "sum_net_r": 21.03,
+              "pf_net": 1.823
+            },
+            "f4": {
+              "n": 14,
+              "win_rate_net_pct": 71.43,
+              "exp_gross_r": 0.8512,
+              "exp_net_r_nofund": 0.7737,
+              "avg_funding_r": -0.0212,
+              "exp_net_r": 0.7949,
+              "sum_net_r": 11.13,
+              "pf_net": 3.575
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 67,
+              "n_taken": 64,
+              "n_skipped_conc": 3,
+              "n_capped_5x": 0,
+              "total_return_pct": 29.03,
+              "max_dd_pct": 4.84,
+              "sharpe": 1.16,
+              "pf": 1.881,
+              "win_rate_pct": 53.12
+            },
+            "is_2024_2025": {
+              "n_signals": 45,
+              "n_taken": 43,
+              "n_skipped_conc": 2,
+              "n_capped_5x": 0,
+              "total_return_pct": 18.0,
+              "max_dd_pct": 3.33,
+              "sharpe": 1.2,
+              "pf": 1.84,
+              "win_rate_pct": 53.49
+            },
+            "oos_2026": {
+              "n_signals": 22,
+              "n_taken": 21,
+              "n_skipped_conc": 1,
+              "n_capped_5x": 0,
+              "total_return_pct": 9.35,
+              "max_dd_pct": 4.84,
+              "sharpe": 1.14,
+              "pf": 1.969,
+              "win_rate_pct": 52.38
+            }
+          }
+        },
+        "1H": {
+          "signal": {
+            "full": {
+              "n": 66,
+              "win_rate_net_pct": 53.03,
+              "exp_gross_r": 0.5025,
+              "exp_net_r_nofund": 0.4176,
+              "avg_funding_r": 0.0134,
+              "exp_net_r": 0.4042,
+              "sum_net_r": 26.68,
+              "pf_net": 1.852
+            },
+            "is_2024_2025": {
+              "n": 44,
+              "win_rate_net_pct": 56.82,
+              "exp_gross_r": 0.5212,
+              "exp_net_r_nofund": 0.4343,
+              "avg_funding_r": 0.0171,
+              "exp_net_r": 0.4172,
+              "sum_net_r": 18.36,
+              "pf_net": 1.903
+            },
+            "oos_2026": {
+              "n": 22,
+              "win_rate_net_pct": 45.45,
+              "exp_gross_r": 0.4651,
+              "exp_net_r_nofund": 0.3843,
+              "avg_funding_r": 0.0061,
+              "exp_net_r": 0.3782,
+              "sum_net_r": 8.32,
+              "pf_net": 1.758
+            },
+            "f1": {
+              "n": 53,
+              "win_rate_net_pct": 50.94,
+              "exp_gross_r": 0.4372,
+              "exp_net_r_nofund": 0.3506,
+              "avg_funding_r": 0.0234,
+              "exp_net_r": 0.3272,
+              "sum_net_r": 17.34,
+              "pf_net": 1.649
+            },
+            "f4": {
+              "n": 13,
+              "win_rate_net_pct": 61.54,
+              "exp_gross_r": 0.7687,
+              "exp_net_r_nofund": 0.691,
+              "avg_funding_r": -0.0272,
+              "exp_net_r": 0.7182,
+              "sum_net_r": 9.34,
+              "pf_net": 3.038
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 66,
+              "n_taken": 63,
+              "n_skipped_conc": 3,
+              "n_capped_5x": 0,
+              "total_return_pct": 23.82,
+              "max_dd_pct": 4.85,
+              "sharpe": 0.99,
+              "pf": 1.709,
+              "win_rate_pct": 50.79
+            },
+            "is_2024_2025": {
+              "n_signals": 44,
+              "n_taken": 42,
+              "n_skipped_conc": 2,
+              "n_capped_5x": 0,
+              "total_return_pct": 16.61,
+              "max_dd_pct": 3.33,
+              "sharpe": 1.15,
+              "pf": 1.779,
+              "win_rate_pct": 54.76
+            },
+            "oos_2026": {
+              "n_signals": 22,
+              "n_taken": 21,
+              "n_skipped_conc": 1,
+              "n_capped_5x": 0,
+              "total_return_pct": 6.19,
+              "max_dd_pct": 4.85,
+              "sharpe": 0.77,
+              "pf": 1.579,
+              "win_rate_pct": 42.86
+            }
+          }
+        },
+        "4H": {
+          "signal": {
+            "full": {
+              "n": 62,
+              "win_rate_net_pct": 46.77,
+              "exp_gross_r": 0.4032,
+              "exp_net_r_nofund": 0.3171,
+              "avg_funding_r": 0.0095,
+              "exp_net_r": 0.3075,
+              "sum_net_r": 19.07,
+              "pf_net": 1.556
+            },
+            "is_2024_2025": {
+              "n": 40,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.4639,
+              "exp_net_r_nofund": 0.3766,
+              "avg_funding_r": 0.0124,
+              "exp_net_r": 0.3641,
+              "sum_net_r": 14.57,
+              "pf_net": 1.682
+            },
+            "oos_2026": {
+              "n": 22,
+              "win_rate_net_pct": 40.91,
+              "exp_gross_r": 0.2928,
+              "exp_net_r_nofund": 0.2089,
+              "avg_funding_r": 0.0043,
+              "exp_net_r": 0.2046,
+              "sum_net_r": 4.5,
+              "pf_net": 1.349
+            },
+            "f1": {
+              "n": 49,
+              "win_rate_net_pct": 44.9,
+              "exp_gross_r": 0.328,
+              "exp_net_r_nofund": 0.2401,
+              "avg_funding_r": 0.019,
+              "exp_net_r": 0.221,
+              "sum_net_r": 10.83,
+              "pf_net": 1.376
+            },
+            "f4": {
+              "n": 13,
+              "win_rate_net_pct": 53.85,
+              "exp_gross_r": 0.6867,
+              "exp_net_r_nofund": 0.6073,
+              "avg_funding_r": -0.0262,
+              "exp_net_r": 0.6336,
+              "sum_net_r": 8.24,
+              "pf_net": 2.501
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 62,
+              "n_taken": 60,
+              "n_skipped_conc": 2,
+              "n_capped_5x": 0,
+              "total_return_pct": 15.41,
+              "max_dd_pct": 6.02,
+              "sharpe": 0.68,
+              "pf": 1.444,
+              "win_rate_pct": 45.0
+            },
+            "is_2024_2025": {
+              "n_signals": 40,
+              "n_taken": 39,
+              "n_skipped_conc": 1,
+              "n_capped_5x": 0,
+              "total_return_pct": 12.92,
+              "max_dd_pct": 3.69,
+              "sharpe": 0.93,
+              "pf": 1.593,
+              "win_rate_pct": 48.72
+            },
+            "oos_2026": {
+              "n_signals": 22,
+              "n_taken": 21,
+              "n_skipped_conc": 1,
+              "n_capped_5x": 0,
+              "total_return_pct": 2.21,
+              "max_dd_pct": 6.0,
+              "sharpe": 0.31,
+              "pf": 1.197,
+              "win_rate_pct": 38.1
+            }
+          }
+        },
+        "1D": {
+          "signal": {
+            "full": {
+              "n": 61,
+              "win_rate_net_pct": 42.62,
+              "exp_gross_r": 0.2621,
+              "exp_net_r_nofund": 0.1833,
+              "avg_funding_r": 0.021,
+              "exp_net_r": 0.1622,
+              "sum_net_r": 9.9,
+              "pf_net": 1.256
+            },
+            "is_2024_2025": {
+              "n": 39,
+              "win_rate_net_pct": 41.03,
+              "exp_gross_r": 0.2308,
+              "exp_net_r_nofund": 0.1542,
+              "avg_funding_r": 0.0261,
+              "exp_net_r": 0.1282,
+              "sum_net_r": 5.0,
+              "pf_net": 1.196
+            },
+            "oos_2026": {
+              "n": 22,
+              "win_rate_net_pct": 45.45,
+              "exp_gross_r": 0.3177,
+              "exp_net_r_nofund": 0.2348,
+              "avg_funding_r": 0.0121,
+              "exp_net_r": 0.2227,
+              "sum_net_r": 4.9,
+              "pf_net": 1.373
+            },
+            "f1": {
+              "n": 49,
+              "win_rate_net_pct": 44.9,
+              "exp_gross_r": 0.3263,
+              "exp_net_r_nofund": 0.2499,
+              "avg_funding_r": 0.0337,
+              "exp_net_r": 0.2161,
+              "sum_net_r": 10.59,
+              "pf_net": 1.352
+            },
+            "f4": {
+              "n": 12,
+              "win_rate_net_pct": 33.33,
+              "exp_gross_r": 0.0,
+              "exp_net_r_nofund": -0.0886,
+              "avg_funding_r": -0.0309,
+              "exp_net_r": -0.0577,
+              "sum_net_r": -0.69,
+              "pf_net": 0.918
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 61,
+              "n_taken": 58,
+              "n_skipped_conc": 3,
+              "n_capped_5x": 0,
+              "total_return_pct": 6.42,
+              "max_dd_pct": 11.82,
+              "sharpe": 0.32,
+              "pf": 1.19,
+              "win_rate_pct": 41.38
+            },
+            "is_2024_2025": {
+              "n_signals": 39,
+              "n_taken": 37,
+              "n_skipped_conc": 2,
+              "n_capped_5x": 0,
+              "total_return_pct": 3.68,
+              "max_dd_pct": 11.82,
+              "sharpe": 0.3,
+              "pf": 1.171,
+              "win_rate_pct": 40.54
+            },
+            "oos_2026": {
+              "n_signals": 22,
+              "n_taken": 21,
+              "n_skipped_conc": 1,
+              "n_capped_5x": 0,
+              "total_return_pct": 2.64,
+              "max_dd_pct": 6.35,
+              "sharpe": 0.38,
+              "pf": 1.226,
+              "win_rate_pct": 42.86
+            }
+          }
+        }
+      }
+    },
+    "ModeC_noD6_part": {
+      "desc": "模式C：博主计划+剔除单点扫高&1W/15m+顺偏向 (无D6, 1R平半+BE+2.5R)",
+      "timeframes": {
+        "15m": {
+          "signal": {
+            "full": {
+              "n": 67,
+              "win_rate_net_pct": 70.15,
+              "exp_gross_r": 0.5371,
+              "exp_net_r_nofund": 0.4553,
+              "avg_funding_r": 0.0091,
+              "exp_net_r": 0.4462,
+              "sum_net_r": 29.89,
+              "pf_net": 2.523
+            },
+            "is_2024_2025": {
+              "n": 45,
+              "win_rate_net_pct": 68.89,
+              "exp_gross_r": 0.4563,
+              "exp_net_r_nofund": 0.3731,
+              "avg_funding_r": 0.0109,
+              "exp_net_r": 0.3623,
+              "sum_net_r": 16.3,
+              "pf_net": 2.121
+            },
+            "oos_2026": {
+              "n": 22,
+              "win_rate_net_pct": 72.73,
+              "exp_gross_r": 0.7025,
+              "exp_net_r_nofund": 0.6233,
+              "avg_funding_r": 0.0054,
+              "exp_net_r": 0.6178,
+              "sum_net_r": 13.59,
+              "pf_net": 3.67
+            },
+            "f1": {
+              "n": 53,
+              "win_rate_net_pct": 69.81,
+              "exp_gross_r": 0.5015,
+              "exp_net_r_nofund": 0.4182,
+              "avg_funding_r": 0.0168,
+              "exp_net_r": 0.4014,
+              "sum_net_r": 21.27,
+              "pf_net": 2.389
+            },
+            "f4": {
+              "n": 14,
+              "win_rate_net_pct": 71.43,
+              "exp_gross_r": 0.6722,
+              "exp_net_r_nofund": 0.5955,
+              "avg_funding_r": -0.0203,
+              "exp_net_r": 0.6158,
+              "sum_net_r": 8.62,
+              "pf_net": 2.995
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 67,
+              "n_taken": 64,
+              "n_skipped_conc": 3,
+              "n_capped_5x": 0,
+              "total_return_pct": 30.75,
+              "max_dd_pct": 3.54,
+              "sharpe": 1.52,
+              "pf": 2.392,
+              "win_rate_pct": 68.75
+            },
+            "is_2024_2025": {
+              "n_signals": 45,
+              "n_taken": 43,
+              "n_skipped_conc": 2,
+              "n_capped_5x": 0,
+              "total_return_pct": 16.36,
+              "max_dd_pct": 3.54,
+              "sharpe": 1.4,
+              "pf": 2.063,
+              "win_rate_pct": 67.44
+            },
+            "oos_2026": {
+              "n_signals": 22,
+              "n_taken": 21,
+              "n_skipped_conc": 1,
+              "n_capped_5x": 0,
+              "total_return_pct": 12.36,
+              "max_dd_pct": 2.29,
+              "sharpe": 1.79,
+              "pf": 3.334,
+              "win_rate_pct": 71.43
+            }
+          }
+        },
+        "1H": {
+          "signal": {
+            "full": {
+              "n": 66,
+              "win_rate_net_pct": 69.7,
+              "exp_gross_r": 0.4606,
+              "exp_net_r_nofund": 0.3778,
+              "avg_funding_r": 0.0097,
+              "exp_net_r": 0.3681,
+              "sum_net_r": 24.3,
+              "pf_net": 2.215
+            },
+            "is_2024_2025": {
+              "n": 44,
+              "win_rate_net_pct": 70.45,
+              "exp_gross_r": 0.3886,
+              "exp_net_r_nofund": 0.3035,
+              "avg_funding_r": 0.0122,
+              "exp_net_r": 0.2913,
+              "sum_net_r": 12.82,
+              "pf_net": 1.881
+            },
+            "oos_2026": {
+              "n": 22,
+              "win_rate_net_pct": 68.18,
+              "exp_gross_r": 0.6045,
+              "exp_net_r_nofund": 0.5264,
+              "avg_funding_r": 0.0046,
+              "exp_net_r": 0.5218,
+              "sum_net_r": 11.48,
+              "pf_net": 3.108
+            },
+            "f1": {
+              "n": 53,
+              "win_rate_net_pct": 69.81,
+              "exp_gross_r": 0.4662,
+              "exp_net_r_nofund": 0.383,
+              "avg_funding_r": 0.0176,
+              "exp_net_r": 0.3654,
+              "sum_net_r": 19.37,
+              "pf_net": 2.176
+            },
+            "f4": {
+              "n": 13,
+              "win_rate_net_pct": 69.23,
+              "exp_gross_r": 0.4377,
+              "exp_net_r_nofund": 0.3564,
+              "avg_funding_r": -0.0227,
+              "exp_net_r": 0.3791,
+              "sum_net_r": 4.93,
+              "pf_net": 2.395
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 66,
+              "n_taken": 63,
+              "n_skipped_conc": 3,
+              "n_capped_5x": 0,
+              "total_return_pct": 22.98,
+              "max_dd_pct": 3.33,
+              "sharpe": 1.23,
+              "pf": 2.059,
+              "win_rate_pct": 68.25
+            },
+            "is_2024_2025": {
+              "n_signals": 44,
+              "n_taken": 42,
+              "n_skipped_conc": 2,
+              "n_capped_5x": 0,
+              "total_return_pct": 11.78,
+              "max_dd_pct": 3.33,
+              "sharpe": 1.09,
+              "pf": 1.783,
+              "win_rate_pct": 69.05
+            },
+            "oos_2026": {
+              "n_signals": 22,
+              "n_taken": 21,
+              "n_skipped_conc": 1,
+              "n_capped_5x": 0,
+              "total_return_pct": 10.03,
+              "max_dd_pct": 2.3,
+              "sharpe": 1.53,
+              "pf": 2.794,
+              "win_rate_pct": 66.67
+            }
+          }
+        },
+        "4H": {
+          "signal": {
+            "full": {
+              "n": 62,
+              "win_rate_net_pct": 58.06,
+              "exp_gross_r": 0.3471,
+              "exp_net_r_nofund": 0.2619,
+              "avg_funding_r": 0.0082,
+              "exp_net_r": 0.2537,
+              "sum_net_r": 15.73,
+              "pf_net": 1.573
+            },
+            "is_2024_2025": {
+              "n": 40,
+              "win_rate_net_pct": 60.0,
+              "exp_gross_r": 0.3377,
+              "exp_net_r_nofund": 0.2509,
+              "avg_funding_r": 0.0098,
+              "exp_net_r": 0.2411,
+              "sum_net_r": 9.64,
+              "pf_net": 1.539
+            },
+            "oos_2026": {
+              "n": 22,
+              "win_rate_net_pct": 54.55,
+              "exp_gross_r": 0.3641,
+              "exp_net_r_nofund": 0.2819,
+              "avg_funding_r": 0.0052,
+              "exp_net_r": 0.2768,
+              "sum_net_r": 6.09,
+              "pf_net": 1.636
+            },
+            "f1": {
+              "n": 49,
+              "win_rate_net_pct": 55.1,
+              "exp_gross_r": 0.3153,
+              "exp_net_r_nofund": 0.229,
+              "avg_funding_r": 0.0164,
+              "exp_net_r": 0.2126,
+              "sum_net_r": 10.42,
+              "pf_net": 1.45
+            },
+            "f4": {
+              "n": 13,
+              "win_rate_net_pct": 69.23,
+              "exp_gross_r": 0.4668,
+              "exp_net_r_nofund": 0.3859,
+              "avg_funding_r": -0.0229,
+              "exp_net_r": 0.4088,
+              "sum_net_r": 5.31,
+              "pf_net": 2.229
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 62,
+              "n_taken": 60,
+              "n_skipped_conc": 2,
+              "n_capped_5x": 0,
+              "total_return_pct": 12.5,
+              "max_dd_pct": 4.54,
+              "sharpe": 0.68,
+              "pf": 1.45,
+              "win_rate_pct": 56.67
+            },
+            "is_2024_2025": {
+              "n_signals": 40,
+              "n_taken": 39,
+              "n_skipped_conc": 1,
+              "n_capped_5x": 0,
+              "total_return_pct": 7.93,
+              "max_dd_pct": 3.78,
+              "sharpe": 0.72,
+              "pf": 1.446,
+              "win_rate_pct": 58.97
+            },
+            "oos_2026": {
+              "n_signals": 22,
+              "n_taken": 21,
+              "n_skipped_conc": 1,
+              "n_capped_5x": 0,
+              "total_return_pct": 4.23,
+              "max_dd_pct": 4.54,
+              "sharpe": 0.66,
+              "pf": 1.457,
+              "win_rate_pct": 52.38
+            }
+          }
+        },
+        "1D": {
+          "signal": {
+            "full": {
+              "n": 61,
+              "win_rate_net_pct": 49.18,
+              "exp_gross_r": 0.1557,
+              "exp_net_r_nofund": 0.0768,
+              "avg_funding_r": 0.0194,
+              "exp_net_r": 0.0574,
+              "sum_net_r": 3.5,
+              "pf_net": 1.103
+            },
+            "is_2024_2025": {
+              "n": 39,
+              "win_rate_net_pct": 43.59,
+              "exp_gross_r": 0.0064,
+              "exp_net_r_nofund": -0.072,
+              "avg_funding_r": 0.0243,
+              "exp_net_r": -0.0963,
+              "sum_net_r": -3.76,
+              "pf_net": 0.846
+            },
+            "oos_2026": {
+              "n": 22,
+              "win_rate_net_pct": 59.09,
+              "exp_gross_r": 0.4202,
+              "exp_net_r_nofund": 0.3406,
+              "avg_funding_r": 0.0108,
+              "exp_net_r": 0.3298,
+              "sum_net_r": 7.26,
+              "pf_net": 1.749
+            },
+            "f1": {
+              "n": 49,
+              "win_rate_net_pct": 53.06,
+              "exp_gross_r": 0.2142,
+              "exp_net_r_nofund": 0.1377,
+              "avg_funding_r": 0.0318,
+              "exp_net_r": 0.106,
+              "sum_net_r": 5.19,
+              "pf_net": 1.203
+            },
+            "f4": {
+              "n": 12,
+              "win_rate_net_pct": 33.33,
+              "exp_gross_r": -0.0833,
+              "exp_net_r_nofund": -0.172,
+              "avg_funding_r": -0.0309,
+              "exp_net_r": -0.141,
+              "sum_net_r": -1.69,
+              "pf_net": 0.801
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 61,
+              "n_taken": 57,
+              "n_skipped_conc": 4,
+              "n_capped_5x": 0,
+              "total_return_pct": -1.05,
+              "max_dd_pct": 12.67,
+              "sharpe": -0.03,
+              "pf": 0.987,
+              "win_rate_pct": 47.37
+            },
+            "is_2024_2025": {
+              "n_signals": 39,
+              "n_taken": 36,
+              "n_skipped_conc": 3,
+              "n_capped_5x": 0,
+              "total_return_pct": -6.16,
+              "max_dd_pct": 12.67,
+              "sharpe": -0.54,
+              "pf": 0.743,
+              "win_rate_pct": 41.67
+            },
+            "oos_2026": {
+              "n_signals": 22,
+              "n_taken": 21,
+              "n_skipped_conc": 1,
+              "n_capped_5x": 0,
+              "total_return_pct": 5.45,
+              "max_dd_pct": 5.28,
+              "sharpe": 0.82,
+              "pf": 1.574,
+              "win_rate_pct": 57.14
+            }
+          }
+        }
+      }
+    },
+    "ModeC_D6_fix2R": {
+      "desc": "模式C：博主计划+剔除单点扫高&1W/15m+顺偏向+D6四条件 (固定2R)",
+      "timeframes": {
+        "15m": {
+          "signal": {
+            "full": {
+              "n": 16,
+              "win_rate_net_pct": 75.0,
+              "exp_gross_r": 1.1891,
+              "exp_net_r_nofund": 1.1098,
+              "avg_funding_r": 0.006,
+              "exp_net_r": 1.1038,
+              "sum_net_r": 17.66,
+              "pf_net": 4.915
+            },
+            "is_2024_2025": {
+              "n": 8,
+              "win_rate_net_pct": 62.5,
+              "exp_gross_r": 0.875,
+              "exp_net_r_nofund": 0.7932,
+              "avg_funding_r": 0.0082,
+              "exp_net_r": 0.785,
+              "sum_net_r": 6.28,
+              "pf_net": 2.841
+            },
+            "oos_2026": {
+              "n": 8,
+              "win_rate_net_pct": 87.5,
+              "exp_gross_r": 1.5031,
+              "exp_net_r_nofund": 1.4264,
+              "avg_funding_r": 0.0037,
+              "exp_net_r": 1.4227,
+              "sum_net_r": 11.38,
+              "pf_net": 11.347
+            },
+            "f1": {
+              "n": 12,
+              "win_rate_net_pct": 66.67,
+              "exp_gross_r": 1.0,
+              "exp_net_r_nofund": 0.9169,
+              "avg_funding_r": 0.015,
+              "exp_net_r": 0.9019,
+              "sum_net_r": 10.82,
+              "pf_net": 3.399
+            },
+            "f4": {
+              "n": 4,
+              "win_rate_net_pct": 100.0,
+              "exp_gross_r": 1.7562,
+              "exp_net_r_nofund": 1.6885,
+              "avg_funding_r": -0.0211,
+              "exp_net_r": 1.7097,
+              "sum_net_r": 6.84,
+              "pf_net": 99.0
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 16,
+              "n_taken": 16,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 19.0,
+              "max_dd_pct": 1.14,
+              "sharpe": 1.48,
+              "pf": 4.915,
+              "win_rate_pct": 75.0
+            },
+            "is_2024_2025": {
+              "n_signals": 8,
+              "n_taken": 8,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 6.36,
+              "max_dd_pct": 1.14,
+              "sharpe": 1.05,
+              "pf": 2.841,
+              "win_rate_pct": 62.5
+            },
+            "oos_2026": {
+              "n_signals": 8,
+              "n_taken": 8,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 11.88,
+              "max_dd_pct": 1.1,
+              "sharpe": 2.29,
+              "pf": 11.347,
+              "win_rate_pct": 87.5
+            }
+          }
+        },
+        "1H": {
+          "signal": {
+            "full": {
+              "n": 16,
+              "win_rate_net_pct": 68.75,
+              "exp_gross_r": 1.0085,
+              "exp_net_r_nofund": 0.931,
+              "avg_funding_r": 0.0044,
+              "exp_net_r": 0.9266,
+              "sum_net_r": 14.83,
+              "pf_net": 3.682
+            },
+            "is_2024_2025": {
+              "n": 8,
+              "win_rate_net_pct": 62.5,
+              "exp_gross_r": 0.7669,
+              "exp_net_r_nofund": 0.6847,
+              "avg_funding_r": 0.0069,
+              "exp_net_r": 0.6778,
+              "sum_net_r": 5.42,
+              "pf_net": 2.608
+            },
+            "oos_2026": {
+              "n": 8,
+              "win_rate_net_pct": 75.0,
+              "exp_gross_r": 1.25,
+              "exp_net_r_nofund": 1.1774,
+              "avg_funding_r": 0.0019,
+              "exp_net_r": 1.1755,
+              "sum_net_r": 9.4,
+              "pf_net": 5.363
+            },
+            "f1": {
+              "n": 12,
+              "win_rate_net_pct": 66.67,
+              "exp_gross_r": 0.928,
+              "exp_net_r_nofund": 0.8498,
+              "avg_funding_r": 0.0176,
+              "exp_net_r": 0.8322,
+              "sum_net_r": 9.99,
+              "pf_net": 3.23
+            },
+            "f4": {
+              "n": 4,
+              "win_rate_net_pct": 75.0,
+              "exp_gross_r": 1.25,
+              "exp_net_r_nofund": 1.1746,
+              "avg_funding_r": -0.0353,
+              "exp_net_r": 1.2099,
+              "sum_net_r": 4.84,
+              "pf_net": 5.609
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 16,
+              "n_taken": 16,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 15.69,
+              "max_dd_pct": 1.14,
+              "sharpe": 1.27,
+              "pf": 3.682,
+              "win_rate_pct": 68.75
+            },
+            "is_2024_2025": {
+              "n_signals": 8,
+              "n_taken": 8,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 5.47,
+              "max_dd_pct": 1.14,
+              "sharpe": 0.97,
+              "pf": 2.608,
+              "win_rate_pct": 62.5
+            },
+            "oos_2026": {
+              "n_signals": 8,
+              "n_taken": 8,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 9.69,
+              "max_dd_pct": 1.11,
+              "sharpe": 1.89,
+              "pf": 5.363,
+              "win_rate_pct": 75.0
+            }
+          }
+        },
+        "4H": {
+          "signal": {
+            "full": {
+              "n": 16,
+              "win_rate_net_pct": 62.5,
+              "exp_gross_r": 0.875,
+              "exp_net_r_nofund": 0.7973,
+              "avg_funding_r": 0.0024,
+              "exp_net_r": 0.7949,
+              "sum_net_r": 12.72,
+              "pf_net": 2.929
+            },
+            "is_2024_2025": {
+              "n": 8,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.5,
+              "exp_net_r_nofund": 0.4173,
+              "avg_funding_r": 0.0042,
+              "exp_net_r": 0.413,
+              "sum_net_r": 3.3,
+              "pf_net": 1.743
+            },
+            "oos_2026": {
+              "n": 8,
+              "win_rate_net_pct": 75.0,
+              "exp_gross_r": 1.25,
+              "exp_net_r_nofund": 1.1774,
+              "avg_funding_r": 0.0005,
+              "exp_net_r": 1.1769,
+              "sum_net_r": 9.41,
+              "pf_net": 5.379
+            },
+            "f1": {
+              "n": 12,
+              "win_rate_net_pct": 58.33,
+              "exp_gross_r": 0.75,
+              "exp_net_r_nofund": 0.6708,
+              "avg_funding_r": 0.0152,
+              "exp_net_r": 0.6555,
+              "sum_net_r": 7.87,
+              "pf_net": 2.417
+            },
+            "f4": {
+              "n": 4,
+              "win_rate_net_pct": 75.0,
+              "exp_gross_r": 1.25,
+              "exp_net_r_nofund": 1.177,
+              "avg_funding_r": -0.0362,
+              "exp_net_r": 1.2132,
+              "sum_net_r": 4.85,
+              "pf_net": 5.646
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 16,
+              "n_taken": 16,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 13.27,
+              "max_dd_pct": 2.19,
+              "sharpe": 1.09,
+              "pf": 2.929,
+              "win_rate_pct": 62.5
+            },
+            "is_2024_2025": {
+              "n_signals": 8,
+              "n_taken": 8,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 3.26,
+              "max_dd_pct": 2.19,
+              "sharpe": 0.59,
+              "pf": 1.743,
+              "win_rate_pct": 50.0
+            },
+            "oos_2026": {
+              "n_signals": 8,
+              "n_taken": 8,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 9.7,
+              "max_dd_pct": 1.11,
+              "sharpe": 1.89,
+              "pf": 5.379,
+              "win_rate_pct": 75.0
+            }
+          }
+        },
+        "1D": {
+          "signal": {
+            "full": {
+              "n": 16,
+              "win_rate_net_pct": 43.75,
+              "exp_gross_r": 0.3125,
+              "exp_net_r_nofund": 0.2336,
+              "avg_funding_r": 0.013,
+              "exp_net_r": 0.2206,
+              "sum_net_r": 3.53,
+              "pf_net": 1.356
+            },
+            "is_2024_2025": {
+              "n": 8,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.5,
+              "exp_net_r_nofund": 0.4265,
+              "avg_funding_r": 0.0248,
+              "exp_net_r": 0.4017,
+              "sum_net_r": 3.21,
+              "pf_net": 1.72
+            },
+            "oos_2026": {
+              "n": 8,
+              "win_rate_net_pct": 37.5,
+              "exp_gross_r": 0.125,
+              "exp_net_r_nofund": 0.0407,
+              "avg_funding_r": 0.0012,
+              "exp_net_r": 0.0395,
+              "sum_net_r": 0.32,
+              "pf_net": 1.058
+            },
+            "f1": {
+              "n": 12,
+              "win_rate_net_pct": 41.67,
+              "exp_gross_r": 0.25,
+              "exp_net_r_nofund": 0.1727,
+              "avg_funding_r": 0.0279,
+              "exp_net_r": 0.1449,
+              "sum_net_r": 1.74,
+              "pf_net": 1.223
+            },
+            "f4": {
+              "n": 4,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.5,
+              "exp_net_r_nofund": 0.4162,
+              "avg_funding_r": -0.0316,
+              "exp_net_r": 0.4478,
+              "sum_net_r": 1.79,
+              "pf_net": 1.844
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 16,
+              "n_taken": 16,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 3.38,
+              "max_dd_pct": 3.31,
+              "sharpe": 0.35,
+              "pf": 1.356,
+              "win_rate_pct": 43.75
+            },
+            "is_2024_2025": {
+              "n_signals": 8,
+              "n_taken": 8,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 3.15,
+              "max_dd_pct": 3.31,
+              "sharpe": 0.54,
+              "pf": 1.72,
+              "win_rate_pct": 50.0
+            },
+            "oos_2026": {
+              "n_signals": 8,
+              "n_taken": 8,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 0.22,
+              "max_dd_pct": 3.24,
+              "sharpe": 0.09,
+              "pf": 1.058,
+              "win_rate_pct": 37.5
+            }
+          }
+        }
+      }
+    },
+    "ModeC_D6_part": {
+      "desc": "模式C：博主计划+剔除单点扫高&1W/15m+顺偏向+D6四条件 (1R平半+BE+2.5R)",
+      "timeframes": {
+        "15m": {
+          "signal": {
+            "full": {
+              "n": 16,
+              "win_rate_net_pct": 81.25,
+              "exp_gross_r": 1.032,
+              "exp_net_r_nofund": 0.9535,
+              "avg_funding_r": 0.0049,
+              "exp_net_r": 0.9486,
+              "sum_net_r": 15.18,
+              "pf_net": 5.485
+            },
+            "is_2024_2025": {
+              "n": 8,
+              "win_rate_net_pct": 75.0,
+              "exp_gross_r": 0.75,
+              "exp_net_r_nofund": 0.6682,
+              "avg_funding_r": 0.0061,
+              "exp_net_r": 0.6621,
+              "sum_net_r": 5.3,
+              "pf_net": 3.319
+            },
+            "oos_2026": {
+              "n": 8,
+              "win_rate_net_pct": 87.5,
+              "exp_gross_r": 1.3141,
+              "exp_net_r_nofund": 1.2389,
+              "avg_funding_r": 0.0037,
+              "exp_net_r": 1.2351,
+              "sum_net_r": 9.88,
+              "pf_net": 9.983
+            },
+            "f1": {
+              "n": 12,
+              "win_rate_net_pct": 75.0,
+              "exp_gross_r": 0.8542,
+              "exp_net_r_nofund": 0.7711,
+              "avg_funding_r": 0.013,
+              "exp_net_r": 0.7581,
+              "sum_net_r": 9.1,
+              "pf_net": 3.689
+            },
+            "f4": {
+              "n": 4,
+              "win_rate_net_pct": 100.0,
+              "exp_gross_r": 1.5656,
+              "exp_net_r_nofund": 1.5009,
+              "avg_funding_r": -0.0192,
+              "exp_net_r": 1.52,
+              "sum_net_r": 6.08,
+              "pf_net": 99.0
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 16,
+              "n_taken": 16,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 16.17,
+              "max_dd_pct": 1.14,
+              "sharpe": 1.51,
+              "pf": 5.485,
+              "win_rate_pct": 81.25
+            },
+            "is_2024_2025": {
+              "n_signals": 8,
+              "n_taken": 8,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 5.36,
+              "max_dd_pct": 1.14,
+              "sharpe": 1.11,
+              "pf": 3.319,
+              "win_rate_pct": 75.0
+            },
+            "oos_2026": {
+              "n_signals": 8,
+              "n_taken": 8,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 10.25,
+              "max_dd_pct": 1.1,
+              "sharpe": 2.26,
+              "pf": 9.983,
+              "win_rate_pct": 87.5
+            }
+          }
+        },
+        "1H": {
+          "signal": {
+            "full": {
+              "n": 16,
+              "win_rate_net_pct": 81.25,
+              "exp_gross_r": 0.9147,
+              "exp_net_r_nofund": 0.8374,
+              "avg_funding_r": 0.0051,
+              "exp_net_r": 0.8323,
+              "sum_net_r": 13.32,
+              "pf_net": 4.974
+            },
+            "is_2024_2025": {
+              "n": 8,
+              "win_rate_net_pct": 75.0,
+              "exp_gross_r": 0.6647,
+              "exp_net_r_nofund": 0.5827,
+              "avg_funding_r": 0.0069,
+              "exp_net_r": 0.5758,
+              "sum_net_r": 4.61,
+              "pf_net": 3.052
+            },
+            "oos_2026": {
+              "n": 8,
+              "win_rate_net_pct": 87.5,
+              "exp_gross_r": 1.1647,
+              "exp_net_r_nofund": 1.0921,
+              "avg_funding_r": 0.0034,
+              "exp_net_r": 1.0887,
+              "sum_net_r": 8.71,
+              "pf_net": 8.878
+            },
+            "f1": {
+              "n": 12,
+              "win_rate_net_pct": 75.0,
+              "exp_gross_r": 0.9015,
+              "exp_net_r_nofund": 0.8258,
+              "avg_funding_r": 0.0145,
+              "exp_net_r": 0.8113,
+              "sum_net_r": 9.74,
+              "pf_net": 3.906
+            },
+            "f4": {
+              "n": 4,
+              "win_rate_net_pct": 100.0,
+              "exp_gross_r": 0.9545,
+              "exp_net_r_nofund": 0.8721,
+              "avg_funding_r": -0.023,
+              "exp_net_r": 0.895,
+              "sum_net_r": 3.58,
+              "pf_net": 99.0
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 16,
+              "n_taken": 16,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 14.05,
+              "max_dd_pct": 1.14,
+              "sharpe": 1.41,
+              "pf": 4.974,
+              "win_rate_pct": 81.25
+            },
+            "is_2024_2025": {
+              "n_signals": 8,
+              "n_taken": 8,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 4.65,
+              "max_dd_pct": 1.14,
+              "sharpe": 1.04,
+              "pf": 3.052,
+              "win_rate_pct": 75.0
+            },
+            "oos_2026": {
+              "n_signals": 8,
+              "n_taken": 8,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 8.98,
+              "max_dd_pct": 1.11,
+              "sharpe": 2.1,
+              "pf": 8.878,
+              "win_rate_pct": 87.5
+            }
+          }
+        },
+        "4H": {
+          "signal": {
+            "full": {
+              "n": 16,
+              "win_rate_net_pct": 68.75,
+              "exp_gross_r": 0.6136,
+              "exp_net_r_nofund": 0.5339,
+              "avg_funding_r": 0.0024,
+              "exp_net_r": 0.5315,
+              "sum_net_r": 8.5,
+              "pf_net": 2.532
+            },
+            "is_2024_2025": {
+              "n": 8,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.0625,
+              "exp_net_r_nofund": -0.0242,
+              "avg_funding_r": -0.0008,
+              "exp_net_r": -0.0235,
+              "sum_net_r": -0.19,
+              "pf_net": 0.958
+            },
+            "oos_2026": {
+              "n": 8,
+              "win_rate_net_pct": 87.5,
+              "exp_gross_r": 1.1647,
+              "exp_net_r_nofund": 1.0921,
+              "avg_funding_r": 0.0056,
+              "exp_net_r": 1.0865,
+              "sum_net_r": 8.69,
+              "pf_net": 8.862
+            },
+            "f1": {
+              "n": 12,
+              "win_rate_net_pct": 58.33,
+              "exp_gross_r": 0.3958,
+              "exp_net_r_nofund": 0.3139,
+              "avg_funding_r": 0.0123,
+              "exp_net_r": 0.3016,
+              "sum_net_r": 3.62,
+              "pf_net": 1.652
+            },
+            "f4": {
+              "n": 4,
+              "win_rate_net_pct": 100.0,
+              "exp_gross_r": 1.267,
+              "exp_net_r_nofund": 1.194,
+              "avg_funding_r": -0.0272,
+              "exp_net_r": 1.2212,
+              "sum_net_r": 4.88,
+              "pf_net": 99.0
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 16,
+              "n_taken": 16,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 8.7,
+              "max_dd_pct": 2.88,
+              "sharpe": 0.91,
+              "pf": 2.532,
+              "win_rate_pct": 68.75
+            },
+            "is_2024_2025": {
+              "n_signals": 8,
+              "n_taken": 8,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -0.24,
+              "max_dd_pct": 2.88,
+              "sharpe": -0.04,
+              "pf": 0.958,
+              "win_rate_pct": 50.0
+            },
+            "oos_2026": {
+              "n_signals": 8,
+              "n_taken": 8,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 8.96,
+              "max_dd_pct": 1.11,
+              "sharpe": 2.1,
+              "pf": 8.862,
+              "win_rate_pct": 87.5
+            }
+          }
+        },
+        "1D": {
+          "signal": {
+            "full": {
+              "n": 16,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.2187,
+              "exp_net_r_nofund": 0.1395,
+              "avg_funding_r": 0.0122,
+              "exp_net_r": 0.1273,
+              "sum_net_r": 2.04,
+              "pf_net": 1.232
+            },
+            "is_2024_2025": {
+              "n": 8,
+              "win_rate_net_pct": 62.5,
+              "exp_gross_r": 0.4062,
+              "exp_net_r_nofund": 0.332,
+              "avg_funding_r": 0.0233,
+              "exp_net_r": 0.3087,
+              "sum_net_r": 2.47,
+              "pf_net": 1.741
+            },
+            "oos_2026": {
+              "n": 8,
+              "win_rate_net_pct": 37.5,
+              "exp_gross_r": 0.0312,
+              "exp_net_r_nofund": -0.053,
+              "avg_funding_r": 0.0012,
+              "exp_net_r": -0.0542,
+              "sum_net_r": -0.43,
+              "pf_net": 0.921
+            },
+            "f1": {
+              "n": 12,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.1667,
+              "exp_net_r_nofund": 0.0889,
+              "avg_funding_r": 0.0268,
+              "exp_net_r": 0.0621,
+              "sum_net_r": 0.74,
+              "pf_net": 1.112
+            },
+            "f4": {
+              "n": 4,
+              "win_rate_net_pct": 50.0,
+              "exp_gross_r": 0.375,
+              "exp_net_r_nofund": 0.2912,
+              "avg_funding_r": -0.0316,
+              "exp_net_r": 0.3228,
+              "sum_net_r": 1.29,
+              "pf_net": 1.608
+            }
+          },
+          "portfolio": {
+            "full": {
+              "n_signals": 16,
+              "n_taken": 16,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 1.9,
+              "max_dd_pct": 3.31,
+              "sharpe": 0.23,
+              "pf": 1.232,
+              "win_rate_pct": 50.0
+            },
+            "is_2024_2025": {
+              "n_signals": 8,
+              "n_taken": 8,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": 2.42,
+              "max_dd_pct": 3.31,
+              "sharpe": 0.51,
+              "pf": 1.741,
+              "win_rate_pct": 62.5
+            },
+            "oos_2026": {
+              "n_signals": 8,
+              "n_taken": 8,
+              "n_skipped_conc": 0,
+              "n_capped_5x": 0,
+              "total_return_pct": -0.52,
+              "max_dd_pct": 3.24,
+              "sharpe": -0.13,
+              "pf": 0.921,
+              "win_rate_pct": 37.5
+            }
+          }
+        }
+      }
+    }
+  }
+}

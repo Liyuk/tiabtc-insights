@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+._*
+*.tmp
+*.tar
+*.tar.gz
+.venv*
+
+# Large local media, original copyrighted content & annotation intermediates (excluded from Git)
+raw/
+pipeline/annotations/
+pipeline/annotations_rounds1-3/
+pipeline/legacy/

@@ -1,0 +1,71 @@
+{
+ "note": "3 年窗口（2024-01-02 ~ 2026-12-22 UTC）内未纳入 BTC 数据集的视频：2024 补齐段 5 条 + 2 年窗口 1 条。窗口外的更早视频不在此列出，见 index/channel_summary_all.csv。",
+ "count": 6,
+ "videos": [
+  {
+   "video_id": "1WpTDM8NM5g",
+   "title": "心法：富人是怎麼想的？",
+   "url": "https://www.youtube.com/watch?v=1WpTDM8NM5g",
+   "published_at_utc": "2024-03-24T13:38:16Z",
+   "published_day": "2024-03-24",
+   "source_order": 709,
+   "is_btc": false,
+   "reason": "非BTC：读书节目《富人是怎么想的》",
+   "subtitle_status": "fetched:yt-dlp:mac"
+  },
+  {
+   "video_id": "-3weyeJDadM",
+   "title": "Tesla特斯拉突破趨勢線！繼續漲？",
+   "url": "https://www.youtube.com/watch?v=-3weyeJDadM",
+   "published_at_utc": "2024-07-16T02:12:01Z",
+   "published_day": "2024-07-16",
+   "source_order": 629,
+   "is_btc": false,
+   "reason": "非BTC：Tesla 特斯拉个股分析",
+   "subtitle_status": "fetched:yt-dlp:mac"
+  },
+  {
+   "video_id": "3ou2LWojnx4",
+   "title": "這樣想，就會富！Think and Grow RICH 《思想致富》一",
+   "url": "https://www.youtube.com/watch?v=3ou2LWojnx4",
+   "published_at_utc": "2024-09-14T14:52:36Z",
+   "published_day": "2024-09-14",
+   "source_order": 586,
+   "is_btc": false,
+   "reason": "非BTC：读书节目《思想致富》",
+   "subtitle_status": "no_subtitles"
+  },
+  {
+   "video_id": "RFWC2pmIOsk",
+   "title": "李小龍的慾望清單！Think and Grow Rich 《思想致富》之慾望",
+   "url": "https://www.youtube.com/watch?v=RFWC2pmIOsk",
+   "published_at_utc": "2024-09-21T15:15:38Z",
+   "published_day": "2024-09-21",
+   "source_order": 580,
+   "is_btc": false,
+   "reason": "非BTC：读书节目《思想致富》",
+   "subtitle_status": "no_subtitles"
+  },
+  {
+   "video_id": "b14PRbV679E",
+   "title": "盤口一次看懂！近乎看人底牌的訂單流交易法！",
+   "url": "https://www.youtube.com/watch?v=b14PRbV679E",
+   "published_at_utc": "2024-12-15T07:56:10Z",
+   "published_day": "2024-12-15",
+   "source_order": 519,
+   "is_btc": false,
+   "reason": "非BTC：订单流/盘口教学课程，非行情分析",
+   "subtitle_status": "fetched:yt-dlp:mac"
+  },
+  {
+   "video_id": "adKF95DhOhQ",
+   "title": "$NVDA 英偉達股票和黃仁勛八字",
+   "url": "https://www.youtube.com/watch?v=adKF95DhOhQ",
+   "published_at_utc": "2026-12-20T01:54:08Z",
+   "published_day": "2026-12-20",
+   "source_order": 3,
+   "is_btc": false,
+   "reason": "非BTC：标题为个股/八字内容"
+  }
+ ]
+}

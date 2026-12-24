@@ -1,0 +1,6022 @@
+{
+  "generated_at_utc": "2026-12-24T19:04:58Z",
+  "repo_root": ".",
+  "constraints": {
+    "market": "market/bybit_BTCUSDT_perp_15m.csv",
+    "zero_exogenous_indicators": true,
+    "same_bar_sl_first": true,
+    "maker": 0.0002,
+    "taker": 0.00055,
+    "slippage": 0.0003,
+    "funding_8h": 0.0001,
+    "IS": "2024-2025",
+    "OOS": "2026"
+  },
+  "coverage": {
+    "exec_plans": 1310,
+    "f1": 268,
+    "f4": 299,
+    "f10_nonretro": 32,
+    "f10_parallel": 24,
+    "f10_down": 8,
+    "f7_engulf_quotes": 14,
+    "bars_15m": 105312,
+    "bars_1h": 26328,
+    "bars_4h": 6582,
+    "bars_1d": 1097
+  },
+  "f7": {
+    "15m": {
+      "L3_grok_enriched": {
+        "n_signals": 190,
+        "fixed_2R": {
+          "all": {
+            "n": 190,
+            "wr": 46.3,
+            "exp_net_r": 0.194,
+            "total_net_r": 36.94,
+            "pf": 1.35,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 129,
+            "wr": 46.5,
+            "exp_net_r": 0.199,
+            "total_net_r": 25.72,
+            "pf": 1.357,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 61,
+            "wr": 45.9,
+            "exp_net_r": 0.184,
+            "total_net_r": 11.22,
+            "pf": 1.335,
+            "insufficient": false
+          }
+        },
+        "partial_1R_BE_2.5R": {
+          "all": {
+            "n": 190,
+            "wr": 60.5,
+            "exp_net_r": 0.186,
+            "total_net_r": 35.36,
+            "pf": 1.452,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 129,
+            "wr": 60.5,
+            "exp_net_r": 0.146,
+            "total_net_r": 18.88,
+            "pf": 1.348,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 61,
+            "wr": 60.7,
+            "exp_net_r": 0.27,
+            "total_net_r": 16.48,
+            "pf": 1.687,
+            "insufficient": false
+          }
+        },
+        "f7_engulf": {
+          "all": {
+            "n": 190,
+            "wr": 41.6,
+            "exp_net_r": -0.026,
+            "total_net_r": -5.0,
+            "pf": 0.91,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 129,
+            "wr": 39.5,
+            "exp_net_r": -0.086,
+            "total_net_r": -11.11,
+            "pf": 0.73,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 61,
+            "wr": 45.9,
+            "exp_net_r": 0.1,
+            "total_net_r": 6.11,
+            "pf": 1.416,
+            "insufficient": false
+          }
+        },
+        "f7_fire_count": 149,
+        "f7_fire_rate": 0.7842,
+        "f7_vs_2R": {
+          "n_paired": 190,
+          "mean_diff_all": -0.221,
+          "mean_diff_IS": -0.285,
+          "mean_diff_OOS": -0.084,
+          "p_all": 0.008,
+          "p_IS": 0.0045,
+          "p_OOS": 0.5497
+        },
+        "partial_vs_2R": {
+          "n_paired": 190,
+          "mean_diff_all": -0.008,
+          "mean_diff_IS": -0.053,
+          "mean_diff_OOS": 0.086,
+          "p_all": 0.8756,
+          "p_IS": 0.4413,
+          "p_OOS": 0.3363
+        },
+        "outcomes_f7": {
+          "stop_loss": 26,
+          "f7_engulf": 149,
+          "take_profit": 15
+        },
+        "outcomes_2R": {
+          "stop_loss": 93,
+          "take_profit": 68,
+          "time": 29
+        }
+      },
+      "D4": {
+        "n_signals": 304,
+        "fixed_2R": {
+          "all": {
+            "n": 304,
+            "wr": 38.2,
+            "exp_net_r": -0.007,
+            "total_net_r": -2.19,
+            "pf": 0.989,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 214,
+            "wr": 43.0,
+            "exp_net_r": 0.125,
+            "total_net_r": 26.74,
+            "pf": 1.211,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 90,
+            "wr": 26.7,
+            "exp_net_r": -0.321,
+            "total_net_r": -28.92,
+            "pf": 0.593,
+            "insufficient": false
+          }
+        },
+        "partial_1R_BE_2.5R": {
+          "all": {
+            "n": 304,
+            "wr": 50.0,
+            "exp_net_r": -0.032,
+            "total_net_r": -9.8,
+            "pf": 0.94,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 214,
+            "wr": 55.6,
+            "exp_net_r": 0.081,
+            "total_net_r": 17.3,
+            "pf": 1.171,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 90,
+            "wr": 36.7,
+            "exp_net_r": -0.301,
+            "total_net_r": -27.1,
+            "pf": 0.556,
+            "insufficient": false
+          }
+        },
+        "f7_engulf": {
+          "all": {
+            "n": 304,
+            "wr": 36.8,
+            "exp_net_r": -0.081,
+            "total_net_r": -24.7,
+            "pf": 0.699,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 214,
+            "wr": 36.4,
+            "exp_net_r": -0.063,
+            "total_net_r": -13.51,
+            "pf": 0.759,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 90,
+            "wr": 37.8,
+            "exp_net_r": -0.124,
+            "total_net_r": -11.19,
+            "pf": 0.568,
+            "insufficient": false
+          }
+        },
+        "f7_fire_count": 261,
+        "f7_fire_rate": 0.8586,
+        "f7_vs_2R": {
+          "n_paired": 304,
+          "mean_diff_all": -0.074,
+          "mean_diff_IS": -0.188,
+          "mean_diff_OOS": 0.197,
+          "p_all": 0.2574,
+          "p_IS": 0.0315,
+          "p_OOS": 0.1334
+        },
+        "partial_vs_2R": {
+          "n_paired": 304,
+          "mean_diff_all": -0.025,
+          "mean_diff_IS": -0.044,
+          "mean_diff_OOS": 0.02,
+          "p_all": 0.4983,
+          "p_IS": 0.3458,
+          "p_OOS": 0.7526
+        },
+        "outcomes_f7": {
+          "f7_engulf": 261,
+          "stop_loss": 33,
+          "take_profit": 10
+        },
+        "outcomes_2R": {
+          "take_profit": 90,
+          "stop_loss": 176,
+          "time": 38
+        }
+      },
+      "D6": {
+        "n_signals": 355,
+        "fixed_2R": {
+          "all": {
+            "n": 355,
+            "wr": 39.4,
+            "exp_net_r": -0.032,
+            "total_net_r": -11.19,
+            "pf": 0.951,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 230,
+            "wr": 36.5,
+            "exp_net_r": -0.11,
+            "total_net_r": -25.21,
+            "pf": 0.838,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 125,
+            "wr": 44.8,
+            "exp_net_r": 0.112,
+            "total_net_r": 14.02,
+            "pf": 1.196,
+            "insufficient": false
+          }
+        },
+        "partial_1R_BE_2.5R": {
+          "all": {
+            "n": 355,
+            "wr": 50.7,
+            "exp_net_r": -0.048,
+            "total_net_r": -17.05,
+            "pf": 0.909,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 230,
+            "wr": 49.1,
+            "exp_net_r": -0.109,
+            "total_net_r": -25.08,
+            "pf": 0.803,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 125,
+            "wr": 53.6,
+            "exp_net_r": 0.064,
+            "total_net_r": 8.03,
+            "pf": 1.133,
+            "insufficient": false
+          }
+        },
+        "f7_engulf": {
+          "all": {
+            "n": 355,
+            "wr": 36.3,
+            "exp_net_r": -0.112,
+            "total_net_r": -39.59,
+            "pf": 0.673,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 230,
+            "wr": 34.3,
+            "exp_net_r": -0.18,
+            "total_net_r": -41.39,
+            "pf": 0.526,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 125,
+            "wr": 40.0,
+            "exp_net_r": 0.014,
+            "total_net_r": 1.8,
+            "pf": 1.053,
+            "insufficient": false
+          }
+        },
+        "f7_fire_count": 266,
+        "f7_fire_rate": 0.7493,
+        "f7_vs_2R": {
+          "n_paired": 355,
+          "mean_diff_all": -0.08,
+          "mean_diff_IS": -0.07,
+          "mean_diff_OOS": -0.098,
+          "p_all": 0.1509,
+          "p_IS": 0.3128,
+          "p_OOS": 0.3298
+        },
+        "partial_vs_2R": {
+          "n_paired": 355,
+          "mean_diff_all": -0.017,
+          "mean_diff_IS": 0.001,
+          "mean_diff_OOS": -0.048,
+          "p_all": 0.6412,
+          "p_IS": 0.994,
+          "p_OOS": 0.3758
+        },
+        "outcomes_f7": {
+          "stop_loss": 67,
+          "f7_engulf": 266,
+          "take_profit": 22
+        },
+        "outcomes_2R": {
+          "stop_loss": 203,
+          "time": 59,
+          "take_profit": 93
+        }
+      }
+    },
+    "1H": {
+      "L3_grok_enriched": {
+        "n_signals": 188,
+        "fixed_2R": {
+          "all": {
+            "n": 188,
+            "wr": 44.1,
+            "exp_net_r": 0.149,
+            "total_net_r": 27.96,
+            "pf": 1.255,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 127,
+            "wr": 46.5,
+            "exp_net_r": 0.191,
+            "total_net_r": 24.22,
+            "pf": 1.331,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 61,
+            "wr": 39.3,
+            "exp_net_r": 0.061,
+            "total_net_r": 3.74,
+            "pf": 1.102,
+            "insufficient": false
+          }
+        },
+        "partial_1R_BE_2.5R": {
+          "all": {
+            "n": 188,
+            "wr": 59.0,
+            "exp_net_r": 0.096,
+            "total_net_r": 18.04,
+            "pf": 1.221,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 127,
+            "wr": 62.2,
+            "exp_net_r": 0.092,
+            "total_net_r": 11.7,
+            "pf": 1.22,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 61,
+            "wr": 52.5,
+            "exp_net_r": 0.104,
+            "total_net_r": 6.34,
+            "pf": 1.224,
+            "insufficient": false
+          }
+        },
+        "f7_engulf": {
+          "all": {
+            "n": 188,
+            "wr": 39.9,
+            "exp_net_r": 0.119,
+            "total_net_r": 22.41,
+            "pf": 1.259,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 127,
+            "wr": 40.2,
+            "exp_net_r": 0.052,
+            "total_net_r": 6.58,
+            "pf": 1.104,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 61,
+            "wr": 39.3,
+            "exp_net_r": 0.26,
+            "total_net_r": 15.83,
+            "pf": 1.676,
+            "insufficient": false
+          }
+        },
+        "f7_fire_count": 75,
+        "f7_fire_rate": 0.3989,
+        "f7_vs_2R": {
+          "n_paired": 188,
+          "mean_diff_all": -0.03,
+          "mean_diff_IS": -0.139,
+          "mean_diff_OOS": 0.198,
+          "p_all": 0.6067,
+          "p_IS": 0.0595,
+          "p_OOS": 0.0055
+        },
+        "partial_vs_2R": {
+          "n_paired": 188,
+          "mean_diff_all": -0.053,
+          "mean_diff_IS": -0.099,
+          "mean_diff_OOS": 0.043,
+          "p_all": 0.3423,
+          "p_IS": 0.2029,
+          "p_OOS": 0.6162
+        },
+        "outcomes_f7": {
+          "take_profit": 50,
+          "stop_loss": 60,
+          "f7_engulf": 75,
+          "time": 3
+        },
+        "outcomes_2R": {
+          "take_profit": 64,
+          "stop_loss": 97,
+          "time": 27
+        }
+      },
+      "D4": {
+        "n_signals": 233,
+        "fixed_2R": {
+          "all": {
+            "n": 233,
+            "wr": 39.1,
+            "exp_net_r": 0.025,
+            "total_net_r": 5.86,
+            "pf": 1.04,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 159,
+            "wr": 42.1,
+            "exp_net_r": 0.113,
+            "total_net_r": 18.02,
+            "pf": 1.187,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 74,
+            "wr": 32.4,
+            "exp_net_r": -0.164,
+            "total_net_r": -12.16,
+            "pf": 0.764,
+            "insufficient": false
+          }
+        },
+        "partial_1R_BE_2.5R": {
+          "all": {
+            "n": 233,
+            "wr": 50.6,
+            "exp_net_r": -0.019,
+            "total_net_r": -4.35,
+            "pf": 0.964,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 159,
+            "wr": 52.2,
+            "exp_net_r": 0.02,
+            "total_net_r": 3.17,
+            "pf": 1.039,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 74,
+            "wr": 47.3,
+            "exp_net_r": -0.102,
+            "total_net_r": -7.52,
+            "pf": 0.816,
+            "insufficient": false
+          }
+        },
+        "f7_engulf": {
+          "all": {
+            "n": 233,
+            "wr": 38.6,
+            "exp_net_r": 0.018,
+            "total_net_r": 4.16,
+            "pf": 1.038,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 159,
+            "wr": 39.0,
+            "exp_net_r": 0.045,
+            "total_net_r": 7.22,
+            "pf": 1.094,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 74,
+            "wr": 37.8,
+            "exp_net_r": -0.041,
+            "total_net_r": -3.05,
+            "pf": 0.909,
+            "insufficient": false
+          }
+        },
+        "f7_fire_count": 100,
+        "f7_fire_rate": 0.4292,
+        "f7_vs_2R": {
+          "n_paired": 233,
+          "mean_diff_all": -0.007,
+          "mean_diff_IS": -0.068,
+          "mean_diff_OOS": 0.123,
+          "p_all": 0.9025,
+          "p_IS": 0.2554,
+          "p_OOS": 0.2554
+        },
+        "partial_vs_2R": {
+          "n_paired": 233,
+          "mean_diff_all": -0.044,
+          "mean_diff_IS": -0.093,
+          "mean_diff_OOS": 0.063,
+          "p_all": 0.3363,
+          "p_IS": 0.078,
+          "p_OOS": 0.4373
+        },
+        "outcomes_f7": {
+          "take_profit": 48,
+          "stop_loss": 81,
+          "f7_engulf": 100,
+          "time": 4
+        },
+        "outcomes_2R": {
+          "take_profit": 73,
+          "stop_loss": 131,
+          "time": 29
+        }
+      },
+      "D6": {
+        "n_signals": 295,
+        "fixed_2R": {
+          "all": {
+            "n": 295,
+            "wr": 37.3,
+            "exp_net_r": -0.091,
+            "total_net_r": -26.85,
+            "pf": 0.863,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 191,
+            "wr": 35.6,
+            "exp_net_r": -0.164,
+            "total_net_r": -31.36,
+            "pf": 0.762,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 104,
+            "wr": 40.4,
+            "exp_net_r": 0.043,
+            "total_net_r": 4.51,
+            "pf": 1.071,
+            "insufficient": false
+          }
+        },
+        "partial_1R_BE_2.5R": {
+          "all": {
+            "n": 295,
+            "wr": 48.5,
+            "exp_net_r": -0.1,
+            "total_net_r": -29.47,
+            "pf": 0.817,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 191,
+            "wr": 49.2,
+            "exp_net_r": -0.114,
+            "total_net_r": -21.84,
+            "pf": 0.792,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 104,
+            "wr": 47.1,
+            "exp_net_r": -0.073,
+            "total_net_r": -7.63,
+            "pf": 0.864,
+            "insufficient": false
+          }
+        },
+        "f7_engulf": {
+          "all": {
+            "n": 295,
+            "wr": 38.0,
+            "exp_net_r": -0.062,
+            "total_net_r": -18.23,
+            "pf": 0.877,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 191,
+            "wr": 37.2,
+            "exp_net_r": -0.116,
+            "total_net_r": -22.15,
+            "pf": 0.782,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 104,
+            "wr": 39.4,
+            "exp_net_r": 0.038,
+            "total_net_r": 3.92,
+            "pf": 1.084,
+            "insufficient": false
+          }
+        },
+        "f7_fire_count": 125,
+        "f7_fire_rate": 0.4237,
+        "f7_vs_2R": {
+          "n_paired": 295,
+          "mean_diff_all": 0.029,
+          "mean_diff_IS": 0.048,
+          "mean_diff_OOS": -0.006,
+          "p_all": 0.4548,
+          "p_IS": 0.3373,
+          "p_OOS": 0.941
+        },
+        "partial_vs_2R": {
+          "n_paired": 295,
+          "mean_diff_all": -0.009,
+          "mean_diff_IS": 0.05,
+          "mean_diff_OOS": -0.117,
+          "p_all": 0.8336,
+          "p_IS": 0.3138,
+          "p_OOS": 0.0735
+        },
+        "outcomes_f7": {
+          "stop_loss": 111,
+          "f7_engulf": 125,
+          "take_profit": 54,
+          "time": 5
+        },
+        "outcomes_2R": {
+          "stop_loss": 175,
+          "time": 44,
+          "take_profit": 76
+        }
+      }
+    },
+    "4H": {
+      "L3_grok_enriched": {
+        "n_signals": 182,
+        "fixed_2R": {
+          "all": {
+            "n": 182,
+            "wr": 40.7,
+            "exp_net_r": 0.06,
+            "total_net_r": 10.87,
+            "pf": 1.096,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 123,
+            "wr": 42.3,
+            "exp_net_r": 0.104,
+            "total_net_r": 12.8,
+            "pf": 1.172,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 59,
+            "wr": 37.3,
+            "exp_net_r": -0.033,
+            "total_net_r": -1.93,
+            "pf": 0.95,
+            "insufficient": false
+          }
+        },
+        "partial_1R_BE_2.5R": {
+          "all": {
+            "n": 182,
+            "wr": 51.6,
+            "exp_net_r": 0.008,
+            "total_net_r": 1.41,
+            "pf": 1.015,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 123,
+            "wr": 53.7,
+            "exp_net_r": 0.016,
+            "total_net_r": 1.99,
+            "pf": 1.033,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 59,
+            "wr": 47.5,
+            "exp_net_r": -0.01,
+            "total_net_r": -0.57,
+            "pf": 0.982,
+            "insufficient": false
+          }
+        },
+        "f7_engulf": {
+          "all": {
+            "n": 182,
+            "wr": 40.1,
+            "exp_net_r": 0.061,
+            "total_net_r": 11.12,
+            "pf": 1.102,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 123,
+            "wr": 42.3,
+            "exp_net_r": 0.091,
+            "total_net_r": 11.17,
+            "pf": 1.154,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 59,
+            "wr": 35.6,
+            "exp_net_r": -0.001,
+            "total_net_r": -0.05,
+            "pf": 0.999,
+            "insufficient": false
+          }
+        },
+        "f7_fire_count": 15,
+        "f7_fire_rate": 0.0824,
+        "f7_vs_2R": {
+          "n_paired": 182,
+          "mean_diff_all": 0.001,
+          "mean_diff_IS": -0.013,
+          "mean_diff_OOS": 0.032,
+          "p_all": 0.963,
+          "p_IS": 0.7071,
+          "p_OOS": 0.5017
+        },
+        "partial_vs_2R": {
+          "n_paired": 182,
+          "mean_diff_all": -0.052,
+          "mean_diff_IS": -0.088,
+          "mean_diff_OOS": 0.023,
+          "p_all": 0.3028,
+          "p_IS": 0.1904,
+          "p_OOS": 0.7891
+        },
+        "outcomes_f7": {
+          "take_profit": 59,
+          "stop_loss": 94,
+          "time": 14,
+          "f7_engulf": 15
+        },
+        "outcomes_2R": {
+          "take_profit": 61,
+          "stop_loss": 100,
+          "time": 21
+        }
+      },
+      "D4": {
+        "n_signals": 103,
+        "fixed_2R": {
+          "all": {
+            "n": 103,
+            "wr": 40.8,
+            "exp_net_r": 0.01,
+            "total_net_r": 1.01,
+            "pf": 1.016,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 68,
+            "wr": 45.6,
+            "exp_net_r": 0.167,
+            "total_net_r": 11.35,
+            "pf": 1.307,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 35,
+            "wr": 31.4,
+            "exp_net_r": -0.295,
+            "total_net_r": -10.34,
+            "pf": 0.59,
+            "insufficient": false
+          }
+        },
+        "partial_1R_BE_2.5R": {
+          "all": {
+            "n": 103,
+            "wr": 54.4,
+            "exp_net_r": 0.003,
+            "total_net_r": 0.34,
+            "pf": 1.007,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 68,
+            "wr": 55.9,
+            "exp_net_r": 0.054,
+            "total_net_r": 3.67,
+            "pf": 1.116,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 35,
+            "wr": 51.4,
+            "exp_net_r": -0.095,
+            "total_net_r": -3.33,
+            "pf": 0.81,
+            "insufficient": false
+          }
+        },
+        "f7_engulf": {
+          "all": {
+            "n": 103,
+            "wr": 37.9,
+            "exp_net_r": 0.009,
+            "total_net_r": 0.94,
+            "pf": 1.016,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 68,
+            "wr": 39.7,
+            "exp_net_r": 0.137,
+            "total_net_r": 9.31,
+            "pf": 1.271,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 35,
+            "wr": 34.3,
+            "exp_net_r": -0.239,
+            "total_net_r": -8.37,
+            "pf": 0.64,
+            "insufficient": false
+          }
+        },
+        "f7_fire_count": 15,
+        "f7_fire_rate": 0.1456,
+        "f7_vs_2R": {
+          "n_paired": 103,
+          "mean_diff_all": -0.001,
+          "mean_diff_IS": -0.03,
+          "mean_diff_OOS": 0.056,
+          "p_all": 0.988,
+          "p_IS": 0.5462,
+          "p_OOS": 0.2559
+        },
+        "partial_vs_2R": {
+          "n_paired": 103,
+          "mean_diff_all": -0.007,
+          "mean_diff_IS": -0.113,
+          "mean_diff_OOS": 0.2,
+          "p_all": 0.926,
+          "p_IS": 0.1559,
+          "p_OOS": 0.1319
+        },
+        "outcomes_f7": {
+          "take_profit": 26,
+          "f7_engulf": 15,
+          "stop_loss": 46,
+          "time": 16
+        },
+        "outcomes_2R": {
+          "take_profit": 27,
+          "stop_loss": 54,
+          "time": 22
+        }
+      },
+      "D6": {
+        "n_signals": 214,
+        "fixed_2R": {
+          "all": {
+            "n": 214,
+            "wr": 33.6,
+            "exp_net_r": -0.18,
+            "total_net_r": -38.42,
+            "pf": 0.746,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 140,
+            "wr": 30.7,
+            "exp_net_r": -0.283,
+            "total_net_r": -39.58,
+            "pf": 0.622,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 74,
+            "wr": 39.2,
+            "exp_net_r": 0.016,
+            "total_net_r": 1.16,
+            "pf": 1.025,
+            "insufficient": false
+          }
+        },
+        "partial_1R_BE_2.5R": {
+          "all": {
+            "n": 214,
+            "wr": 41.6,
+            "exp_net_r": -0.26,
+            "total_net_r": -55.68,
+            "pf": 0.585,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 140,
+            "wr": 41.4,
+            "exp_net_r": -0.291,
+            "total_net_r": -40.77,
+            "pf": 0.546,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 74,
+            "wr": 41.9,
+            "exp_net_r": -0.201,
+            "total_net_r": -14.91,
+            "pf": 0.664,
+            "insufficient": false
+          }
+        },
+        "f7_engulf": {
+          "all": {
+            "n": 214,
+            "wr": 32.2,
+            "exp_net_r": -0.179,
+            "total_net_r": -38.32,
+            "pf": 0.733,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 140,
+            "wr": 30.7,
+            "exp_net_r": -0.269,
+            "total_net_r": -37.62,
+            "pf": 0.622,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 74,
+            "wr": 35.1,
+            "exp_net_r": -0.01,
+            "total_net_r": -0.71,
+            "pf": 0.984,
+            "insufficient": false
+          }
+        },
+        "f7_fire_count": 26,
+        "f7_fire_rate": 0.1215,
+        "f7_vs_2R": {
+          "n_paired": 214,
+          "mean_diff_all": 0.0,
+          "mean_diff_IS": 0.014,
+          "mean_diff_OOS": -0.025,
+          "p_all": 0.9865,
+          "p_IS": 0.5367,
+          "p_OOS": 0.5797
+        },
+        "partial_vs_2R": {
+          "n_paired": 214,
+          "mean_diff_all": -0.081,
+          "mean_diff_IS": -0.008,
+          "mean_diff_OOS": -0.217,
+          "p_all": 0.0685,
+          "p_IS": 0.8726,
+          "p_OOS": 0.002
+        },
+        "outcomes_f7": {
+          "time": 19,
+          "stop_loss": 121,
+          "take_profit": 48,
+          "f7_engulf": 26
+        },
+        "outcomes_2R": {
+          "time": 29,
+          "stop_loss": 134,
+          "take_profit": 51
+        }
+      }
+    }
+  },
+  "f10": {
+    "n_non_retro": 32,
+    "subtype_counts": {
+      "sweep_then_target_parallel_high": 24,
+      "sweep_then_test_then_down": 8
+    },
+    "source_counts": {
+      "stated_target": 13,
+      "inferred_14d_prior_high": 18,
+      "stated_level_above_spot": 1
+    },
+    "side_counts": {
+      "up": 32
+    },
+    "all": {
+      "d7": {
+        "n_total": 32,
+        "n_quantifiable": 32,
+        "n_unquantifiable": 0,
+        "stage1_hits": 22,
+        "stage2_hits": 17,
+        "full_hits": 17,
+        "stage1_rate": 0.6875,
+        "stage2_rate": 0.5312,
+        "stage2_given_stage1": 0.7727,
+        "full_rate": 0.5312,
+        "insufficient": false,
+        "complete_windows": 32
+      },
+      "d14": {
+        "n_total": 32,
+        "n_quantifiable": 32,
+        "n_unquantifiable": 0,
+        "stage1_hits": 23,
+        "stage2_hits": 20,
+        "full_hits": 20,
+        "stage1_rate": 0.7188,
+        "stage2_rate": 0.625,
+        "stage2_given_stage1": 0.8696,
+        "full_rate": 0.625,
+        "insufficient": false,
+        "complete_windows": 32
+      },
+      "IS": {
+        "d7": {
+          "n_total": 14,
+          "n_quantifiable": 14,
+          "n_unquantifiable": 0,
+          "stage1_hits": 7,
+          "stage2_hits": 6,
+          "full_hits": 6,
+          "stage1_rate": 0.5,
+          "stage2_rate": 0.4286,
+          "stage2_given_stage1": 0.8571,
+          "full_rate": 0.4286,
+          "insufficient": true,
+          "complete_windows": 14
+        },
+        "d14": {
+          "n_total": 14,
+          "n_quantifiable": 14,
+          "n_unquantifiable": 0,
+          "stage1_hits": 7,
+          "stage2_hits": 6,
+          "full_hits": 6,
+          "stage1_rate": 0.5,
+          "stage2_rate": 0.4286,
+          "stage2_given_stage1": 0.8571,
+          "full_rate": 0.4286,
+          "insufficient": true,
+          "complete_windows": 14
+        }
+      },
+      "OOS": {
+        "d7": {
+          "n_total": 18,
+          "n_quantifiable": 18,
+          "n_unquantifiable": 0,
+          "stage1_hits": 15,
+          "stage2_hits": 11,
+          "full_hits": 11,
+          "stage1_rate": 0.8333,
+          "stage2_rate": 0.6111,
+          "stage2_given_stage1": 0.7333,
+          "full_rate": 0.6111,
+          "insufficient": true,
+          "complete_windows": 18
+        },
+        "d14": {
+          "n_total": 18,
+          "n_quantifiable": 18,
+          "n_unquantifiable": 0,
+          "stage1_hits": 16,
+          "stage2_hits": 14,
+          "full_hits": 14,
+          "stage1_rate": 0.8889,
+          "stage2_rate": 0.7778,
+          "stage2_given_stage1": 0.875,
+          "full_rate": 0.7778,
+          "insufficient": true,
+          "complete_windows": 18
+        }
+      }
+    },
+    "by_subtype": {
+      "sweep_then_target_parallel_high": {
+        "n": 24,
+        "d7": {
+          "n_total": 24,
+          "n_quantifiable": 24,
+          "n_unquantifiable": 0,
+          "stage1_hits": 18,
+          "stage2_hits": 14,
+          "full_hits": 14,
+          "stage1_rate": 0.75,
+          "stage2_rate": 0.5833,
+          "stage2_given_stage1": 0.7778,
+          "full_rate": 0.5833,
+          "insufficient": false,
+          "complete_windows": 24
+        },
+        "d14": {
+          "n_total": 24,
+          "n_quantifiable": 24,
+          "n_unquantifiable": 0,
+          "stage1_hits": 19,
+          "stage2_hits": 17,
+          "full_hits": 17,
+          "stage1_rate": 0.7917,
+          "stage2_rate": 0.7083,
+          "stage2_given_stage1": 0.8947,
+          "full_rate": 0.7083,
+          "insufficient": false,
+          "complete_windows": 24
+        },
+        "IS": {
+          "d7": {
+            "n_total": 8,
+            "n_quantifiable": 8,
+            "n_unquantifiable": 0,
+            "stage1_hits": 4,
+            "stage2_hits": 4,
+            "full_hits": 4,
+            "stage1_rate": 0.5,
+            "stage2_rate": 0.5,
+            "stage2_given_stage1": 1.0,
+            "full_rate": 0.5,
+            "insufficient": true,
+            "complete_windows": 8
+          },
+          "d14": {
+            "n_total": 8,
+            "n_quantifiable": 8,
+            "n_unquantifiable": 0,
+            "stage1_hits": 4,
+            "stage2_hits": 4,
+            "full_hits": 4,
+            "stage1_rate": 0.5,
+            "stage2_rate": 0.5,
+            "stage2_given_stage1": 1.0,
+            "full_rate": 0.5,
+            "insufficient": true,
+            "complete_windows": 8
+          }
+        },
+        "OOS": {
+          "d7": {
+            "n_total": 16,
+            "n_quantifiable": 16,
+            "n_unquantifiable": 0,
+            "stage1_hits": 14,
+            "stage2_hits": 10,
+            "full_hits": 10,
+            "stage1_rate": 0.875,
+            "stage2_rate": 0.625,
+            "stage2_given_stage1": 0.7143,
+            "full_rate": 0.625,
+            "insufficient": true,
+            "complete_windows": 16
+          },
+          "d14": {
+            "n_total": 16,
+            "n_quantifiable": 16,
+            "n_unquantifiable": 0,
+            "stage1_hits": 15,
+            "stage2_hits": 13,
+            "full_hits": 13,
+            "stage1_rate": 0.9375,
+            "stage2_rate": 0.8125,
+            "stage2_given_stage1": 0.8667,
+            "full_rate": 0.8125,
+            "insufficient": true,
+            "complete_windows": 16
+          }
+        }
+      },
+      "sweep_then_test_then_down": {
+        "n": 8,
+        "d7": {
+          "n_total": 8,
+          "n_quantifiable": 8,
+          "n_unquantifiable": 0,
+          "stage1_hits": 4,
+          "stage2_hits": 3,
+          "full_hits": 3,
+          "stage1_rate": 0.5,
+          "stage2_rate": 0.375,
+          "stage2_given_stage1": 0.75,
+          "full_rate": 0.375,
+          "insufficient": true,
+          "complete_windows": 8
+        },
+        "d14": {
+          "n_total": 8,
+          "n_quantifiable": 8,
+          "n_unquantifiable": 0,
+          "stage1_hits": 4,
+          "stage2_hits": 3,
+          "full_hits": 3,
+          "stage1_rate": 0.5,
+          "stage2_rate": 0.375,
+          "stage2_given_stage1": 0.75,
+          "full_rate": 0.375,
+          "insufficient": true,
+          "complete_windows": 8
+        },
+        "IS": {
+          "d7": {
+            "n_total": 6,
+            "n_quantifiable": 6,
+            "n_unquantifiable": 0,
+            "stage1_hits": 3,
+            "stage2_hits": 2,
+            "full_hits": 2,
+            "stage1_rate": 0.5,
+            "stage2_rate": 0.3333,
+            "stage2_given_stage1": 0.6667,
+            "full_rate": 0.3333,
+            "insufficient": true,
+            "complete_windows": 6
+          },
+          "d14": {
+            "n_total": 6,
+            "n_quantifiable": 6,
+            "n_unquantifiable": 0,
+            "stage1_hits": 3,
+            "stage2_hits": 2,
+            "full_hits": 2,
+            "stage1_rate": 0.5,
+            "stage2_rate": 0.3333,
+            "stage2_given_stage1": 0.6667,
+            "full_rate": 0.3333,
+            "insufficient": true,
+            "complete_windows": 6
+          }
+        },
+        "OOS": {
+          "d7": {
+            "n_total": 2,
+            "n_quantifiable": 2,
+            "n_unquantifiable": 0,
+            "stage1_hits": 1,
+            "stage2_hits": 1,
+            "full_hits": 1,
+            "stage1_rate": 0.5,
+            "stage2_rate": 0.5,
+            "stage2_given_stage1": 1.0,
+            "full_rate": 0.5,
+            "insufficient": true,
+            "complete_windows": 2
+          },
+          "d14": {
+            "n_total": 2,
+            "n_quantifiable": 2,
+            "n_unquantifiable": 0,
+            "stage1_hits": 1,
+            "stage2_hits": 1,
+            "full_hits": 1,
+            "stage1_rate": 0.5,
+            "stage2_rate": 0.5,
+            "stage2_given_stage1": 1.0,
+            "full_rate": 0.5,
+            "insufficient": true,
+            "complete_windows": 2
+          }
+        }
+      }
+    },
+    "records": [
+      {
+        "plan_id": "ZQ6muBbo0Mg-P3",
+        "chrono_id": "TB-082",
+        "published_at_utc": "2024-04-25T16:54:18Z",
+        "year": 2024,
+        "is_oos": false,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long_bias",
+        "spot": 64190.24,
+        "stage1": 65000.0,
+        "stage1_source": "stated_target",
+        "stage1_side": "up",
+        "down_target": 59521.7,
+        "stated_target": 65000.0,
+        "d7": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 11989,
+          "unquantifiable": false,
+          "window_high": 65272.3,
+          "window_low": 56505.0
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 11989,
+          "unquantifiable": false,
+          "window_high": 65540.0,
+          "window_low": 56505.0
+        }
+      },
+      {
+        "plan_id": "jyvMaEVCxe0-P5",
+        "chrono_id": "TB-098",
+        "published_at_utc": "2024-05-17T14:55:45Z",
+        "year": 2024,
+        "is_oos": false,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long_bias",
+        "spot": 66348.56,
+        "stage1": 66770.0,
+        "stage1_source": "inferred_14d_prior_high",
+        "stage1_side": "up",
+        "down_target": 60111.0,
+        "stated_target": null,
+        "d7": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 14076,
+          "unquantifiable": false,
+          "window_high": 72061.7,
+          "window_low": 65822.0
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 14076,
+          "unquantifiable": false,
+          "window_high": 72061.7,
+          "window_low": 65822.0
+        }
+      },
+      {
+        "plan_id": "LkOfRuFWntA-P4",
+        "chrono_id": "TB-128",
+        "published_at_utc": "2024-07-02T15:41:46Z",
+        "year": 2024,
+        "is_oos": false,
+        "subtype": "sweep_then_test_then_down",
+        "direction": "short_bias",
+        "spot": 61966.01,
+        "stage1": 66458.0,
+        "stage1_source": "inferred_14d_prior_high",
+        "stage1_side": "up",
+        "down_target": 60000.0,
+        "stated_target": 60000.0,
+        "d7": {
+          "complete": true,
+          "stage1_hit": false,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": null,
+          "unquantifiable": false,
+          "window_high": 62354.8,
+          "window_low": 53314.3
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": false,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": null,
+          "unquantifiable": false,
+          "window_high": 65019.7,
+          "window_low": 53314.3
+        }
+      },
+      {
+        "plan_id": "B9lsHWbBWEA-P1",
+        "chrono_id": "TB-134",
+        "published_at_utc": "2024-07-10T16:21:38Z",
+        "year": 2024,
+        "is_oos": false,
+        "subtype": "sweep_then_test_then_down",
+        "direction": "short_bias",
+        "spot": 57903.98,
+        "stage1": 63845.0,
+        "stage1_source": "inferred_14d_prior_high",
+        "stage1_side": "up",
+        "down_target": 53314.3,
+        "stated_target": null,
+        "d7": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": 19768,
+          "unquantifiable": false,
+          "window_high": 66119.2,
+          "window_low": 56513.3
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": 19768,
+          "unquantifiable": false,
+          "window_high": 68467.9,
+          "window_low": 56513.3
+        }
+      },
+      {
+        "plan_id": "C19hcghG3FQ-P5",
+        "chrono_id": "TB-234",
+        "published_at_utc": "2024-12-02T18:55:49Z",
+        "year": 2024,
+        "is_oos": false,
+        "subtype": "sweep_then_test_then_down",
+        "direction": "neutral",
+        "spot": 95742.94,
+        "stage1": 99690.0,
+        "stage1_source": "inferred_14d_prior_high",
+        "stage1_side": "up",
+        "down_target": 89721.0,
+        "stated_target": null,
+        "d7": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 33418,
+          "unquantifiable": false,
+          "window_high": 104698.8,
+          "window_low": 90530.0
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 33418,
+          "unquantifiable": false,
+          "window_high": 107850.0,
+          "window_low": 90530.0
+        }
+      },
+      {
+        "plan_id": "2p_0ZOBMBHM-P4",
+        "chrono_id": "TB-235",
+        "published_at_utc": "2024-12-03T18:49:08Z",
+        "year": 2024,
+        "is_oos": false,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long",
+        "spot": 95400.0,
+        "stage1": 98980.0,
+        "stage1_source": "stated_target",
+        "stage1_side": "up",
+        "down_target": 90835.5,
+        "stated_target": 98980.0,
+        "d7": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 33395,
+          "unquantifiable": false,
+          "window_high": 104698.8,
+          "window_low": 90530.0
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 33395,
+          "unquantifiable": false,
+          "window_high": 108421.6,
+          "window_low": 90530.0
+        }
+      },
+      {
+        "plan_id": "hF1ZCvJj83Y-P2",
+        "chrono_id": "TB-236",
+        "published_at_utc": "2024-12-04T19:32:46Z",
+        "year": 2024,
+        "is_oos": false,
+        "subtype": "sweep_then_test_then_down",
+        "direction": "neutral",
+        "spot": 96660.0,
+        "stage1": 99690.0,
+        "stage1_source": "inferred_14d_prior_high",
+        "stage1_side": "up",
+        "down_target": 90835.5,
+        "stated_target": null,
+        "d7": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 33418,
+          "unquantifiable": false,
+          "window_high": 104698.8,
+          "window_low": 90530.0
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 33418,
+          "unquantifiable": false,
+          "window_high": 108421.6,
+          "window_low": 90530.0
+        }
+      },
+      {
+        "plan_id": "Q2e227GXpF0-P2",
+        "chrono_id": "TB-276",
+        "published_at_utc": "2025-01-28T16:25:43Z",
+        "year": 2025,
+        "is_oos": false,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long",
+        "spot": 102267.4,
+        "stage1": 109951.7,
+        "stage1_source": "inferred_14d_prior_high",
+        "stage1_side": "up",
+        "down_target": 99460.0,
+        "stated_target": null,
+        "d7": {
+          "complete": true,
+          "stage1_hit": false,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": null,
+          "unquantifiable": false,
+          "window_high": 106421.1,
+          "window_low": 91166.6
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": false,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": null,
+          "unquantifiable": false,
+          "window_high": 106421.1,
+          "window_low": 91166.6
+        }
+      },
+      {
+        "plan_id": "AtX3s7zYTJk-P2",
+        "chrono_id": "TB-278",
+        "published_at_utc": "2025-01-30T16:09:09Z",
+        "year": 2025,
+        "is_oos": false,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long",
+        "spot": 105564.0,
+        "stage1": 108422.0,
+        "stage1_source": "stated_target",
+        "stage1_side": "up",
+        "down_target": 97694.2,
+        "stated_target": 108422.0,
+        "d7": {
+          "complete": true,
+          "stage1_hit": false,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": null,
+          "unquantifiable": false,
+          "window_high": 105998.0,
+          "window_low": 91166.6
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": false,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": null,
+          "unquantifiable": false,
+          "window_high": 105998.0,
+          "window_low": 91166.6
+        }
+      },
+      {
+        "plan_id": "iwsvD2x3wN8-P9",
+        "chrono_id": "TB-463",
+        "published_at_utc": "2025-10-20T17:29:36Z",
+        "year": 2025,
+        "is_oos": false,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long_bias",
+        "spot": 110563.99,
+        "stage1": 111880.0,
+        "stage1_source": "stated_target",
+        "stage1_side": "up",
+        "down_target": 101045.9,
+        "stated_target": 111880.0,
+        "d7": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 64187,
+          "unquantifiable": false,
+          "window_high": 116373.3,
+          "window_low": 106588.0
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 64187,
+          "unquantifiable": false,
+          "window_high": 116373.3,
+          "window_low": 105178.2
+        }
+      },
+      {
+        "plan_id": "r1h03pvi0zI-P6",
+        "chrono_id": "TB-491",
+        "published_at_utc": "2025-11-27T22:52:32Z",
+        "year": 2025,
+        "is_oos": false,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long_bias",
+        "spot": 91232.39,
+        "stage1": 100453.0,
+        "stage1_source": "inferred_14d_prior_high",
+        "stage1_side": "up",
+        "down_target": 80607.9,
+        "stated_target": null,
+        "d7": {
+          "complete": true,
+          "stage1_hit": false,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": null,
+          "unquantifiable": false,
+          "window_high": 94189.4,
+          "window_low": 83755.3
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": false,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": null,
+          "unquantifiable": false,
+          "window_high": 94550.0,
+          "window_low": 83755.3
+        }
+      },
+      {
+        "plan_id": "C80E7LGD9xM-P3",
+        "chrono_id": "TB-505",
+        "published_at_utc": "2025-12-17T20:06:36Z",
+        "year": 2025,
+        "is_oos": false,
+        "subtype": "sweep_then_test_then_down",
+        "direction": "short_bias",
+        "spot": 86018.53,
+        "stage1": 94550.0,
+        "stage1_source": "inferred_14d_prior_high",
+        "stage1_side": "up",
+        "down_target": 85080.0,
+        "stated_target": null,
+        "d7": {
+          "complete": true,
+          "stage1_hit": false,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": null,
+          "unquantifiable": false,
+          "window_high": 90588.8,
+          "window_low": 84408.1
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": false,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": null,
+          "unquantifiable": false,
+          "window_high": 90588.8,
+          "window_low": 84408.1
+        }
+      },
+      {
+        "plan_id": "hg1xUMQYgZQ-P4",
+        "chrono_id": "TB-506",
+        "published_at_utc": "2025-12-18T19:29:33Z",
+        "year": 2025,
+        "is_oos": false,
+        "subtype": "sweep_then_test_then_down",
+        "direction": "short_bias",
+        "spot": 85650.0,
+        "stage1": 94550.0,
+        "stage1_source": "inferred_14d_prior_high",
+        "stage1_side": "up",
+        "down_target": 85080.0,
+        "stated_target": null,
+        "d7": {
+          "complete": true,
+          "stage1_hit": false,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": null,
+          "unquantifiable": false,
+          "window_high": 90588.8,
+          "window_low": 84408.1
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": false,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": null,
+          "unquantifiable": false,
+          "window_high": 90588.8,
+          "window_low": 84408.1
+        }
+      },
+      {
+        "plan_id": "nU3A0TTD25k-P1",
+        "chrono_id": "TB-507",
+        "published_at_utc": "2025-12-19T19:24:31Z",
+        "year": 2025,
+        "is_oos": false,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long_bias",
+        "spot": 87297.48,
+        "stage1": 94550.0,
+        "stage1_source": "inferred_14d_prior_high",
+        "stage1_side": "up",
+        "down_target": 84408.1,
+        "stated_target": null,
+        "d7": {
+          "complete": true,
+          "stage1_hit": false,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": null,
+          "unquantifiable": false,
+          "window_high": 90588.8,
+          "window_low": 86363.3
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": false,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": null,
+          "unquantifiable": false,
+          "window_high": 90958.5,
+          "window_low": 86363.3
+        }
+      },
+      {
+        "plan_id": "tl_4Mxn0MBs-P2",
+        "chrono_id": "TB-529",
+        "published_at_utc": "2026-01-27T19:34:55Z",
+        "year": 2026,
+        "is_oos": true,
+        "subtype": "sweep_then_test_then_down",
+        "direction": "short_bias",
+        "spot": 88248.68,
+        "stage1": 97963.2,
+        "stage1_source": "inferred_14d_prior_high",
+        "stage1_side": "up",
+        "down_target": 87200.0,
+        "stated_target": null,
+        "d7": {
+          "complete": true,
+          "stage1_hit": false,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": null,
+          "unquantifiable": false,
+          "window_high": 90597.0,
+          "window_low": 72889.7
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": false,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": null,
+          "unquantifiable": false,
+          "window_high": 90597.0,
+          "window_low": 59888.0
+        }
+      },
+      {
+        "plan_id": "6O7_21V06v4-P1",
+        "chrono_id": "TB-530",
+        "published_at_utc": "2026-01-28T19:22:06Z",
+        "year": 2026,
+        "is_oos": true,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long",
+        "spot": 89361.26,
+        "stage1": 97963.2,
+        "stage1_source": "inferred_14d_prior_high",
+        "stage1_side": "up",
+        "down_target": 86031.4,
+        "stated_target": null,
+        "d7": {
+          "complete": true,
+          "stage1_hit": false,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": null,
+          "unquantifiable": false,
+          "window_high": 89864.1,
+          "window_low": 72090.4
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": false,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": null,
+          "unquantifiable": false,
+          "window_high": 89864.1,
+          "window_low": 59888.0
+        }
+      },
+      {
+        "plan_id": "HqWDa2Tk8Og-P2",
+        "chrono_id": "TB-549",
+        "published_at_utc": "2026-02-25T19:20:11Z",
+        "year": 2026,
+        "is_oos": true,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long",
+        "spot": 68915.55,
+        "stage1": 70937.0,
+        "stage1_source": "inferred_14d_prior_high",
+        "stage1_side": "up",
+        "down_target": 62422.3,
+        "stated_target": null,
+        "d7": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": 77027,
+          "unquantifiable": false,
+          "window_high": 74021.8,
+          "window_low": 62972.3
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 77027,
+          "unquantifiable": false,
+          "window_high": 74021.8,
+          "window_low": 62972.3
+        }
+      },
+      {
+        "plan_id": "HqWDa2Tk8Og-P3",
+        "chrono_id": "TB-549",
+        "published_at_utc": "2026-02-25T19:20:11Z",
+        "year": 2026,
+        "is_oos": true,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long",
+        "spot": 68915.55,
+        "stage1": 70937.0,
+        "stage1_source": "inferred_14d_prior_high",
+        "stage1_side": "up",
+        "down_target": 62422.3,
+        "stated_target": null,
+        "d7": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": 77027,
+          "unquantifiable": false,
+          "window_high": 74021.8,
+          "window_low": 62972.3
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 77027,
+          "unquantifiable": false,
+          "window_high": 74021.8,
+          "window_low": 62972.3
+        }
+      },
+      {
+        "plan_id": "6ggSNpr_SGI-P5",
+        "chrono_id": "TB-551",
+        "published_at_utc": "2026-02-27T18:49:12Z",
+        "year": 2026,
+        "is_oos": true,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long",
+        "spot": 65574.31,
+        "stage1": 72250.0,
+        "stage1_source": "stated_target",
+        "stage1_side": "up",
+        "down_target": 62422.3,
+        "stated_target": 72250.0,
+        "d7": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 77050,
+          "unquantifiable": false,
+          "window_high": 74021.8,
+          "window_low": 62972.3
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 77050,
+          "unquantifiable": false,
+          "window_high": 74021.8,
+          "window_low": 62972.3
+        }
+      },
+      {
+        "plan_id": "tq4gtramMx4-P1",
+        "chrono_id": "TB-553",
+        "published_at_utc": "2026-03-03T18:45:11Z",
+        "year": 2026,
+        "is_oos": true,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long_bias",
+        "spot": 68689.6,
+        "stage1": 72254.0,
+        "stage1_source": "stated_target",
+        "stage1_side": "up",
+        "down_target": 62422.3,
+        "stated_target": 72254.0,
+        "d7": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 77050,
+          "unquantifiable": false,
+          "window_high": 74021.8,
+          "window_low": 65580.0
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 77050,
+          "unquantifiable": false,
+          "window_high": 76053.9,
+          "window_low": 65580.0
+        }
+      },
+      {
+        "plan_id": "tq4gtramMx4-P4",
+        "chrono_id": "TB-553",
+        "published_at_utc": "2026-03-03T18:45:11Z",
+        "year": 2026,
+        "is_oos": true,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long_bias",
+        "spot": 68689.6,
+        "stage1": 70000.0,
+        "stage1_source": "stated_level_above_spot",
+        "stage1_side": "up",
+        "down_target": 62422.3,
+        "stated_target": null,
+        "d7": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 77027,
+          "unquantifiable": false,
+          "window_high": 74021.8,
+          "window_low": 65580.0
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 77027,
+          "unquantifiable": false,
+          "window_high": 76053.9,
+          "window_low": 65580.0
+        }
+      },
+      {
+        "plan_id": "nrZEzsQpsbA-P1",
+        "chrono_id": "TB-569",
+        "published_at_utc": "2026-03-25T18:51:14Z",
+        "year": 2026,
+        "is_oos": true,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long_bias",
+        "spot": 70848.76,
+        "stage1": 71937.0,
+        "stage1_source": "stated_target",
+        "stage1_side": "up",
+        "down_target": 67300.1,
+        "stated_target": 71937.0,
+        "d7": {
+          "complete": true,
+          "stage1_hit": false,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": null,
+          "unquantifiable": false,
+          "window_high": 71630.4,
+          "window_low": 64935.7
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 80349,
+          "unquantifiable": false,
+          "window_high": 72850.0,
+          "window_low": 64935.7
+        }
+      },
+      {
+        "plan_id": "od8VlKNZd94-P4",
+        "chrono_id": "TB-577",
+        "published_at_utc": "2026-04-06T19:09:02Z",
+        "year": 2026,
+        "is_oos": true,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long_bias",
+        "spot": 69888.97,
+        "stage1": 73218.0,
+        "stage1_source": "stated_target",
+        "stage1_side": "up",
+        "down_target": 64935.7,
+        "stated_target": 73218.0,
+        "d7": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 80605,
+          "unquantifiable": false,
+          "window_high": 73800.0,
+          "window_low": 67679.0
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 80605,
+          "unquantifiable": false,
+          "window_high": 78332.6,
+          "window_low": 67679.0
+        }
+      },
+      {
+        "plan_id": "gkmZO3pgO98-P4",
+        "chrono_id": "TB-581",
+        "published_at_utc": "2026-04-10T19:48:47Z",
+        "year": 2026,
+        "is_oos": true,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long_bias",
+        "spot": 72945.98,
+        "stage1": 73268.0,
+        "stage1_source": "inferred_14d_prior_high",
+        "stage1_side": "up",
+        "down_target": 64935.7,
+        "stated_target": null,
+        "d7": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 80625,
+          "unquantifiable": false,
+          "window_high": 78332.6,
+          "window_low": 70450.0
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 80625,
+          "unquantifiable": false,
+          "window_high": 79423.5,
+          "window_low": 70450.0
+        }
+      },
+      {
+        "plan_id": "mV0Z1WBwfeA-P1",
+        "chrono_id": "TB-583",
+        "published_at_utc": "2026-04-14T18:30:57Z",
+        "year": 2026,
+        "is_oos": true,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long_bias",
+        "spot": 74524.36,
+        "stage1": 76010.3,
+        "stage1_source": "inferred_14d_prior_high",
+        "stage1_side": "up",
+        "down_target": 65666.0,
+        "stated_target": null,
+        "d7": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 81253,
+          "unquantifiable": false,
+          "window_high": 78332.6,
+          "window_low": 73235.8
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 81253,
+          "unquantifiable": false,
+          "window_high": 79457.4,
+          "window_low": 73235.8
+        }
+      },
+      {
+        "plan_id": "UkJjdbSrOrE-P1",
+        "chrono_id": "TB-584",
+        "published_at_utc": "2026-04-15T18:41:08Z",
+        "year": 2026,
+        "is_oos": true,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long_bias",
+        "spot": 74202.93,
+        "stage1": 76054.0,
+        "stage1_source": "stated_target",
+        "stage1_side": "up",
+        "down_target": 65666.0,
+        "stated_target": 76054.0,
+        "d7": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 81253,
+          "unquantifiable": false,
+          "window_high": 79423.5,
+          "window_low": 73235.8
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 81253,
+          "unquantifiable": false,
+          "window_high": 79457.4,
+          "window_low": 73235.8
+        }
+      },
+      {
+        "plan_id": "AdPaJApYiB8-P3",
+        "chrono_id": "TB-592",
+        "published_at_utc": "2026-04-27T18:35:44Z",
+        "year": 2026,
+        "is_oos": true,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long_bias",
+        "spot": 76694.97,
+        "stage1": 79400.0,
+        "stage1_source": "stated_target",
+        "stage1_side": "up",
+        "down_target": 72000.5,
+        "stated_target": 79400.0,
+        "d7": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": 82841,
+          "unquantifiable": false,
+          "window_high": 80742.2,
+          "window_low": 74900.0
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": 82841,
+          "unquantifiable": false,
+          "window_high": 82811.0,
+          "window_low": 74900.0
+        }
+      },
+      {
+        "plan_id": "5yc4hREw6rE-P3",
+        "chrono_id": "TB-595",
+        "published_at_utc": "2026-04-30T18:11:05Z",
+        "year": 2026,
+        "is_oos": true,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long_bias",
+        "spot": 76250.01,
+        "stage1": 79457.4,
+        "stage1_source": "inferred_14d_prior_high",
+        "stage1_side": "up",
+        "down_target": 73653.6,
+        "stated_target": null,
+        "d7": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": 82855,
+          "unquantifiable": false,
+          "window_high": 82811.0,
+          "window_low": 76141.1
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": false,
+          "full": false,
+          "stage1_bar": 82855,
+          "unquantifiable": false,
+          "window_high": 82811.0,
+          "window_low": 76141.1
+        }
+      },
+      {
+        "plan_id": "R0OYO61RqRQ-P3",
+        "chrono_id": "TB-596",
+        "published_at_utc": "2026-05-01T18:36:46Z",
+        "year": 2026,
+        "is_oos": true,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long_bias",
+        "spot": 78586.48,
+        "stage1": 79457.4,
+        "stage1_source": "inferred_14d_prior_high",
+        "stage1_side": "up",
+        "down_target": 73653.6,
+        "stated_target": null,
+        "d7": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 82855,
+          "unquantifiable": false,
+          "window_high": 82811.0,
+          "window_low": 77703.0
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 82855,
+          "unquantifiable": false,
+          "window_high": 82811.0,
+          "window_low": 77703.0
+        }
+      },
+      {
+        "plan_id": "ba6cMOByrNE-P5",
+        "chrono_id": "TB-690",
+        "published_at_utc": "2026-09-14T19:11:19Z",
+        "year": 2026,
+        "is_oos": true,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long",
+        "spot": 79226.01,
+        "stage1": 81501.0,
+        "stage1_source": "stated_target",
+        "stage1_side": "up",
+        "down_target": 75903.0,
+        "stated_target": 81501.0,
+        "d7": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 96099,
+          "unquantifiable": false,
+          "window_high": 86325.7,
+          "window_low": 74919.6
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 96099,
+          "unquantifiable": false,
+          "window_high": 87383.6,
+          "window_low": 74919.6
+        }
+      },
+      {
+        "plan_id": "XqGtGPIMH0Y-P2",
+        "chrono_id": "TB-715",
+        "published_at_utc": "2026-10-19T18:14:14Z",
+        "year": 2026,
+        "is_oos": true,
+        "subtype": "sweep_then_test_then_down",
+        "direction": "short_bias",
+        "spot": 81936.0,
+        "stage1": 82815.0,
+        "stage1_source": "stated_target",
+        "stage1_side": "up",
+        "down_target": 80093.0,
+        "stated_target": 82815.0,
+        "d7": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 99128,
+          "unquantifiable": false,
+          "window_high": 84880.0,
+          "window_low": 79175.4
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 99128,
+          "unquantifiable": false,
+          "window_high": 84880.0,
+          "window_low": 76232.0
+        }
+      },
+      {
+        "plan_id": "A-Ij0gtM334-P1",
+        "chrono_id": "TB-716",
+        "published_at_utc": "2026-10-20T18:26:55Z",
+        "year": 2026,
+        "is_oos": true,
+        "subtype": "sweep_then_target_parallel_high",
+        "direction": "long",
+        "spot": 82658.01,
+        "stage1": 84315.0,
+        "stage1_source": "stated_target",
+        "stage1_side": "up",
+        "down_target": 79955.0,
+        "stated_target": 84315.0,
+        "d7": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 99227,
+          "unquantifiable": false,
+          "window_high": 84880.0,
+          "window_low": 79175.4
+        },
+        "d14": {
+          "complete": true,
+          "stage1_hit": true,
+          "stage2_hit": true,
+          "full": true,
+          "stage1_bar": 99227,
+          "unquantifiable": false,
+          "window_high": 84880.0,
+          "window_low": 76232.0
+        }
+      }
+    ]
+  },
+  "sar": {
+    "15m": {
+      "F1F4_all": {
+        "baseline_2R": {
+          "all": {
+            "n": 311,
+            "wr": 41.8,
+            "exp_net_r": 0.067,
+            "total_net_r": 20.91,
+            "pf": 1.11,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 193,
+            "wr": 42.0,
+            "exp_net_r": 0.064,
+            "total_net_r": 12.42,
+            "pf": 1.105,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 118,
+            "wr": 41.5,
+            "exp_net_r": 0.072,
+            "total_net_r": 8.49,
+            "pf": 1.119,
+            "insufficient": false
+          }
+        },
+        "opposite_2.0R": {
+          "n_stop": 169,
+          "n_sar": 169,
+          "sar_only": {
+            "all": {
+              "n": 169,
+              "wr": 39.6,
+              "exp_net_r": 0.007,
+              "total_net_r": 1.26,
+              "pf": 1.012,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 106,
+              "wr": 46.2,
+              "exp_net_r": 0.26,
+              "total_net_r": 27.54,
+              "pf": 1.463,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 63,
+              "wr": 28.6,
+              "exp_net_r": -0.417,
+              "total_net_r": -26.28,
+              "pf": 0.453,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 311,
+              "wr": 59.2,
+              "exp_net_r": 0.071,
+              "total_net_r": 22.17,
+              "pf": 1.095,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 193,
+              "wr": 64.8,
+              "exp_net_r": 0.207,
+              "total_net_r": 39.96,
+              "pf": 1.314,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 118,
+              "wr": 50.0,
+              "exp_net_r": -0.151,
+              "total_net_r": -17.79,
+              "pf": 0.833,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": 0.004,
+          "mean_sar_add_IS": 0.143,
+          "mean_sar_add_OOS": -0.223,
+          "p_all": 0.9445,
+          "p_IS": 0.0705,
+          "p_OOS": 0.0045,
+          "sar_outcomes": {
+            "stop_loss": 97,
+            "take_profit": 53,
+            "time": 19
+          }
+        },
+        "opposite_1.5R": {
+          "n_stop": 169,
+          "n_sar": 169,
+          "sar_only": {
+            "all": {
+              "n": 169,
+              "wr": 42.0,
+              "exp_net_r": -0.057,
+              "total_net_r": -9.69,
+              "pf": 0.906,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 106,
+              "wr": 48.1,
+              "exp_net_r": 0.109,
+              "total_net_r": 11.57,
+              "pf": 1.202,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 63,
+              "wr": 31.7,
+              "exp_net_r": -0.338,
+              "total_net_r": -21.26,
+              "pf": 0.536,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 311,
+              "wr": 61.7,
+              "exp_net_r": 0.036,
+              "total_net_r": 11.22,
+              "pf": 1.051,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 193,
+              "wr": 65.8,
+              "exp_net_r": 0.124,
+              "total_net_r": 23.99,
+              "pf": 1.195,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 118,
+              "wr": 55.1,
+              "exp_net_r": -0.108,
+              "total_net_r": -12.77,
+              "pf": 0.87,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.031,
+          "mean_sar_add_IS": 0.06,
+          "mean_sar_add_OOS": -0.18,
+          "p_all": 0.5592,
+          "p_IS": 0.3323,
+          "p_OOS": 0.0205,
+          "sar_outcomes": {
+            "stop_loss": 93,
+            "take_profit": 62,
+            "time": 14
+          }
+        },
+        "equidistant_2.0R": {
+          "n_stop": 169,
+          "n_sar": 169,
+          "sar_only": {
+            "all": {
+              "n": 169,
+              "wr": 39.6,
+              "exp_net_r": 0.007,
+              "total_net_r": 1.26,
+              "pf": 1.012,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 106,
+              "wr": 46.2,
+              "exp_net_r": 0.26,
+              "total_net_r": 27.54,
+              "pf": 1.463,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 63,
+              "wr": 28.6,
+              "exp_net_r": -0.417,
+              "total_net_r": -26.28,
+              "pf": 0.453,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 311,
+              "wr": 59.2,
+              "exp_net_r": 0.071,
+              "total_net_r": 22.17,
+              "pf": 1.095,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 193,
+              "wr": 64.8,
+              "exp_net_r": 0.207,
+              "total_net_r": 39.96,
+              "pf": 1.314,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 118,
+              "wr": 50.0,
+              "exp_net_r": -0.151,
+              "total_net_r": -17.79,
+              "pf": 0.833,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": 0.004,
+          "mean_sar_add_IS": 0.143,
+          "mean_sar_add_OOS": -0.223,
+          "p_all": 0.9505,
+          "p_IS": 0.067,
+          "p_OOS": 0.007,
+          "sar_outcomes": {
+            "stop_loss": 97,
+            "take_profit": 53,
+            "time": 19
+          }
+        },
+        "equidistant_1.5R": {
+          "n_stop": 169,
+          "n_sar": 169,
+          "sar_only": {
+            "all": {
+              "n": 169,
+              "wr": 42.0,
+              "exp_net_r": -0.057,
+              "total_net_r": -9.69,
+              "pf": 0.906,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 106,
+              "wr": 48.1,
+              "exp_net_r": 0.109,
+              "total_net_r": 11.57,
+              "pf": 1.202,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 63,
+              "wr": 31.7,
+              "exp_net_r": -0.338,
+              "total_net_r": -21.26,
+              "pf": 0.536,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 311,
+              "wr": 61.7,
+              "exp_net_r": 0.036,
+              "total_net_r": 11.22,
+              "pf": 1.051,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 193,
+              "wr": 65.8,
+              "exp_net_r": 0.124,
+              "total_net_r": 23.99,
+              "pf": 1.195,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 118,
+              "wr": 55.1,
+              "exp_net_r": -0.108,
+              "total_net_r": -12.77,
+              "pf": 0.87,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.031,
+          "mean_sar_add_IS": 0.06,
+          "mean_sar_add_OOS": -0.18,
+          "p_all": 0.5592,
+          "p_IS": 0.3688,
+          "p_OOS": 0.018,
+          "sar_outcomes": {
+            "stop_loss": 93,
+            "take_profit": 62,
+            "time": 14
+          }
+        }
+      },
+      "L3_grok_enriched": {
+        "baseline_2R": {
+          "all": {
+            "n": 190,
+            "wr": 46.3,
+            "exp_net_r": 0.194,
+            "total_net_r": 36.94,
+            "pf": 1.35,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 129,
+            "wr": 46.5,
+            "exp_net_r": 0.199,
+            "total_net_r": 25.72,
+            "pf": 1.357,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 61,
+            "wr": 45.9,
+            "exp_net_r": 0.184,
+            "total_net_r": 11.22,
+            "pf": 1.335,
+            "insufficient": false
+          }
+        },
+        "opposite_2.0R": {
+          "n_stop": 93,
+          "n_sar": 93,
+          "sar_only": {
+            "all": {
+              "n": 93,
+              "wr": 35.5,
+              "exp_net_r": -0.133,
+              "total_net_r": -12.32,
+              "pf": 0.806,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 64,
+              "wr": 40.6,
+              "exp_net_r": 0.063,
+              "total_net_r": 4.03,
+              "pf": 1.102,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 29,
+              "wr": 24.1,
+              "exp_net_r": -0.564,
+              "total_net_r": -16.35,
+              "pf": 0.311,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 190,
+              "wr": 58.9,
+              "exp_net_r": 0.13,
+              "total_net_r": 24.62,
+              "pf": 1.178,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 129,
+              "wr": 62.8,
+              "exp_net_r": 0.231,
+              "total_net_r": 29.75,
+              "pf": 1.347,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 61,
+              "wr": 50.8,
+              "exp_net_r": -0.084,
+              "total_net_r": -5.13,
+              "pf": 0.902,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.065,
+          "mean_sar_add_IS": 0.031,
+          "mean_sar_add_OOS": -0.268,
+          "p_all": 0.3208,
+          "p_IS": 0.7266,
+          "p_OOS": 0.008,
+          "sar_outcomes": {
+            "stop_loss": 57,
+            "take_profit": 24,
+            "time": 12
+          }
+        },
+        "opposite_1.5R": {
+          "n_stop": 93,
+          "n_sar": 93,
+          "sar_only": {
+            "all": {
+              "n": 93,
+              "wr": 39.8,
+              "exp_net_r": -0.122,
+              "total_net_r": -11.38,
+              "pf": 0.807,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 64,
+              "wr": 43.8,
+              "exp_net_r": -0.021,
+              "total_net_r": -1.37,
+              "pf": 0.963,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 29,
+              "wr": 31.0,
+              "exp_net_r": -0.345,
+              "total_net_r": -10.01,
+              "pf": 0.535,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 190,
+              "wr": 62.1,
+              "exp_net_r": 0.135,
+              "total_net_r": 25.57,
+              "pf": 1.201,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 129,
+              "wr": 64.3,
+              "exp_net_r": 0.189,
+              "total_net_r": 24.35,
+              "pf": 1.299,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 61,
+              "wr": 57.4,
+              "exp_net_r": 0.02,
+              "total_net_r": 1.22,
+              "pf": 1.027,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.06,
+          "mean_sar_add_IS": -0.011,
+          "mean_sar_add_OOS": -0.164,
+          "p_all": 0.3148,
+          "p_IS": 0.8921,
+          "p_OOS": 0.1024,
+          "sar_outcomes": {
+            "stop_loss": 53,
+            "take_profit": 30,
+            "time": 10
+          }
+        },
+        "equidistant_2.0R": {
+          "n_stop": 93,
+          "n_sar": 93,
+          "sar_only": {
+            "all": {
+              "n": 93,
+              "wr": 35.5,
+              "exp_net_r": -0.133,
+              "total_net_r": -12.32,
+              "pf": 0.806,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 64,
+              "wr": 40.6,
+              "exp_net_r": 0.063,
+              "total_net_r": 4.03,
+              "pf": 1.102,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 29,
+              "wr": 24.1,
+              "exp_net_r": -0.564,
+              "total_net_r": -16.35,
+              "pf": 0.311,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 190,
+              "wr": 58.9,
+              "exp_net_r": 0.13,
+              "total_net_r": 24.62,
+              "pf": 1.178,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 129,
+              "wr": 62.8,
+              "exp_net_r": 0.231,
+              "total_net_r": 29.75,
+              "pf": 1.347,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 61,
+              "wr": 50.8,
+              "exp_net_r": -0.084,
+              "total_net_r": -5.13,
+              "pf": 0.902,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.065,
+          "mean_sar_add_IS": 0.031,
+          "mean_sar_add_OOS": -0.268,
+          "p_all": 0.3403,
+          "p_IS": 0.7261,
+          "p_OOS": 0.0095,
+          "sar_outcomes": {
+            "stop_loss": 57,
+            "take_profit": 24,
+            "time": 12
+          }
+        },
+        "equidistant_1.5R": {
+          "n_stop": 93,
+          "n_sar": 93,
+          "sar_only": {
+            "all": {
+              "n": 93,
+              "wr": 39.8,
+              "exp_net_r": -0.122,
+              "total_net_r": -11.38,
+              "pf": 0.807,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 64,
+              "wr": 43.8,
+              "exp_net_r": -0.021,
+              "total_net_r": -1.37,
+              "pf": 0.963,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 29,
+              "wr": 31.0,
+              "exp_net_r": -0.345,
+              "total_net_r": -10.01,
+              "pf": 0.535,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 190,
+              "wr": 62.1,
+              "exp_net_r": 0.135,
+              "total_net_r": 25.57,
+              "pf": 1.201,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 129,
+              "wr": 64.3,
+              "exp_net_r": 0.189,
+              "total_net_r": 24.35,
+              "pf": 1.299,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 61,
+              "wr": 57.4,
+              "exp_net_r": 0.02,
+              "total_net_r": 1.22,
+              "pf": 1.027,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.06,
+          "mean_sar_add_IS": -0.011,
+          "mean_sar_add_OOS": -0.164,
+          "p_all": 0.3183,
+          "p_IS": 0.8911,
+          "p_OOS": 0.1194,
+          "sar_outcomes": {
+            "stop_loss": 53,
+            "take_profit": 30,
+            "time": 10
+          }
+        }
+      },
+      "L0_72h": {
+        "baseline_2R": {
+          "all": {
+            "n": 563,
+            "wr": 38.5,
+            "exp_net_r": -0.06,
+            "total_net_r": -33.95,
+            "pf": 0.908,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 375,
+            "wr": 36.3,
+            "exp_net_r": -0.127,
+            "total_net_r": -47.71,
+            "pf": 0.813,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 188,
+            "wr": 43.1,
+            "exp_net_r": 0.073,
+            "total_net_r": 13.76,
+            "pf": 1.122,
+            "insufficient": false
+          }
+        },
+        "opposite_2.0R": {
+          "n_stop": 331,
+          "n_sar": 331,
+          "sar_only": {
+            "all": {
+              "n": 331,
+              "wr": 39.0,
+              "exp_net_r": 0.01,
+              "total_net_r": 3.43,
+              "pf": 1.016,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 230,
+              "wr": 40.4,
+              "exp_net_r": 0.047,
+              "total_net_r": 10.77,
+              "pf": 1.075,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 101,
+              "wr": 35.6,
+              "exp_net_r": -0.073,
+              "total_net_r": -7.35,
+              "pf": 0.89,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 563,
+              "wr": 57.2,
+              "exp_net_r": -0.054,
+              "total_net_r": -30.53,
+              "pf": 0.932,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 375,
+              "wr": 56.8,
+              "exp_net_r": -0.099,
+              "total_net_r": -36.94,
+              "pf": 0.88,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 188,
+              "wr": 58.0,
+              "exp_net_r": 0.034,
+              "total_net_r": 6.41,
+              "pf": 1.045,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": 0.006,
+          "mean_sar_add_IS": 0.029,
+          "mean_sar_add_OOS": -0.039,
+          "p_all": 0.8926,
+          "p_IS": 0.5977,
+          "p_OOS": 0.5737,
+          "sar_outcomes": {
+            "take_profit": 104,
+            "stop_loss": 185,
+            "time": 42
+          }
+        },
+        "opposite_1.5R": {
+          "n_stop": 331,
+          "n_sar": 331,
+          "sar_only": {
+            "all": {
+              "n": 331,
+              "wr": 42.6,
+              "exp_net_r": -0.028,
+              "total_net_r": -9.25,
+              "pf": 0.953,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 230,
+              "wr": 44.3,
+              "exp_net_r": 0.004,
+              "total_net_r": 0.91,
+              "pf": 1.007,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 101,
+              "wr": 38.6,
+              "exp_net_r": -0.101,
+              "total_net_r": -10.16,
+              "pf": 0.839,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 563,
+              "wr": 61.5,
+              "exp_net_r": -0.077,
+              "total_net_r": -43.2,
+              "pf": 0.897,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 375,
+              "wr": 61.1,
+              "exp_net_r": -0.125,
+              "total_net_r": -46.8,
+              "pf": 0.836,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 188,
+              "wr": 62.2,
+              "exp_net_r": 0.019,
+              "total_net_r": 3.61,
+              "pf": 1.027,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.016,
+          "mean_sar_add_IS": 0.002,
+          "mean_sar_add_OOS": -0.054,
+          "p_all": 0.6747,
+          "p_IS": 0.9615,
+          "p_OOS": 0.3953,
+          "sar_outcomes": {
+            "take_profit": 129,
+            "stop_loss": 175,
+            "time": 27
+          }
+        },
+        "equidistant_2.0R": {
+          "n_stop": 331,
+          "n_sar": 331,
+          "sar_only": {
+            "all": {
+              "n": 331,
+              "wr": 39.0,
+              "exp_net_r": 0.01,
+              "total_net_r": 3.43,
+              "pf": 1.016,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 230,
+              "wr": 40.4,
+              "exp_net_r": 0.047,
+              "total_net_r": 10.77,
+              "pf": 1.075,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 101,
+              "wr": 35.6,
+              "exp_net_r": -0.073,
+              "total_net_r": -7.35,
+              "pf": 0.89,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 563,
+              "wr": 57.2,
+              "exp_net_r": -0.054,
+              "total_net_r": -30.53,
+              "pf": 0.932,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 375,
+              "wr": 56.8,
+              "exp_net_r": -0.099,
+              "total_net_r": -36.94,
+              "pf": 0.88,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 188,
+              "wr": 58.0,
+              "exp_net_r": 0.034,
+              "total_net_r": 6.41,
+              "pf": 1.045,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": 0.006,
+          "mean_sar_add_IS": 0.029,
+          "mean_sar_add_OOS": -0.039,
+          "p_all": 0.8901,
+          "p_IS": 0.5922,
+          "p_OOS": 0.5827,
+          "sar_outcomes": {
+            "take_profit": 104,
+            "stop_loss": 185,
+            "time": 42
+          }
+        },
+        "equidistant_1.5R": {
+          "n_stop": 331,
+          "n_sar": 331,
+          "sar_only": {
+            "all": {
+              "n": 331,
+              "wr": 42.6,
+              "exp_net_r": -0.028,
+              "total_net_r": -9.25,
+              "pf": 0.953,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 230,
+              "wr": 44.3,
+              "exp_net_r": 0.004,
+              "total_net_r": 0.91,
+              "pf": 1.007,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 101,
+              "wr": 38.6,
+              "exp_net_r": -0.101,
+              "total_net_r": -10.16,
+              "pf": 0.839,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 563,
+              "wr": 61.5,
+              "exp_net_r": -0.077,
+              "total_net_r": -43.2,
+              "pf": 0.897,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 375,
+              "wr": 61.1,
+              "exp_net_r": -0.125,
+              "total_net_r": -46.8,
+              "pf": 0.836,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 188,
+              "wr": 62.2,
+              "exp_net_r": 0.019,
+              "total_net_r": 3.61,
+              "pf": 1.027,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.016,
+          "mean_sar_add_IS": 0.002,
+          "mean_sar_add_OOS": -0.054,
+          "p_all": 0.6762,
+          "p_IS": 0.957,
+          "p_OOS": 0.4098,
+          "sar_outcomes": {
+            "take_profit": 129,
+            "stop_loss": 175,
+            "time": 27
+          }
+        }
+      },
+      "D4": {
+        "baseline_2R": {
+          "all": {
+            "n": 304,
+            "wr": 38.2,
+            "exp_net_r": -0.007,
+            "total_net_r": -2.19,
+            "pf": 0.989,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 214,
+            "wr": 43.0,
+            "exp_net_r": 0.125,
+            "total_net_r": 26.74,
+            "pf": 1.211,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 90,
+            "wr": 26.7,
+            "exp_net_r": -0.321,
+            "total_net_r": -28.92,
+            "pf": 0.593,
+            "insufficient": false
+          }
+        },
+        "opposite_2.0R": {
+          "n_stop": 176,
+          "n_sar": 176,
+          "sar_only": {
+            "all": {
+              "n": 176,
+              "wr": 36.9,
+              "exp_net_r": 0.005,
+              "total_net_r": 0.96,
+              "pf": 1.008,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 113,
+              "wr": 38.1,
+              "exp_net_r": 0.019,
+              "total_net_r": 2.19,
+              "pf": 1.029,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 63,
+              "wr": 34.9,
+              "exp_net_r": -0.02,
+              "total_net_r": -1.23,
+              "pf": 0.969,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 304,
+              "wr": 56.9,
+              "exp_net_r": -0.004,
+              "total_net_r": -1.23,
+              "pf": 0.995,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 214,
+              "wr": 60.7,
+              "exp_net_r": 0.135,
+              "total_net_r": 28.93,
+              "pf": 1.185,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 90,
+              "wr": 47.8,
+              "exp_net_r": -0.335,
+              "total_net_r": -30.16,
+              "pf": 0.658,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": 0.003,
+          "mean_sar_add_IS": 0.01,
+          "mean_sar_add_OOS": -0.014,
+          "p_all": 0.954,
+          "p_IS": 0.8946,
+          "p_OOS": 0.903,
+          "sar_outcomes": {
+            "stop_loss": 101,
+            "take_profit": 57,
+            "time": 18
+          }
+        },
+        "opposite_1.5R": {
+          "n_stop": 176,
+          "n_sar": 176,
+          "sar_only": {
+            "all": {
+              "n": 176,
+              "wr": 38.1,
+              "exp_net_r": -0.114,
+              "total_net_r": -19.98,
+              "pf": 0.823,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 113,
+              "wr": 38.9,
+              "exp_net_r": -0.115,
+              "total_net_r": -12.97,
+              "pf": 0.823,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 63,
+              "wr": 36.5,
+              "exp_net_r": -0.111,
+              "total_net_r": -7.01,
+              "pf": 0.822,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 304,
+              "wr": 58.6,
+              "exp_net_r": -0.073,
+              "total_net_r": -22.17,
+              "pf": 0.907,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 214,
+              "wr": 61.7,
+              "exp_net_r": 0.064,
+              "total_net_r": 13.76,
+              "pf": 1.09,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 90,
+              "wr": 51.1,
+              "exp_net_r": -0.399,
+              "total_net_r": -35.93,
+              "pf": 0.58,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.066,
+          "mean_sar_add_IS": -0.061,
+          "mean_sar_add_OOS": -0.078,
+          "p_all": 0.2034,
+          "p_IS": 0.2899,
+          "p_OOS": 0.4488,
+          "sar_outcomes": {
+            "stop_loss": 100,
+            "take_profit": 62,
+            "time": 14
+          }
+        },
+        "equidistant_2.0R": {
+          "n_stop": 176,
+          "n_sar": 176,
+          "sar_only": {
+            "all": {
+              "n": 176,
+              "wr": 36.9,
+              "exp_net_r": 0.005,
+              "total_net_r": 0.96,
+              "pf": 1.008,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 113,
+              "wr": 38.1,
+              "exp_net_r": 0.019,
+              "total_net_r": 2.19,
+              "pf": 1.029,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 63,
+              "wr": 34.9,
+              "exp_net_r": -0.02,
+              "total_net_r": -1.23,
+              "pf": 0.969,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 304,
+              "wr": 56.9,
+              "exp_net_r": -0.004,
+              "total_net_r": -1.23,
+              "pf": 0.995,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 214,
+              "wr": 60.7,
+              "exp_net_r": 0.135,
+              "total_net_r": 28.93,
+              "pf": 1.185,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 90,
+              "wr": 47.8,
+              "exp_net_r": -0.335,
+              "total_net_r": -30.16,
+              "pf": 0.658,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": 0.003,
+          "mean_sar_add_IS": 0.01,
+          "mean_sar_add_OOS": -0.014,
+          "p_all": 0.959,
+          "p_IS": 0.8856,
+          "p_OOS": 0.9135,
+          "sar_outcomes": {
+            "stop_loss": 101,
+            "take_profit": 57,
+            "time": 18
+          }
+        },
+        "equidistant_1.5R": {
+          "n_stop": 176,
+          "n_sar": 176,
+          "sar_only": {
+            "all": {
+              "n": 176,
+              "wr": 38.1,
+              "exp_net_r": -0.114,
+              "total_net_r": -19.98,
+              "pf": 0.823,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 113,
+              "wr": 38.9,
+              "exp_net_r": -0.115,
+              "total_net_r": -12.97,
+              "pf": 0.823,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 63,
+              "wr": 36.5,
+              "exp_net_r": -0.111,
+              "total_net_r": -7.01,
+              "pf": 0.822,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 304,
+              "wr": 58.6,
+              "exp_net_r": -0.073,
+              "total_net_r": -22.17,
+              "pf": 0.907,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 214,
+              "wr": 61.7,
+              "exp_net_r": 0.064,
+              "total_net_r": 13.76,
+              "pf": 1.09,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 90,
+              "wr": 51.1,
+              "exp_net_r": -0.399,
+              "total_net_r": -35.93,
+              "pf": 0.58,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.066,
+          "mean_sar_add_IS": -0.061,
+          "mean_sar_add_OOS": -0.078,
+          "p_all": 0.2104,
+          "p_IS": 0.3253,
+          "p_OOS": 0.4433,
+          "sar_outcomes": {
+            "stop_loss": 100,
+            "take_profit": 62,
+            "time": 14
+          }
+        }
+      }
+    },
+    "1H": {
+      "F1F4_all": {
+        "baseline_2R": {
+          "all": {
+            "n": 301,
+            "wr": 40.5,
+            "exp_net_r": 0.039,
+            "total_net_r": 11.87,
+            "pf": 1.063,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 188,
+            "wr": 41.0,
+            "exp_net_r": 0.03,
+            "total_net_r": 5.66,
+            "pf": 1.047,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 113,
+            "wr": 39.8,
+            "exp_net_r": 0.055,
+            "total_net_r": 6.22,
+            "pf": 1.09,
+            "insufficient": false
+          }
+        },
+        "opposite_2.0R": {
+          "n_stop": 169,
+          "n_sar": 169,
+          "sar_only": {
+            "all": {
+              "n": 169,
+              "wr": 37.9,
+              "exp_net_r": -0.056,
+              "total_net_r": -9.52,
+              "pf": 0.913,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 108,
+              "wr": 45.4,
+              "exp_net_r": 0.188,
+              "total_net_r": 20.34,
+              "pf": 1.329,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 61,
+              "wr": 24.6,
+              "exp_net_r": -0.489,
+              "total_net_r": -29.85,
+              "pf": 0.375,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 301,
+              "wr": 56.8,
+              "exp_net_r": 0.008,
+              "total_net_r": 2.36,
+              "pf": 1.01,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 188,
+              "wr": 62.8,
+              "exp_net_r": 0.138,
+              "total_net_r": 25.99,
+              "pf": 1.197,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 113,
+              "wr": 46.9,
+              "exp_net_r": -0.209,
+              "total_net_r": -23.64,
+              "pf": 0.777,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.032,
+          "mean_sar_add_IS": 0.108,
+          "mean_sar_add_OOS": -0.264,
+          "p_all": 0.5777,
+          "p_IS": 0.1579,
+          "p_OOS": 0.002,
+          "sar_outcomes": {
+            "take_profit": 47,
+            "stop_loss": 97,
+            "time": 25
+          }
+        },
+        "opposite_1.5R": {
+          "n_stop": 169,
+          "n_sar": 169,
+          "sar_only": {
+            "all": {
+              "n": 169,
+              "wr": 42.0,
+              "exp_net_r": -0.051,
+              "total_net_r": -8.6,
+              "pf": 0.916,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 108,
+              "wr": 49.1,
+              "exp_net_r": 0.11,
+              "total_net_r": 11.87,
+              "pf": 1.205,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 61,
+              "wr": 29.5,
+              "exp_net_r": -0.336,
+              "total_net_r": -20.48,
+              "pf": 0.539,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 301,
+              "wr": 61.5,
+              "exp_net_r": 0.011,
+              "total_net_r": 3.27,
+              "pf": 1.015,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 188,
+              "wr": 66.0,
+              "exp_net_r": 0.093,
+              "total_net_r": 17.53,
+              "pf": 1.142,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 113,
+              "wr": 54.0,
+              "exp_net_r": -0.126,
+              "total_net_r": -14.26,
+              "pf": 0.85,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.029,
+          "mean_sar_add_IS": 0.063,
+          "mean_sar_add_OOS": -0.181,
+          "p_all": 0.5897,
+          "p_IS": 0.3283,
+          "p_OOS": 0.027,
+          "sar_outcomes": {
+            "take_profit": 63,
+            "stop_loss": 91,
+            "time": 15
+          }
+        },
+        "equidistant_2.0R": {
+          "n_stop": 169,
+          "n_sar": 169,
+          "sar_only": {
+            "all": {
+              "n": 169,
+              "wr": 37.9,
+              "exp_net_r": -0.056,
+              "total_net_r": -9.52,
+              "pf": 0.913,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 108,
+              "wr": 45.4,
+              "exp_net_r": 0.188,
+              "total_net_r": 20.34,
+              "pf": 1.329,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 61,
+              "wr": 24.6,
+              "exp_net_r": -0.489,
+              "total_net_r": -29.85,
+              "pf": 0.375,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 301,
+              "wr": 56.8,
+              "exp_net_r": 0.008,
+              "total_net_r": 2.36,
+              "pf": 1.01,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 188,
+              "wr": 62.8,
+              "exp_net_r": 0.138,
+              "total_net_r": 25.99,
+              "pf": 1.197,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 113,
+              "wr": 46.9,
+              "exp_net_r": -0.209,
+              "total_net_r": -23.64,
+              "pf": 0.777,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.032,
+          "mean_sar_add_IS": 0.108,
+          "mean_sar_add_OOS": -0.264,
+          "p_all": 0.5867,
+          "p_IS": 0.1574,
+          "p_OOS": 0.0015,
+          "sar_outcomes": {
+            "take_profit": 47,
+            "stop_loss": 97,
+            "time": 25
+          }
+        },
+        "equidistant_1.5R": {
+          "n_stop": 169,
+          "n_sar": 169,
+          "sar_only": {
+            "all": {
+              "n": 169,
+              "wr": 42.0,
+              "exp_net_r": -0.051,
+              "total_net_r": -8.6,
+              "pf": 0.916,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 108,
+              "wr": 49.1,
+              "exp_net_r": 0.11,
+              "total_net_r": 11.87,
+              "pf": 1.205,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 61,
+              "wr": 29.5,
+              "exp_net_r": -0.336,
+              "total_net_r": -20.48,
+              "pf": 0.539,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 301,
+              "wr": 61.5,
+              "exp_net_r": 0.011,
+              "total_net_r": 3.27,
+              "pf": 1.015,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 188,
+              "wr": 66.0,
+              "exp_net_r": 0.093,
+              "total_net_r": 17.53,
+              "pf": 1.142,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 113,
+              "wr": 54.0,
+              "exp_net_r": -0.126,
+              "total_net_r": -14.26,
+              "pf": 0.85,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.029,
+          "mean_sar_add_IS": 0.063,
+          "mean_sar_add_OOS": -0.181,
+          "p_all": 0.5822,
+          "p_IS": 0.3493,
+          "p_OOS": 0.0205,
+          "sar_outcomes": {
+            "take_profit": 63,
+            "stop_loss": 91,
+            "time": 15
+          }
+        }
+      },
+      "L3_grok_enriched": {
+        "baseline_2R": {
+          "all": {
+            "n": 188,
+            "wr": 44.1,
+            "exp_net_r": 0.149,
+            "total_net_r": 27.96,
+            "pf": 1.255,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 127,
+            "wr": 46.5,
+            "exp_net_r": 0.191,
+            "total_net_r": 24.22,
+            "pf": 1.331,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 61,
+            "wr": 39.3,
+            "exp_net_r": 0.061,
+            "total_net_r": 3.74,
+            "pf": 1.102,
+            "insufficient": false
+          }
+        },
+        "opposite_2.0R": {
+          "n_stop": 97,
+          "n_sar": 97,
+          "sar_only": {
+            "all": {
+              "n": 97,
+              "wr": 38.1,
+              "exp_net_r": -0.068,
+              "total_net_r": -6.59,
+              "pf": 0.894,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 65,
+              "wr": 44.6,
+              "exp_net_r": 0.141,
+              "total_net_r": 9.2,
+              "pf": 1.247,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 32,
+              "wr": 25.0,
+              "exp_net_r": -0.493,
+              "total_net_r": -15.79,
+              "pf": 0.372,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 188,
+              "wr": 58.0,
+              "exp_net_r": 0.114,
+              "total_net_r": 21.37,
+              "pf": 1.156,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 127,
+              "wr": 63.8,
+              "exp_net_r": 0.263,
+              "total_net_r": 33.41,
+              "pf": 1.412,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 61,
+              "wr": 45.9,
+              "exp_net_r": -0.197,
+              "total_net_r": -12.04,
+              "pf": 0.784,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.035,
+          "mean_sar_add_IS": 0.072,
+          "mean_sar_add_OOS": -0.259,
+          "p_all": 0.6207,
+          "p_IS": 0.4243,
+          "p_OOS": 0.015,
+          "sar_outcomes": {
+            "take_profit": 25,
+            "time": 17,
+            "stop_loss": 55
+          }
+        },
+        "opposite_1.5R": {
+          "n_stop": 97,
+          "n_sar": 97,
+          "sar_only": {
+            "all": {
+              "n": 97,
+              "wr": 42.3,
+              "exp_net_r": -0.049,
+              "total_net_r": -4.79,
+              "pf": 0.918,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 65,
+              "wr": 47.7,
+              "exp_net_r": 0.067,
+              "total_net_r": 4.34,
+              "pf": 1.122,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 32,
+              "wr": 31.2,
+              "exp_net_r": -0.285,
+              "total_net_r": -9.13,
+              "pf": 0.601,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 188,
+              "wr": 62.8,
+              "exp_net_r": 0.123,
+              "total_net_r": 23.17,
+              "pf": 1.184,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 127,
+              "wr": 66.9,
+              "exp_net_r": 0.225,
+              "total_net_r": 28.55,
+              "pf": 1.37,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 61,
+              "wr": 54.1,
+              "exp_net_r": -0.088,
+              "total_net_r": -5.39,
+              "pf": 0.89,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.026,
+          "mean_sar_add_IS": 0.034,
+          "mean_sar_add_OOS": -0.15,
+          "p_all": 0.6822,
+          "p_IS": 0.6512,
+          "p_OOS": 0.1689,
+          "sar_outcomes": {
+            "take_profit": 35,
+            "time": 10,
+            "stop_loss": 52
+          }
+        },
+        "equidistant_2.0R": {
+          "n_stop": 97,
+          "n_sar": 97,
+          "sar_only": {
+            "all": {
+              "n": 97,
+              "wr": 38.1,
+              "exp_net_r": -0.068,
+              "total_net_r": -6.59,
+              "pf": 0.894,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 65,
+              "wr": 44.6,
+              "exp_net_r": 0.141,
+              "total_net_r": 9.2,
+              "pf": 1.247,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 32,
+              "wr": 25.0,
+              "exp_net_r": -0.493,
+              "total_net_r": -15.79,
+              "pf": 0.372,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 188,
+              "wr": 58.0,
+              "exp_net_r": 0.114,
+              "total_net_r": 21.37,
+              "pf": 1.156,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 127,
+              "wr": 63.8,
+              "exp_net_r": 0.263,
+              "total_net_r": 33.41,
+              "pf": 1.412,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 61,
+              "wr": 45.9,
+              "exp_net_r": -0.197,
+              "total_net_r": -12.04,
+              "pf": 0.784,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.035,
+          "mean_sar_add_IS": 0.072,
+          "mean_sar_add_OOS": -0.259,
+          "p_all": 0.6097,
+          "p_IS": 0.4248,
+          "p_OOS": 0.0175,
+          "sar_outcomes": {
+            "take_profit": 25,
+            "time": 17,
+            "stop_loss": 55
+          }
+        },
+        "equidistant_1.5R": {
+          "n_stop": 97,
+          "n_sar": 97,
+          "sar_only": {
+            "all": {
+              "n": 97,
+              "wr": 42.3,
+              "exp_net_r": -0.049,
+              "total_net_r": -4.79,
+              "pf": 0.918,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 65,
+              "wr": 47.7,
+              "exp_net_r": 0.067,
+              "total_net_r": 4.34,
+              "pf": 1.122,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 32,
+              "wr": 31.2,
+              "exp_net_r": -0.285,
+              "total_net_r": -9.13,
+              "pf": 0.601,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 188,
+              "wr": 62.8,
+              "exp_net_r": 0.123,
+              "total_net_r": 23.17,
+              "pf": 1.184,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 127,
+              "wr": 66.9,
+              "exp_net_r": 0.225,
+              "total_net_r": 28.55,
+              "pf": 1.37,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 61,
+              "wr": 54.1,
+              "exp_net_r": -0.088,
+              "total_net_r": -5.39,
+              "pf": 0.89,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.026,
+          "mean_sar_add_IS": 0.034,
+          "mean_sar_add_OOS": -0.15,
+          "p_all": 0.6892,
+          "p_IS": 0.6752,
+          "p_OOS": 0.1694,
+          "sar_outcomes": {
+            "take_profit": 35,
+            "time": 10,
+            "stop_loss": 52
+          }
+        }
+      },
+      "L0_72h": {
+        "baseline_2R": {
+          "all": {
+            "n": 535,
+            "wr": 36.3,
+            "exp_net_r": -0.1,
+            "total_net_r": -53.4,
+            "pf": 0.853,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 354,
+            "wr": 33.1,
+            "exp_net_r": -0.185,
+            "total_net_r": -65.39,
+            "pf": 0.742,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 181,
+            "wr": 42.5,
+            "exp_net_r": 0.066,
+            "total_net_r": 11.99,
+            "pf": 1.109,
+            "insufficient": false
+          }
+        },
+        "opposite_2.0R": {
+          "n_stop": 324,
+          "n_sar": 324,
+          "sar_only": {
+            "all": {
+              "n": 324,
+              "wr": 39.8,
+              "exp_net_r": 0.028,
+              "total_net_r": 9.19,
+              "pf": 1.044,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 227,
+              "wr": 40.5,
+              "exp_net_r": 0.032,
+              "total_net_r": 7.31,
+              "pf": 1.05,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 97,
+              "wr": 38.1,
+              "exp_net_r": 0.019,
+              "total_net_r": 1.88,
+              "pf": 1.03,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 535,
+              "wr": 56.4,
+              "exp_net_r": -0.083,
+              "total_net_r": -44.21,
+              "pf": 0.9,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 354,
+              "wr": 54.5,
+              "exp_net_r": -0.164,
+              "total_net_r": -58.08,
+              "pf": 0.812,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 181,
+              "wr": 60.2,
+              "exp_net_r": 0.077,
+              "total_net_r": 13.87,
+              "pf": 1.103,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": 0.017,
+          "mean_sar_add_IS": 0.021,
+          "mean_sar_add_OOS": 0.01,
+          "p_all": 0.7036,
+          "p_IS": 0.7391,
+          "p_OOS": 0.8816,
+          "sar_outcomes": {
+            "take_profit": 107,
+            "stop_loss": 183,
+            "time": 34
+          }
+        },
+        "opposite_1.5R": {
+          "n_stop": 324,
+          "n_sar": 324,
+          "sar_only": {
+            "all": {
+              "n": 324,
+              "wr": 42.9,
+              "exp_net_r": -0.038,
+              "total_net_r": -12.26,
+              "pf": 0.938,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 227,
+              "wr": 44.1,
+              "exp_net_r": -0.025,
+              "total_net_r": -5.77,
+              "pf": 0.958,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 97,
+              "wr": 40.2,
+              "exp_net_r": -0.067,
+              "total_net_r": -6.49,
+              "pf": 0.892,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 535,
+              "wr": 59.8,
+              "exp_net_r": -0.123,
+              "total_net_r": -65.66,
+              "pf": 0.843,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 354,
+              "wr": 58.2,
+              "exp_net_r": -0.201,
+              "total_net_r": -71.16,
+              "pf": 0.754,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 181,
+              "wr": 63.0,
+              "exp_net_r": 0.03,
+              "total_net_r": 5.5,
+              "pf": 1.043,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.023,
+          "mean_sar_add_IS": -0.016,
+          "mean_sar_add_OOS": -0.036,
+          "p_all": 0.5822,
+          "p_IS": 0.7526,
+          "p_OOS": 0.5817,
+          "sar_outcomes": {
+            "take_profit": 126,
+            "stop_loss": 174,
+            "time": 24
+          }
+        },
+        "equidistant_2.0R": {
+          "n_stop": 324,
+          "n_sar": 324,
+          "sar_only": {
+            "all": {
+              "n": 324,
+              "wr": 39.8,
+              "exp_net_r": 0.028,
+              "total_net_r": 9.19,
+              "pf": 1.044,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 227,
+              "wr": 40.5,
+              "exp_net_r": 0.032,
+              "total_net_r": 7.31,
+              "pf": 1.05,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 97,
+              "wr": 38.1,
+              "exp_net_r": 0.019,
+              "total_net_r": 1.88,
+              "pf": 1.03,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 535,
+              "wr": 56.4,
+              "exp_net_r": -0.083,
+              "total_net_r": -44.21,
+              "pf": 0.9,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 354,
+              "wr": 54.5,
+              "exp_net_r": -0.164,
+              "total_net_r": -58.08,
+              "pf": 0.812,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 181,
+              "wr": 60.2,
+              "exp_net_r": 0.077,
+              "total_net_r": 13.87,
+              "pf": 1.103,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": 0.017,
+          "mean_sar_add_IS": 0.021,
+          "mean_sar_add_OOS": 0.01,
+          "p_all": 0.7256,
+          "p_IS": 0.7166,
+          "p_OOS": 0.8986,
+          "sar_outcomes": {
+            "take_profit": 107,
+            "stop_loss": 183,
+            "time": 34
+          }
+        },
+        "equidistant_1.5R": {
+          "n_stop": 324,
+          "n_sar": 324,
+          "sar_only": {
+            "all": {
+              "n": 324,
+              "wr": 42.9,
+              "exp_net_r": -0.038,
+              "total_net_r": -12.26,
+              "pf": 0.938,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 227,
+              "wr": 44.1,
+              "exp_net_r": -0.025,
+              "total_net_r": -5.77,
+              "pf": 0.958,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 97,
+              "wr": 40.2,
+              "exp_net_r": -0.067,
+              "total_net_r": -6.49,
+              "pf": 0.892,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 535,
+              "wr": 59.8,
+              "exp_net_r": -0.123,
+              "total_net_r": -65.66,
+              "pf": 0.843,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 354,
+              "wr": 58.2,
+              "exp_net_r": -0.201,
+              "total_net_r": -71.16,
+              "pf": 0.754,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 181,
+              "wr": 63.0,
+              "exp_net_r": 0.03,
+              "total_net_r": 5.5,
+              "pf": 1.043,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.023,
+          "mean_sar_add_IS": -0.016,
+          "mean_sar_add_OOS": -0.036,
+          "p_all": 0.5532,
+          "p_IS": 0.7486,
+          "p_OOS": 0.5907,
+          "sar_outcomes": {
+            "take_profit": 126,
+            "stop_loss": 174,
+            "time": 24
+          }
+        }
+      },
+      "D4": {
+        "baseline_2R": {
+          "all": {
+            "n": 233,
+            "wr": 39.1,
+            "exp_net_r": 0.025,
+            "total_net_r": 5.86,
+            "pf": 1.04,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 159,
+            "wr": 42.1,
+            "exp_net_r": 0.113,
+            "total_net_r": 18.02,
+            "pf": 1.187,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 74,
+            "wr": 32.4,
+            "exp_net_r": -0.164,
+            "total_net_r": -12.16,
+            "pf": 0.764,
+            "insufficient": false
+          }
+        },
+        "opposite_2.0R": {
+          "n_stop": 131,
+          "n_sar": 131,
+          "sar_only": {
+            "all": {
+              "n": 131,
+              "wr": 39.7,
+              "exp_net_r": 0.07,
+              "total_net_r": 9.13,
+              "pf": 1.115,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 86,
+              "wr": 36.0,
+              "exp_net_r": -0.036,
+              "total_net_r": -3.08,
+              "pf": 0.945,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 45,
+              "wr": 46.7,
+              "exp_net_r": 0.271,
+              "total_net_r": 12.21,
+              "pf": 1.529,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 233,
+              "wr": 58.4,
+              "exp_net_r": 0.064,
+              "total_net_r": 14.99,
+              "pf": 1.086,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 159,
+              "wr": 59.1,
+              "exp_net_r": 0.094,
+              "total_net_r": 14.93,
+              "pf": 1.124,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 74,
+              "wr": 56.8,
+              "exp_net_r": 0.001,
+              "total_net_r": 0.05,
+              "pf": 1.001,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": 0.039,
+          "mean_sar_add_IS": -0.019,
+          "mean_sar_add_OOS": 0.165,
+          "p_all": 0.5537,
+          "p_IS": 0.8106,
+          "p_OOS": 0.2104,
+          "sar_outcomes": {
+            "stop_loss": 70,
+            "time": 19,
+            "take_profit": 42
+          }
+        },
+        "opposite_1.5R": {
+          "n_stop": 131,
+          "n_sar": 131,
+          "sar_only": {
+            "all": {
+              "n": 131,
+              "wr": 42.0,
+              "exp_net_r": -0.011,
+              "total_net_r": -1.49,
+              "pf": 0.981,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 86,
+              "wr": 38.4,
+              "exp_net_r": -0.112,
+              "total_net_r": -9.6,
+              "pf": 0.829,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 45,
+              "wr": 48.9,
+              "exp_net_r": 0.18,
+              "total_net_r": 8.11,
+              "pf": 1.356,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 233,
+              "wr": 61.8,
+              "exp_net_r": 0.019,
+              "total_net_r": 4.37,
+              "pf": 1.026,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 159,
+              "wr": 62.3,
+              "exp_net_r": 0.053,
+              "total_net_r": 8.42,
+              "pf": 1.072,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 74,
+              "wr": 60.8,
+              "exp_net_r": -0.055,
+              "total_net_r": -4.05,
+              "pf": 0.92,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.006,
+          "mean_sar_add_IS": -0.06,
+          "mean_sar_add_OOS": 0.11,
+          "p_all": 0.917,
+          "p_IS": 0.3853,
+          "p_OOS": 0.3298,
+          "sar_outcomes": {
+            "stop_loss": 70,
+            "take_profit": 53,
+            "time": 8
+          }
+        },
+        "equidistant_2.0R": {
+          "n_stop": 131,
+          "n_sar": 131,
+          "sar_only": {
+            "all": {
+              "n": 131,
+              "wr": 39.7,
+              "exp_net_r": 0.07,
+              "total_net_r": 9.13,
+              "pf": 1.115,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 86,
+              "wr": 36.0,
+              "exp_net_r": -0.036,
+              "total_net_r": -3.08,
+              "pf": 0.945,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 45,
+              "wr": 46.7,
+              "exp_net_r": 0.271,
+              "total_net_r": 12.21,
+              "pf": 1.529,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 233,
+              "wr": 58.4,
+              "exp_net_r": 0.064,
+              "total_net_r": 14.99,
+              "pf": 1.086,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 159,
+              "wr": 59.1,
+              "exp_net_r": 0.094,
+              "total_net_r": 14.93,
+              "pf": 1.124,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 74,
+              "wr": 56.8,
+              "exp_net_r": 0.001,
+              "total_net_r": 0.05,
+              "pf": 1.001,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": 0.039,
+          "mean_sar_add_IS": -0.019,
+          "mean_sar_add_OOS": 0.165,
+          "p_all": 0.5807,
+          "p_IS": 0.8116,
+          "p_OOS": 0.2019,
+          "sar_outcomes": {
+            "stop_loss": 70,
+            "time": 19,
+            "take_profit": 42
+          }
+        },
+        "equidistant_1.5R": {
+          "n_stop": 131,
+          "n_sar": 131,
+          "sar_only": {
+            "all": {
+              "n": 131,
+              "wr": 42.0,
+              "exp_net_r": -0.011,
+              "total_net_r": -1.49,
+              "pf": 0.981,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 86,
+              "wr": 38.4,
+              "exp_net_r": -0.112,
+              "total_net_r": -9.6,
+              "pf": 0.829,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 45,
+              "wr": 48.9,
+              "exp_net_r": 0.18,
+              "total_net_r": 8.11,
+              "pf": 1.356,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 233,
+              "wr": 61.8,
+              "exp_net_r": 0.019,
+              "total_net_r": 4.37,
+              "pf": 1.026,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 159,
+              "wr": 62.3,
+              "exp_net_r": 0.053,
+              "total_net_r": 8.42,
+              "pf": 1.072,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 74,
+              "wr": 60.8,
+              "exp_net_r": -0.055,
+              "total_net_r": -4.05,
+              "pf": 0.92,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.006,
+          "mean_sar_add_IS": -0.06,
+          "mean_sar_add_OOS": 0.11,
+          "p_all": 0.9115,
+          "p_IS": 0.4013,
+          "p_OOS": 0.3318,
+          "sar_outcomes": {
+            "stop_loss": 70,
+            "take_profit": 53,
+            "time": 8
+          }
+        }
+      }
+    },
+    "4H": {
+      "F1F4_all": {
+        "baseline_2R": {
+          "all": {
+            "n": 282,
+            "wr": 38.3,
+            "exp_net_r": -0.024,
+            "total_net_r": -6.74,
+            "pf": 0.963,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 178,
+            "wr": 41.0,
+            "exp_net_r": 0.051,
+            "total_net_r": 9.02,
+            "pf": 1.082,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 104,
+            "wr": 33.7,
+            "exp_net_r": -0.152,
+            "total_net_r": -15.76,
+            "pf": 0.787,
+            "insufficient": false
+          }
+        },
+        "opposite_2.0R": {
+          "n_stop": 163,
+          "n_sar": 163,
+          "sar_only": {
+            "all": {
+              "n": 163,
+              "wr": 36.8,
+              "exp_net_r": -0.025,
+              "total_net_r": -4.08,
+              "pf": 0.963,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 98,
+              "wr": 43.9,
+              "exp_net_r": 0.199,
+              "total_net_r": 19.47,
+              "pf": 1.336,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 65,
+              "wr": 26.2,
+              "exp_net_r": -0.362,
+              "total_net_r": -23.55,
+              "pf": 0.544,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 282,
+              "wr": 57.4,
+              "exp_net_r": -0.038,
+              "total_net_r": -10.81,
+              "pf": 0.953,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 178,
+              "wr": 63.5,
+              "exp_net_r": 0.16,
+              "total_net_r": 28.49,
+              "pf": 1.235,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 104,
+              "wr": 47.1,
+              "exp_net_r": -0.378,
+              "total_net_r": -39.31,
+              "pf": 0.639,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.014,
+          "mean_sar_add_IS": 0.109,
+          "mean_sar_add_OOS": -0.226,
+          "p_all": 0.8136,
+          "p_IS": 0.1819,
+          "p_OOS": 0.0255,
+          "sar_outcomes": {
+            "take_profit": 50,
+            "stop_loss": 97,
+            "time": 16
+          }
+        },
+        "opposite_1.5R": {
+          "n_stop": 163,
+          "n_sar": 163,
+          "sar_only": {
+            "all": {
+              "n": 163,
+              "wr": 44.8,
+              "exp_net_r": 0.032,
+              "total_net_r": 5.25,
+              "pf": 1.054,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 98,
+              "wr": 52.0,
+              "exp_net_r": 0.2,
+              "total_net_r": 19.6,
+              "pf": 1.377,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 65,
+              "wr": 33.8,
+              "exp_net_r": -0.221,
+              "total_net_r": -14.35,
+              "pf": 0.688,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 282,
+              "wr": 63.5,
+              "exp_net_r": -0.005,
+              "total_net_r": -1.48,
+              "pf": 0.993,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 178,
+              "wr": 68.5,
+              "exp_net_r": 0.161,
+              "total_net_r": 28.62,
+              "pf": 1.268,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 104,
+              "wr": 54.8,
+              "exp_net_r": -0.289,
+              "total_net_r": -30.11,
+              "pf": 0.684,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": 0.019,
+          "mean_sar_add_IS": 0.11,
+          "mean_sar_add_OOS": -0.138,
+          "p_all": 0.7291,
+          "p_IS": 0.1179,
+          "p_OOS": 0.1529,
+          "sar_outcomes": {
+            "take_profit": 71,
+            "stop_loss": 88,
+            "time": 4
+          }
+        },
+        "equidistant_2.0R": {
+          "n_stop": 163,
+          "n_sar": 163,
+          "sar_only": {
+            "all": {
+              "n": 163,
+              "wr": 36.8,
+              "exp_net_r": -0.025,
+              "total_net_r": -4.08,
+              "pf": 0.963,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 98,
+              "wr": 43.9,
+              "exp_net_r": 0.199,
+              "total_net_r": 19.47,
+              "pf": 1.336,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 65,
+              "wr": 26.2,
+              "exp_net_r": -0.362,
+              "total_net_r": -23.55,
+              "pf": 0.544,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 282,
+              "wr": 57.4,
+              "exp_net_r": -0.038,
+              "total_net_r": -10.81,
+              "pf": 0.953,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 178,
+              "wr": 63.5,
+              "exp_net_r": 0.16,
+              "total_net_r": 28.49,
+              "pf": 1.235,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 104,
+              "wr": 47.1,
+              "exp_net_r": -0.378,
+              "total_net_r": -39.31,
+              "pf": 0.639,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.014,
+          "mean_sar_add_IS": 0.109,
+          "mean_sar_add_OOS": -0.226,
+          "p_all": 0.8341,
+          "p_IS": 0.1819,
+          "p_OOS": 0.0255,
+          "sar_outcomes": {
+            "take_profit": 50,
+            "stop_loss": 97,
+            "time": 16
+          }
+        },
+        "equidistant_1.5R": {
+          "n_stop": 163,
+          "n_sar": 163,
+          "sar_only": {
+            "all": {
+              "n": 163,
+              "wr": 44.8,
+              "exp_net_r": 0.032,
+              "total_net_r": 5.25,
+              "pf": 1.054,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 98,
+              "wr": 52.0,
+              "exp_net_r": 0.2,
+              "total_net_r": 19.6,
+              "pf": 1.377,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 65,
+              "wr": 33.8,
+              "exp_net_r": -0.221,
+              "total_net_r": -14.35,
+              "pf": 0.688,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 282,
+              "wr": 63.5,
+              "exp_net_r": -0.005,
+              "total_net_r": -1.48,
+              "pf": 0.993,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 178,
+              "wr": 68.5,
+              "exp_net_r": 0.161,
+              "total_net_r": 28.62,
+              "pf": 1.268,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 104,
+              "wr": 54.8,
+              "exp_net_r": -0.289,
+              "total_net_r": -30.11,
+              "pf": 0.684,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": 0.019,
+          "mean_sar_add_IS": 0.11,
+          "mean_sar_add_OOS": -0.138,
+          "p_all": 0.7476,
+          "p_IS": 0.1319,
+          "p_OOS": 0.1349,
+          "sar_outcomes": {
+            "take_profit": 71,
+            "stop_loss": 88,
+            "time": 4
+          }
+        }
+      },
+      "L3_grok_enriched": {
+        "baseline_2R": {
+          "all": {
+            "n": 182,
+            "wr": 40.7,
+            "exp_net_r": 0.06,
+            "total_net_r": 10.87,
+            "pf": 1.096,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 123,
+            "wr": 42.3,
+            "exp_net_r": 0.104,
+            "total_net_r": 12.8,
+            "pf": 1.172,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 59,
+            "wr": 37.3,
+            "exp_net_r": -0.033,
+            "total_net_r": -1.93,
+            "pf": 0.95,
+            "insufficient": false
+          }
+        },
+        "opposite_2.0R": {
+          "n_stop": 100,
+          "n_sar": 100,
+          "sar_only": {
+            "all": {
+              "n": 100,
+              "wr": 34.0,
+              "exp_net_r": -0.107,
+              "total_net_r": -10.7,
+              "pf": 0.848,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 66,
+              "wr": 40.9,
+              "exp_net_r": 0.102,
+              "total_net_r": 6.76,
+              "pf": 1.165,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 34,
+              "wr": 20.6,
+              "exp_net_r": -0.513,
+              "total_net_r": -17.46,
+              "pf": 0.408,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 182,
+              "wr": 57.1,
+              "exp_net_r": 0.001,
+              "total_net_r": 0.18,
+              "pf": 1.001,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 123,
+              "wr": 61.8,
+              "exp_net_r": 0.159,
+              "total_net_r": 19.56,
+              "pf": 1.226,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 59,
+              "wr": 47.5,
+              "exp_net_r": -0.329,
+              "total_net_r": -19.39,
+              "pf": 0.685,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.059,
+          "mean_sar_add_IS": 0.055,
+          "mean_sar_add_OOS": -0.296,
+          "p_all": 0.4443,
+          "p_IS": 0.5652,
+          "p_OOS": 0.0155,
+          "sar_outcomes": {
+            "take_profit": 28,
+            "stop_loss": 62,
+            "time": 10
+          }
+        },
+        "opposite_1.5R": {
+          "n_stop": 100,
+          "n_sar": 100,
+          "sar_only": {
+            "all": {
+              "n": 100,
+              "wr": 42.0,
+              "exp_net_r": -0.045,
+              "total_net_r": -4.48,
+              "pf": 0.929,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 66,
+              "wr": 48.5,
+              "exp_net_r": 0.108,
+              "total_net_r": 7.14,
+              "pf": 1.19,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 34,
+              "wr": 29.4,
+              "exp_net_r": -0.342,
+              "total_net_r": -11.62,
+              "pf": 0.554,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 182,
+              "wr": 62.6,
+              "exp_net_r": 0.035,
+              "total_net_r": 6.39,
+              "pf": 1.049,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 123,
+              "wr": 66.7,
+              "exp_net_r": 0.162,
+              "total_net_r": 19.94,
+              "pf": 1.257,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 59,
+              "wr": 54.2,
+              "exp_net_r": -0.23,
+              "total_net_r": -13.55,
+              "pf": 0.749,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.025,
+          "mean_sar_add_IS": 0.058,
+          "mean_sar_add_OOS": -0.197,
+          "p_all": 0.7371,
+          "p_IS": 0.4918,
+          "p_OOS": 0.1004,
+          "sar_outcomes": {
+            "take_profit": 40,
+            "stop_loss": 57,
+            "time": 3
+          }
+        },
+        "equidistant_2.0R": {
+          "n_stop": 100,
+          "n_sar": 100,
+          "sar_only": {
+            "all": {
+              "n": 100,
+              "wr": 34.0,
+              "exp_net_r": -0.107,
+              "total_net_r": -10.7,
+              "pf": 0.848,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 66,
+              "wr": 40.9,
+              "exp_net_r": 0.102,
+              "total_net_r": 6.76,
+              "pf": 1.165,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 34,
+              "wr": 20.6,
+              "exp_net_r": -0.513,
+              "total_net_r": -17.46,
+              "pf": 0.408,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 182,
+              "wr": 57.1,
+              "exp_net_r": 0.001,
+              "total_net_r": 0.18,
+              "pf": 1.001,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 123,
+              "wr": 61.8,
+              "exp_net_r": 0.159,
+              "total_net_r": 19.56,
+              "pf": 1.226,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 59,
+              "wr": 47.5,
+              "exp_net_r": -0.329,
+              "total_net_r": -19.39,
+              "pf": 0.685,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.059,
+          "mean_sar_add_IS": 0.055,
+          "mean_sar_add_OOS": -0.296,
+          "p_all": 0.4328,
+          "p_IS": 0.5622,
+          "p_OOS": 0.0215,
+          "sar_outcomes": {
+            "take_profit": 28,
+            "stop_loss": 62,
+            "time": 10
+          }
+        },
+        "equidistant_1.5R": {
+          "n_stop": 100,
+          "n_sar": 100,
+          "sar_only": {
+            "all": {
+              "n": 100,
+              "wr": 42.0,
+              "exp_net_r": -0.045,
+              "total_net_r": -4.48,
+              "pf": 0.929,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 66,
+              "wr": 48.5,
+              "exp_net_r": 0.108,
+              "total_net_r": 7.14,
+              "pf": 1.19,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 34,
+              "wr": 29.4,
+              "exp_net_r": -0.342,
+              "total_net_r": -11.62,
+              "pf": 0.554,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 182,
+              "wr": 62.6,
+              "exp_net_r": 0.035,
+              "total_net_r": 6.39,
+              "pf": 1.049,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 123,
+              "wr": 66.7,
+              "exp_net_r": 0.162,
+              "total_net_r": 19.94,
+              "pf": 1.257,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 59,
+              "wr": 54.2,
+              "exp_net_r": -0.23,
+              "total_net_r": -13.55,
+              "pf": 0.749,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.025,
+          "mean_sar_add_IS": 0.058,
+          "mean_sar_add_OOS": -0.197,
+          "p_all": 0.7296,
+          "p_IS": 0.4738,
+          "p_OOS": 0.0955,
+          "sar_outcomes": {
+            "take_profit": 40,
+            "stop_loss": 57,
+            "time": 3
+          }
+        }
+      },
+      "L0_72h": {
+        "baseline_2R": {
+          "all": {
+            "n": 493,
+            "wr": 36.9,
+            "exp_net_r": -0.087,
+            "total_net_r": -42.65,
+            "pf": 0.872,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 328,
+            "wr": 36.6,
+            "exp_net_r": -0.09,
+            "total_net_r": -29.42,
+            "pf": 0.868,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 165,
+            "wr": 37.6,
+            "exp_net_r": -0.08,
+            "total_net_r": -13.23,
+            "pf": 0.879,
+            "insufficient": false
+          }
+        },
+        "opposite_2.0R": {
+          "n_stop": 296,
+          "n_sar": 296,
+          "sar_only": {
+            "all": {
+              "n": 296,
+              "wr": 38.2,
+              "exp_net_r": 0.025,
+              "total_net_r": 7.49,
+              "pf": 1.039,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 199,
+              "wr": 39.7,
+              "exp_net_r": 0.093,
+              "total_net_r": 18.54,
+              "pf": 1.15,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 97,
+              "wr": 35.1,
+              "exp_net_r": -0.114,
+              "total_net_r": -11.05,
+              "pf": 0.834,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 493,
+              "wr": 57.2,
+              "exp_net_r": -0.071,
+              "total_net_r": -35.16,
+              "pf": 0.914,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 328,
+              "wr": 58.8,
+              "exp_net_r": -0.033,
+              "total_net_r": -10.88,
+              "pf": 0.959,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 165,
+              "wr": 53.9,
+              "exp_net_r": -0.147,
+              "total_net_r": -24.28,
+              "pf": 0.83,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": 0.015,
+          "mean_sar_add_IS": 0.057,
+          "mean_sar_add_OOS": -0.067,
+          "p_all": 0.7706,
+          "p_IS": 0.3513,
+          "p_OOS": 0.4123,
+          "sar_outcomes": {
+            "stop_loss": 166,
+            "take_profit": 97,
+            "time": 33
+          }
+        },
+        "opposite_1.5R": {
+          "n_stop": 296,
+          "n_sar": 296,
+          "sar_only": {
+            "all": {
+              "n": 296,
+              "wr": 41.9,
+              "exp_net_r": -0.038,
+              "total_net_r": -11.14,
+              "pf": 0.938,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 199,
+              "wr": 42.7,
+              "exp_net_r": -0.007,
+              "total_net_r": -1.39,
+              "pf": 0.988,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 97,
+              "wr": 40.2,
+              "exp_net_r": -0.1,
+              "total_net_r": -9.74,
+              "pf": 0.84,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 493,
+              "wr": 60.2,
+              "exp_net_r": -0.109,
+              "total_net_r": -53.79,
+              "pf": 0.859,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 328,
+              "wr": 61.3,
+              "exp_net_r": -0.094,
+              "total_net_r": -30.82,
+              "pf": 0.878,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 165,
+              "wr": 58.2,
+              "exp_net_r": -0.139,
+              "total_net_r": -22.98,
+              "pf": 0.824,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.023,
+          "mean_sar_add_IS": -0.004,
+          "mean_sar_add_OOS": -0.059,
+          "p_all": 0.5912,
+          "p_IS": 0.9335,
+          "p_OOS": 0.4063,
+          "sar_outcomes": {
+            "stop_loss": 158,
+            "take_profit": 115,
+            "time": 23
+          }
+        },
+        "equidistant_2.0R": {
+          "n_stop": 296,
+          "n_sar": 296,
+          "sar_only": {
+            "all": {
+              "n": 296,
+              "wr": 38.2,
+              "exp_net_r": 0.025,
+              "total_net_r": 7.49,
+              "pf": 1.039,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 199,
+              "wr": 39.7,
+              "exp_net_r": 0.093,
+              "total_net_r": 18.54,
+              "pf": 1.15,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 97,
+              "wr": 35.1,
+              "exp_net_r": -0.114,
+              "total_net_r": -11.05,
+              "pf": 0.834,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 493,
+              "wr": 57.2,
+              "exp_net_r": -0.071,
+              "total_net_r": -35.16,
+              "pf": 0.914,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 328,
+              "wr": 58.8,
+              "exp_net_r": -0.033,
+              "total_net_r": -10.88,
+              "pf": 0.959,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 165,
+              "wr": 53.9,
+              "exp_net_r": -0.147,
+              "total_net_r": -24.28,
+              "pf": 0.83,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": 0.015,
+          "mean_sar_add_IS": 0.057,
+          "mean_sar_add_OOS": -0.067,
+          "p_all": 0.7646,
+          "p_IS": 0.3433,
+          "p_OOS": 0.4148,
+          "sar_outcomes": {
+            "stop_loss": 166,
+            "take_profit": 97,
+            "time": 33
+          }
+        },
+        "equidistant_1.5R": {
+          "n_stop": 296,
+          "n_sar": 296,
+          "sar_only": {
+            "all": {
+              "n": 296,
+              "wr": 41.9,
+              "exp_net_r": -0.038,
+              "total_net_r": -11.14,
+              "pf": 0.938,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 199,
+              "wr": 42.7,
+              "exp_net_r": -0.007,
+              "total_net_r": -1.39,
+              "pf": 0.988,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 97,
+              "wr": 40.2,
+              "exp_net_r": -0.1,
+              "total_net_r": -9.74,
+              "pf": 0.84,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 493,
+              "wr": 60.2,
+              "exp_net_r": -0.109,
+              "total_net_r": -53.79,
+              "pf": 0.859,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 328,
+              "wr": 61.3,
+              "exp_net_r": -0.094,
+              "total_net_r": -30.82,
+              "pf": 0.878,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 165,
+              "wr": 58.2,
+              "exp_net_r": -0.139,
+              "total_net_r": -22.98,
+              "pf": 0.824,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.023,
+          "mean_sar_add_IS": -0.004,
+          "mean_sar_add_OOS": -0.059,
+          "p_all": 0.6127,
+          "p_IS": 0.9415,
+          "p_OOS": 0.4113,
+          "sar_outcomes": {
+            "stop_loss": 158,
+            "take_profit": 115,
+            "time": 23
+          }
+        }
+      },
+      "D4": {
+        "baseline_2R": {
+          "all": {
+            "n": 103,
+            "wr": 40.8,
+            "exp_net_r": 0.01,
+            "total_net_r": 1.01,
+            "pf": 1.016,
+            "insufficient": false
+          },
+          "IS": {
+            "n": 68,
+            "wr": 45.6,
+            "exp_net_r": 0.167,
+            "total_net_r": 11.35,
+            "pf": 1.307,
+            "insufficient": false
+          },
+          "OOS": {
+            "n": 35,
+            "wr": 31.4,
+            "exp_net_r": -0.295,
+            "total_net_r": -10.34,
+            "pf": 0.59,
+            "insufficient": false
+          }
+        },
+        "opposite_2.0R": {
+          "n_stop": 54,
+          "n_sar": 54,
+          "sar_only": {
+            "all": {
+              "n": 54,
+              "wr": 40.7,
+              "exp_net_r": 0.1,
+              "total_net_r": 5.38,
+              "pf": 1.163,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 32,
+              "wr": 43.8,
+              "exp_net_r": 0.126,
+              "total_net_r": 4.03,
+              "pf": 1.204,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 22,
+              "wr": 36.4,
+              "exp_net_r": 0.061,
+              "total_net_r": 1.35,
+              "pf": 1.102,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 103,
+              "wr": 60.2,
+              "exp_net_r": 0.062,
+              "total_net_r": 6.39,
+              "pf": 1.088,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 68,
+              "wr": 63.2,
+              "exp_net_r": 0.226,
+              "total_net_r": 15.37,
+              "pf": 1.357,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 35,
+              "wr": 54.3,
+              "exp_net_r": -0.257,
+              "total_net_r": -8.98,
+              "pf": 0.697,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": 0.052,
+          "mean_sar_add_IS": 0.059,
+          "mean_sar_add_OOS": 0.039,
+          "p_all": 0.6082,
+          "p_IS": 0.6392,
+          "p_OOS": 0.8436,
+          "sar_outcomes": {
+            "stop_loss": 29,
+            "take_profit": 19,
+            "time": 6
+          }
+        },
+        "opposite_1.5R": {
+          "n_stop": 54,
+          "n_sar": 54,
+          "sar_only": {
+            "all": {
+              "n": 54,
+              "wr": 40.7,
+              "exp_net_r": -0.076,
+              "total_net_r": -4.1,
+              "pf": 0.876,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 32,
+              "wr": 43.8,
+              "exp_net_r": -0.061,
+              "total_net_r": -1.97,
+              "pf": 0.9,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 22,
+              "wr": 36.4,
+              "exp_net_r": -0.097,
+              "total_net_r": -2.13,
+              "pf": 0.839,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 103,
+              "wr": 60.2,
+              "exp_net_r": -0.03,
+              "total_net_r": -3.09,
+              "pf": 0.957,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 68,
+              "wr": 63.2,
+              "exp_net_r": 0.138,
+              "total_net_r": 9.38,
+              "pf": 1.218,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 35,
+              "wr": 54.3,
+              "exp_net_r": -0.356,
+              "total_net_r": -12.47,
+              "pf": 0.58,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.04,
+          "mean_sar_add_IS": -0.029,
+          "mean_sar_add_OOS": -0.061,
+          "p_all": 0.6647,
+          "p_IS": 0.7736,
+          "p_OOS": 0.6872,
+          "sar_outcomes": {
+            "stop_loss": 29,
+            "take_profit": 19,
+            "time": 6
+          }
+        },
+        "equidistant_2.0R": {
+          "n_stop": 54,
+          "n_sar": 54,
+          "sar_only": {
+            "all": {
+              "n": 54,
+              "wr": 40.7,
+              "exp_net_r": 0.1,
+              "total_net_r": 5.38,
+              "pf": 1.163,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 32,
+              "wr": 43.8,
+              "exp_net_r": 0.126,
+              "total_net_r": 4.03,
+              "pf": 1.204,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 22,
+              "wr": 36.4,
+              "exp_net_r": 0.061,
+              "total_net_r": 1.35,
+              "pf": 1.102,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 103,
+              "wr": 60.2,
+              "exp_net_r": 0.062,
+              "total_net_r": 6.39,
+              "pf": 1.088,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 68,
+              "wr": 63.2,
+              "exp_net_r": 0.226,
+              "total_net_r": 15.37,
+              "pf": 1.357,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 35,
+              "wr": 54.3,
+              "exp_net_r": -0.257,
+              "total_net_r": -8.98,
+              "pf": 0.697,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": 0.052,
+          "mean_sar_add_IS": 0.059,
+          "mean_sar_add_OOS": 0.039,
+          "p_all": 0.6097,
+          "p_IS": 0.6547,
+          "p_OOS": 0.8356,
+          "sar_outcomes": {
+            "stop_loss": 29,
+            "take_profit": 19,
+            "time": 6
+          }
+        },
+        "equidistant_1.5R": {
+          "n_stop": 54,
+          "n_sar": 54,
+          "sar_only": {
+            "all": {
+              "n": 54,
+              "wr": 40.7,
+              "exp_net_r": -0.076,
+              "total_net_r": -4.1,
+              "pf": 0.876,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 32,
+              "wr": 43.8,
+              "exp_net_r": -0.061,
+              "total_net_r": -1.97,
+              "pf": 0.9,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 22,
+              "wr": 36.4,
+              "exp_net_r": -0.097,
+              "total_net_r": -2.13,
+              "pf": 0.839,
+              "insufficient": false
+            }
+          },
+          "combined": {
+            "all": {
+              "n": 103,
+              "wr": 60.2,
+              "exp_net_r": -0.03,
+              "total_net_r": -3.09,
+              "pf": 0.957,
+              "insufficient": false
+            },
+            "IS": {
+              "n": 68,
+              "wr": 63.2,
+              "exp_net_r": 0.138,
+              "total_net_r": 9.38,
+              "pf": 1.218,
+              "insufficient": false
+            },
+            "OOS": {
+              "n": 35,
+              "wr": 54.3,
+              "exp_net_r": -0.356,
+              "total_net_r": -12.47,
+              "pf": 0.58,
+              "insufficient": false
+            }
+          },
+          "mean_sar_add_all": -0.04,
+          "mean_sar_add_IS": -0.029,
+          "mean_sar_add_OOS": -0.061,
+          "p_all": 0.6322,
+          "p_IS": 0.7586,
+          "p_OOS": 0.7021,
+          "sar_outcomes": {
+            "stop_loss": 29,
+            "take_profit": 19,
+            "time": 6
+          }
+        }
+      }
+    }
+  },
+  "conclusions": [
+    "F7（出场/止盈管理） 强势吞没早退相对固定 2R：15m L3 Δ=-0.221R p=0.0080 触发率=78.4%；1H L3 Δ=-0.030R p=0.6067 触发率=39.9%；4H L3 Δ=+0.001R p=0.9630 触发率=8.2%。15m 上该早退显著伤害净期望；1H 出现 IS 变差、OOS 变好的分裂，不能写成稳定规则；4H 触发很少，结果接近固定 2R。",
+    "脱离视频轨上的 F7（出场/止盈管理）对照：15m D4 Δ=-0.074R p=0.2574；15m D6 Δ=-0.080R p=0.1509；1H D4 Δ=-0.007R p=0.9025；1H D6 Δ=+0.029R p=0.4548；4H D4 Δ=-0.001R p=0.9880；4H D6 Δ=+0.000R p=0.9865。",
+    "F10（扫低收回后的后续预期） 14D 可量化 n=32，一段到位率 71.9%，二段回落率 62.5%，两段完整兑现率 62.5%。 全样本仍偏小，IS/OOS 各自 n<20，子变体 sweep_then_test_then_down 更不足，比例只能描述不能外推。 目标来源计数 {\"stated_target\": 13, \"inferred_14d_prior_high\": 18, \"stated_level_above_spot\": 1}；由发布前 14 日 1H 前高因果补全的近距离目标会抬高一段到位率。 仅给出下方测试低点、未给上方目标的 `sweep_then_test_then_down` 记录，一段按先上测再下破编码，因此比“直接跌到前低”更严。",
+    "F10（扫低收回后的后续预期） 子变体 `sweep_then_test_then_down` 14D 可量化 n=8，完整兑现率 37.5%。 样本量不足（n<20）。",
+    "止损反手（失败即反手）在博主 L3 轨：15m L3 对侧2R 反手期望 -0.133R，组合增量 -0.065R，p=0.3208；1H L3 对侧2R 反手期望 -0.068R，组合增量 -0.035R，p=0.6207；4H L3 对侧2R 反手期望 -0.107R，组合增量 -0.059R，p=0.4443。L3 三周期反手腿期望均为负；若干全量轨 IS 增量为正但 OOS 显著为负，属于样本内外翻车。",
+    "脱离视频轨止损反手：15m L0_72h 等距2R 反手 +0.010R 增量 +0.006R p=0.8901；15m D4 等距2R 反手 +0.005R 增量 +0.003R p=0.9590；1H L0_72h 等距2R 反手 +0.028R 增量 +0.017R p=0.7256；1H D4 等距2R 反手 +0.070R 增量 +0.039R p=0.5807；4H L0_72h 等距2R 反手 +0.025R 增量 +0.015R p=0.7646；4H D4 等距2R 反手 +0.100R 增量 +0.052R p=0.6097。",
+    "部分格子反手增量为正，但显著性不足，不能据此宣称失败即反手有效。",
+    "证伪与证真同等记录：任何 IS 好看但 OOS 翻车、或 n<20 的结果，都不写入可执行规则。"
+  ]
+}

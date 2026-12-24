@@ -1,0 +1,88 @@
+{
+  "generated_date": "2026-12-24",
+  "repo": "tiabtc-insights",
+  "role": "纯数据源与客观实证支撑仓库的权威文件清单",
+  "canonical_root": "reports/canonical/",
+  "files": [
+    {
+      "path": "reports/canonical/trade_plans_cleaned.jsonl",
+      "layer": "canonical",
+      "bytes": 11123490,
+      "rows_or_count": 3653,
+      "sha256": "02d410a8e6153a04595cfcfb97e605c4acb867cd40a732ec9c982ca99d57033b",
+      "purpose": "清洗后计划主表，含 family_clean / rep_clean / 冲突修复标记，供特征工程与再训练。"
+    },
+    {
+      "path": "reports/canonical/video_macro_bias_762.jsonl",
+      "layer": "canonical",
+      "bytes": 373951,
+      "rows_or_count": 762,
+      "sha256": "674381ab3053b36fc7c19a1c498e0f9de4381e3a15c7f0f67e4aec1e74062230",
+      "purpose": "762 条视频终版宏观偏向表；独立判向优先 f8_plan 与 grok_patch。"
+    },
+    {
+      "path": "reports/canonical/level_preferences_spec.json",
+      "layer": "canonical",
+      "bytes": 55292,
+      "rows_or_count": 762,
+      "sha256": "6b3ed4edb5cbf445d76d9c1b40e88d5c7bb2e59ea569e1822122adf969655abf",
+      "purpose": "结构位分层、黑名单与看盘顺序的机器可读规范。"
+    },
+    {
+      "path": "reports/canonical/mining_catalog.json",
+      "layer": "canonical",
+      "bytes": 60007,
+      "rows_or_count": 79,
+      "sha256": "1b0e2ecdc87c98b3167a3ff83f400f8bf3d364b867e2dcdf4f4c003edac2ea6d",
+      "purpose": "Tier 1-4 全量挖掘成果机器可读索引，含证真、条件成立、证伪与样本不足标注。"
+    },
+    {
+      "path": "reports/canonical/mining_catalog.md",
+      "layer": "canonical",
+      "bytes": 55313,
+      "rows_or_count": 780,
+      "sha256": "06519b24a731e52fc0da678d340642970cbab84b5e5a808b726f58869338c34d",
+      "purpose": "Tier 1-4 全量挖掘成果可读图谱，供下游项目对照证据与避坑清单。"
+    },
+    {
+      "path": "index/video_manifest.csv",
+      "layer": "raw_index",
+      "bytes": 413104,
+      "rows_or_count": 762,
+      "sha256": "15fdb3972fbc271ec61c3a75891a61e3d7af3d223d2d039bdc7166f32fc483c7",
+      "purpose": "762 条视频编号、日期与 raw/ 路径总映射表。"
+    },
+    {
+      "path": "dataset/trade_plans.jsonl",
+      "layer": "raw_dataset",
+      "bytes": 10406436,
+      "rows_or_count": 3653,
+      "sha256": "2622293f3a6ca5f2894b8aa0b7cfaf899fdda77797b5c5a6fabd5e961fff5049",
+      "purpose": "原始交易计划卡 3653 条，按发布时间升序。"
+    },
+    {
+      "path": "dataset/records.jsonl",
+      "layer": "raw_dataset",
+      "bytes": 2293696,
+      "rows_or_count": 762,
+      "sha256": "a33459dbcb8b0303dcfe6ae43944fd8cb6f3ef10c27f4a37606ab7962c65c1ac",
+      "purpose": "762 条视频级记录；完整抽取仅 TB-618～TB-762 共 145 条。"
+    },
+    {
+      "path": "market/bybit_BTCUSDT_perp_15m.csv",
+      "layer": "market",
+      "bytes": 9406477,
+      "rows_or_count": 105312,
+      "sha256": "fdd04c3204f2dccb3ee1c5026c886905f3ed0832ff60476f69d38a6eb86578f6",
+      "purpose": "Bybit BTCUSDT 永续 15m K 线，回测主行情。"
+    },
+    {
+      "path": "market/BTCUSDT_15m.csv",
+      "layer": "market",
+      "bytes": 10050467,
+      "rows_or_count": 105317,
+      "sha256": "13e7f02673bde89bd2dd82bdd51de23ef57dee1e0557aed43afefb21f54004ac",
+      "purpose": "Binance BTCUSDT 现货 15m K 线，用于现货对照与基差研究。"
+    }
+  ]
+}

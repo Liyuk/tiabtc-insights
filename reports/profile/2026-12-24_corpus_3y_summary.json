@@ -1,0 +1,2926 @@
+{
+  "generated_at": "2026-12-24",
+  "corpus": {
+    "overall": {
+      "n_videos": 762,
+      "range_utc": [
+        "2024-01-02T06:11:10Z",
+        "2026-12-22T22:44:01Z"
+      ],
+      "range_pt": [
+        "2024-01-01",
+        "2026-12-22"
+      ],
+      "missing_transcripts": [],
+      "duration": {
+        "n": 762,
+        "median": 404.0,
+        "mean": 432.88,
+        "min": 87,
+        "max": 1172
+      },
+      "chars": {
+        "n": 762,
+        "median": 2136.5,
+        "mean": 2321.29,
+        "min": 501,
+        "max": 6377,
+        "total": 1768826
+      },
+      "gap_hours_median": 24.32,
+      "after_weekend_count": 159,
+      "after_weekend_duration": {
+        "n": 159,
+        "median": 489,
+        "mean": 516.42,
+        "min": 129,
+        "max": 1172
+      },
+      "weekday_duration": {
+        "n": 602,
+        "median": 374.5,
+        "mean": 410.42,
+        "min": 87,
+        "max": 1129
+      },
+      "title_has_question": 718,
+      "title_has_exclam": 741
+    },
+    "yearly": {
+      "2024": {
+        "n_videos": 256,
+        "duration": {
+          "n": 256,
+          "median": 405.5,
+          "mean": 440.16,
+          "min": 129,
+          "max": 1172
+        },
+        "chars": {
+          "n": 256,
+          "median": 2091.0,
+          "mean": 2312.49,
+          "min": 743,
+          "max": 5974,
+          "total": 591998
+        },
+        "gap_hours_median": 24.3,
+        "after_weekend_count": 55,
+        "after_weekend_duration": {
+          "n": 55,
+          "median": 470,
+          "mean": 498.11,
+          "min": 129,
+          "max": 1172
+        },
+        "weekday_duration": {
+          "n": 200,
+          "median": 378.0,
+          "mean": 423.06,
+          "min": 168,
+          "max": 1129
+        },
+        "title_has_question": 231,
+        "title_has_exclam": 248
+      },
+      "2025": {
+        "n_videos": 256,
+        "duration": {
+          "n": 256,
+          "median": 375.0,
+          "mean": 407.09,
+          "min": 128,
+          "max": 1062
+        },
+        "chars": {
+          "n": 256,
+          "median": 2031.0,
+          "mean": 2197.11,
+          "min": 688,
+          "max": 5189,
+          "total": 562460
+        },
+        "gap_hours_median": 24.38,
+        "after_weekend_count": 53,
+        "after_weekend_duration": {
+          "n": 53,
+          "median": 510,
+          "mean": 515.23,
+          "min": 206,
+          "max": 1062
+        },
+        "weekday_duration": {
+          "n": 203,
+          "median": 353,
+          "mean": 378.86,
+          "min": 128,
+          "max": 1004
+        },
+        "title_has_question": 248,
+        "title_has_exclam": 251
+      },
+      "2026": {
+        "n_videos": 250,
+        "duration": {
+          "n": 250,
+          "median": 426.5,
+          "mean": 451.83,
+          "min": 87,
+          "max": 1051
+        },
+        "chars": {
+          "n": 250,
+          "median": 2327.0,
+          "mean": 2457.47,
+          "min": 501,
+          "max": 6377,
+          "total": 614368
+        },
+        "gap_hours_median": 24.24,
+        "after_weekend_count": 51,
+        "after_weekend_duration": {
+          "n": 51,
+          "median": 496,
+          "mean": 537.41,
+          "min": 211,
+          "max": 1051
+        },
+        "weekday_duration": {
+          "n": 199,
+          "median": 412,
+          "mean": 429.9,
+          "min": 87,
+          "max": 966
+        },
+        "title_has_question": 239,
+        "title_has_exclam": 242
+      }
+    },
+    "regime_rule": "dump: 发布前24h或72h涨跌<=-5%；pump: >=+5%；chop: |72h涨跌|<2% 且 72h高低振幅<5%；其余 normal。均只用发布前已收盘1h K线。",
+    "by_regime": {
+      "dump": {
+        "n_videos": 82,
+        "pct": 10.76,
+        "duration": {
+          "n": 82,
+          "median": 433.0,
+          "mean": 482.65,
+          "min": 182,
+          "max": 1172
+        },
+        "chars": {
+          "n": 82,
+          "median": 2228.5,
+          "mean": 2564.68,
+          "min": 995,
+          "max": 5974
+        },
+        "per_1k_chars": {
+          "hedge": 9.149,
+          "conditional_if": 5.383,
+          "certainty": 1.122,
+          "subj_strength": 0.994,
+          "subj_weakness": 0.361,
+          "patience_rest": 0.319,
+          "emotion": 0.585,
+          "chase": 0.338,
+          "stoploss_all": 1.022,
+          "stoploss_liquidity": 0.399,
+          "stoploss_placement": 0.138,
+          "target_tp": 0.599,
+          "wrong_admit": 0.057
+        }
+      },
+      "pump": {
+        "n_videos": 95,
+        "pct": 12.47,
+        "duration": {
+          "n": 95,
+          "median": 509,
+          "mean": 525.63,
+          "min": 188,
+          "max": 929
+        },
+        "chars": {
+          "n": 95,
+          "median": 2684,
+          "mean": 2821.27,
+          "min": 956,
+          "max": 5560
+        },
+        "per_1k_chars": {
+          "hedge": 8.589,
+          "conditional_if": 4.858,
+          "certainty": 1.198,
+          "subj_strength": 0.951,
+          "subj_weakness": 0.601,
+          "patience_rest": 0.246,
+          "emotion": 0.313,
+          "chase": 0.187,
+          "stoploss_all": 1.224,
+          "stoploss_liquidity": 0.526,
+          "stoploss_placement": 0.153,
+          "target_tp": 0.806,
+          "wrong_admit": 0.03
+        }
+      },
+      "chop": {
+        "n_videos": 180,
+        "pct": 23.62,
+        "duration": {
+          "n": 180,
+          "median": 361.5,
+          "mean": 383.26,
+          "min": 128,
+          "max": 1039
+        },
+        "chars": {
+          "n": 180,
+          "median": 1957.0,
+          "mean": 2080.93,
+          "min": 688,
+          "max": 5660
+        },
+        "per_1k_chars": {
+          "hedge": 9.878,
+          "conditional_if": 5.582,
+          "certainty": 0.929,
+          "subj_strength": 0.67,
+          "subj_weakness": 0.398,
+          "patience_rest": 0.395,
+          "emotion": 0.27,
+          "chase": 0.174,
+          "stoploss_all": 1.311,
+          "stoploss_liquidity": 0.574,
+          "stoploss_placement": 0.251,
+          "target_tp": 0.502,
+          "wrong_admit": 0.045
+        }
+      },
+      "normal": {
+        "n_videos": 405,
+        "pct": 53.15,
+        "duration": {
+          "n": 405,
+          "median": 395,
+          "mean": 423.1,
+          "min": 87,
+          "max": 1129
+        },
+        "chars": {
+          "n": 405,
+          "median": 2084,
+          "mean": 2261.56,
+          "min": 501,
+          "max": 6377
+        },
+        "per_1k_chars": {
+          "hedge": 9.623,
+          "conditional_if": 5.505,
+          "certainty": 0.986,
+          "subj_strength": 0.7,
+          "subj_weakness": 0.409,
+          "patience_rest": 0.27,
+          "emotion": 0.369,
+          "chase": 0.194,
+          "stoploss_all": 1.24,
+          "stoploss_liquidity": 0.522,
+          "stoploss_placement": 0.205,
+          "target_tp": 0.656,
+          "wrong_admit": 0.014
+        }
+      }
+    },
+    "spearman": {
+      "n": 762,
+      "abs_pre24h_vs_duration_sec": 0.2852,
+      "pre24h_vs_duration_sec": 0.0461,
+      "pre24h_vs_hedge_per1k": -0.102,
+      "pre24h_vs_certainty_per1k": 0.0408,
+      "pre24h_vs_patience_rest_per1k": -0.1014,
+      "pre24h_vs_emotion_per1k": -0.0375,
+      "abs_pre24h_vs_emotion_per1k": 0.1273,
+      "abs_pre24h_vs_hedge_per1k": -0.1751
+    },
+    "lexicon_patterns": {
+      "hedge": "可能|好像|似乎|我會覺得|我覺得|應該|有一點|或許",
+      "conditional_if": "如果",
+      "certainty": "一定|肯定|必然|絕對|毫無疑問",
+      "probability_word": "概率",
+      "subj_strength": "強勢",
+      "subj_weakness": "頹勢|弱勢",
+      "divergence": "背離",
+      "orderflow": "盤口",
+      "stoploss_all": "止損",
+      "stoploss_liquidity": "(打掉|獵殺|拿掉|清掃|掃掉|打一下|掃除|清掉|收割).{0,6}止損|止損.{0,6}(打掉|被打|獵殺|流動性|給它打|拿掉|打一下)|(上方|下方|上面|下面|這一帶的|這邊的)(的)?止損",
+      "stoploss_placement": "止損(放|設|設定|位|點)|設定?.{0,4}止損|放.{0,4}止損|止損離場",
+      "target_tp": "止盈|目標",
+      "position": "倉位",
+      "my_trade": "我的.{0,6}倉位|我.{0,4}(開|平|止盈|持有).{0,8}倉位|我.{0,3}(平掉|止盈了|開了)",
+      "liquidity": "流動性",
+      "retail": "散戶",
+      "chase": "追多|追空",
+      "trapped": "被套|套牢",
+      "mainforce": "主力|莊家|做市商",
+      "trap": "陷阱|誘多|誘空|誘惑|迷惑",
+      "knife_bottom": "接飛刀|抄底|摸頂",
+      "patience_rest": "耐心|休息|少做|不做|按兵不動|觀望",
+      "emotion": "情緒|心態|貪婪|恐懼|FOMO|fomo|恐慌",
+      "community": "社群|discord|Discord|會員",
+      "exchange_promo": "交易所|注冊|註冊",
+      "wrong_admit": "打臉|過時|做錯|判斷錯|分析錯|出錯",
+      "personal_life": "睡覺|睡不著|感冒|生病|假期|放假|聖誕|春節|過年|度假|嗓子|旅行|旅遊|家人|老婆",
+      "disclaimer_ref": "僅供|參考",
+      "yesterday_ref": "昨天|前天",
+      "yesterday_self": "昨天(的)?(行情)?(更新|節目)?(中|裡|里)?(我|我們)|昨天我|昨天.{0,4}提醒",
+      "range_mid": "中間段|中間地帶",
+      "sweep_reclaim": "跌破.{0,6}收回|假跌破|破底翻",
+      "fake_breakout": "假突破",
+      "fib": "0\\.618|0\\.66|斐波那契|黃金分割",
+      "volume_profile": "POC|VAH|VAL|成交量分布",
+      "gap": "空缺|缺口",
+      "funding": "資金費率|資金费率"
+    },
+    "lexicon_stats": {
+      "hedge": {
+        "total": 16740,
+        "videos": 762,
+        "video_pct": 100.0,
+        "per_video_mean": 21.97,
+        "per_1k_all": 9.464,
+        "year_counts": {
+          "2024": 5442,
+          "2025": 5475,
+          "2026": 5823
+        },
+        "year_per_1k": {
+          "2024": 9.193,
+          "2025": 9.734,
+          "2026": 9.478
+        }
+      },
+      "conditional_if": {
+        "total": 9567,
+        "videos": 761,
+        "video_pct": 99.87,
+        "per_video_mean": 12.56,
+        "per_1k_all": 5.409,
+        "year_counts": {
+          "2024": 2876,
+          "2025": 3269,
+          "2026": 3422
+        },
+        "year_per_1k": {
+          "2024": 4.858,
+          "2025": 5.812,
+          "2026": 5.57
+        }
+      },
+      "certainty": {
+        "total": 1808,
+        "videos": 618,
+        "video_pct": 81.1,
+        "per_video_mean": 2.37,
+        "per_1k_all": 1.022,
+        "year_counts": {
+          "2024": 664,
+          "2025": 563,
+          "2026": 581
+        },
+        "year_per_1k": {
+          "2024": 1.122,
+          "2025": 1.001,
+          "2026": 0.946
+        }
+      },
+      "probability_word": {
+        "total": 615,
+        "videos": 322,
+        "video_pct": 42.26,
+        "per_video_mean": 0.81,
+        "per_1k_all": 0.348,
+        "year_counts": {
+          "2024": 221,
+          "2025": 185,
+          "2026": 209
+        },
+        "year_per_1k": {
+          "2024": 0.373,
+          "2025": 0.329,
+          "2026": 0.34
+        }
+      },
+      "subj_strength": {
+        "total": 1356,
+        "videos": 475,
+        "video_pct": 62.34,
+        "per_video_mean": 1.78,
+        "per_1k_all": 0.767,
+        "year_counts": {
+          "2024": 573,
+          "2025": 321,
+          "2026": 462
+        },
+        "year_per_1k": {
+          "2024": 0.968,
+          "2025": 0.571,
+          "2026": 0.752
+        }
+      },
+      "subj_weakness": {
+        "total": 761,
+        "videos": 365,
+        "video_pct": 47.9,
+        "per_video_mean": 1.0,
+        "per_1k_all": 0.43,
+        "year_counts": {
+          "2024": 320,
+          "2025": 220,
+          "2026": 221
+        },
+        "year_per_1k": {
+          "2024": 0.541,
+          "2025": 0.391,
+          "2026": 0.36
+        }
+      },
+      "divergence": {
+        "total": 510,
+        "videos": 202,
+        "video_pct": 26.51,
+        "per_video_mean": 0.67,
+        "per_1k_all": 0.288,
+        "year_counts": {
+          "2024": 145,
+          "2025": 154,
+          "2026": 211
+        },
+        "year_per_1k": {
+          "2024": 0.245,
+          "2025": 0.274,
+          "2026": 0.343
+        }
+      },
+      "orderflow": {
+        "total": 940,
+        "videos": 358,
+        "video_pct": 46.98,
+        "per_video_mean": 1.23,
+        "per_1k_all": 0.531,
+        "year_counts": {
+          "2024": 385,
+          "2025": 258,
+          "2026": 297
+        },
+        "year_per_1k": {
+          "2024": 0.65,
+          "2025": 0.459,
+          "2026": 0.483
+        }
+      },
+      "stoploss_all": {
+        "total": 2170,
+        "videos": 584,
+        "video_pct": 76.64,
+        "per_video_mean": 2.85,
+        "per_1k_all": 1.227,
+        "year_counts": {
+          "2024": 716,
+          "2025": 762,
+          "2026": 692
+        },
+        "year_per_1k": {
+          "2024": 1.209,
+          "2025": 1.355,
+          "2026": 1.126
+        }
+      },
+      "stoploss_liquidity": {
+        "total": 918,
+        "videos": 398,
+        "video_pct": 52.23,
+        "per_video_mean": 1.2,
+        "per_1k_all": 0.519,
+        "year_counts": {
+          "2024": 286,
+          "2025": 337,
+          "2026": 295
+        },
+        "year_per_1k": {
+          "2024": 0.483,
+          "2025": 0.599,
+          "2026": 0.48
+        }
+      },
+      "stoploss_placement": {
+        "total": 352,
+        "videos": 231,
+        "video_pct": 30.31,
+        "per_video_mean": 0.46,
+        "per_1k_all": 0.199,
+        "year_counts": {
+          "2024": 124,
+          "2025": 125,
+          "2026": 103
+        },
+        "year_per_1k": {
+          "2024": 0.209,
+          "2025": 0.222,
+          "2026": 0.168
+        }
+      },
+      "target_tp": {
+        "total": 1131,
+        "videos": 422,
+        "video_pct": 55.38,
+        "per_video_mean": 1.48,
+        "per_1k_all": 0.639,
+        "year_counts": {
+          "2024": 510,
+          "2025": 308,
+          "2026": 313
+        },
+        "year_per_1k": {
+          "2024": 0.861,
+          "2025": 0.548,
+          "2026": 0.509
+        }
+      },
+      "position": {
+        "total": 675,
+        "videos": 322,
+        "video_pct": 42.26,
+        "per_video_mean": 0.89,
+        "per_1k_all": 0.382,
+        "year_counts": {
+          "2024": 198,
+          "2025": 228,
+          "2026": 249
+        },
+        "year_per_1k": {
+          "2024": 0.334,
+          "2025": 0.405,
+          "2026": 0.405
+        }
+      },
+      "my_trade": {
+        "total": 59,
+        "videos": 46,
+        "video_pct": 6.04,
+        "per_video_mean": 0.08,
+        "per_1k_all": 0.033,
+        "year_counts": {
+          "2024": 17,
+          "2025": 29,
+          "2026": 13
+        },
+        "year_per_1k": {
+          "2024": 0.029,
+          "2025": 0.052,
+          "2026": 0.021
+        }
+      },
+      "liquidity": {
+        "total": 508,
+        "videos": 235,
+        "video_pct": 30.84,
+        "per_video_mean": 0.67,
+        "per_1k_all": 0.287,
+        "year_counts": {
+          "2024": 104,
+          "2025": 212,
+          "2026": 192
+        },
+        "year_per_1k": {
+          "2024": 0.176,
+          "2025": 0.377,
+          "2026": 0.313
+        }
+      },
+      "retail": {
+        "total": 109,
+        "videos": 66,
+        "video_pct": 8.66,
+        "per_video_mean": 0.14,
+        "per_1k_all": 0.062,
+        "year_counts": {
+          "2024": 14,
+          "2025": 18,
+          "2026": 77
+        },
+        "year_per_1k": {
+          "2024": 0.024,
+          "2025": 0.032,
+          "2026": 0.125
+        }
+      },
+      "chase": {
+        "total": 364,
+        "videos": 177,
+        "video_pct": 23.23,
+        "per_video_mean": 0.48,
+        "per_1k_all": 0.206,
+        "year_counts": {
+          "2024": 109,
+          "2025": 75,
+          "2026": 180
+        },
+        "year_per_1k": {
+          "2024": 0.184,
+          "2025": 0.133,
+          "2026": 0.293
+        }
+      },
+      "trapped": {
+        "total": 160,
+        "videos": 124,
+        "video_pct": 16.27,
+        "per_video_mean": 0.21,
+        "per_1k_all": 0.09,
+        "year_counts": {
+          "2024": 62,
+          "2025": 42,
+          "2026": 56
+        },
+        "year_per_1k": {
+          "2024": 0.105,
+          "2025": 0.075,
+          "2026": 0.091
+        }
+      },
+      "mainforce": {
+        "total": 33,
+        "videos": 25,
+        "video_pct": 3.28,
+        "per_video_mean": 0.04,
+        "per_1k_all": 0.019,
+        "year_counts": {
+          "2024": 1,
+          "2025": 7,
+          "2026": 25
+        },
+        "year_per_1k": {
+          "2024": 0.002,
+          "2025": 0.012,
+          "2026": 0.041
+        }
+      },
+      "trap": {
+        "total": 343,
+        "videos": 183,
+        "video_pct": 24.02,
+        "per_video_mean": 0.45,
+        "per_1k_all": 0.194,
+        "year_counts": {
+          "2024": 128,
+          "2025": 121,
+          "2026": 94
+        },
+        "year_per_1k": {
+          "2024": 0.216,
+          "2025": 0.215,
+          "2026": 0.153
+        }
+      },
+      "knife_bottom": {
+        "total": 212,
+        "videos": 80,
+        "video_pct": 10.5,
+        "per_video_mean": 0.28,
+        "per_1k_all": 0.12,
+        "year_counts": {
+          "2024": 10,
+          "2025": 42,
+          "2026": 160
+        },
+        "year_per_1k": {
+          "2024": 0.017,
+          "2025": 0.075,
+          "2026": 0.26
+        }
+      },
+      "patience_rest": {
+        "total": 528,
+        "videos": 314,
+        "video_pct": 41.21,
+        "per_video_mean": 0.69,
+        "per_1k_all": 0.299,
+        "year_counts": {
+          "2024": 235,
+          "2025": 160,
+          "2026": 133
+        },
+        "year_per_1k": {
+          "2024": 0.397,
+          "2025": 0.284,
+          "2026": 0.216
+        }
+      },
+      "emotion": {
+        "total": 646,
+        "videos": 255,
+        "video_pct": 33.46,
+        "per_video_mean": 0.85,
+        "per_1k_all": 0.365,
+        "year_counts": {
+          "2024": 229,
+          "2025": 203,
+          "2026": 214
+        },
+        "year_per_1k": {
+          "2024": 0.387,
+          "2025": 0.361,
+          "2026": 0.348
+        }
+      },
+      "community": {
+        "total": 1061,
+        "videos": 478,
+        "video_pct": 62.73,
+        "per_video_mean": 1.39,
+        "per_1k_all": 0.6,
+        "year_counts": {
+          "2024": 400,
+          "2025": 325,
+          "2026": 336
+        },
+        "year_per_1k": {
+          "2024": 0.676,
+          "2025": 0.578,
+          "2026": 0.547
+        }
+      },
+      "exchange_promo": {
+        "total": 1629,
+        "videos": 574,
+        "video_pct": 75.33,
+        "per_video_mean": 2.14,
+        "per_1k_all": 0.921,
+        "year_counts": {
+          "2024": 629,
+          "2025": 671,
+          "2026": 329
+        },
+        "year_per_1k": {
+          "2024": 1.063,
+          "2025": 1.193,
+          "2026": 0.536
+        }
+      },
+      "wrong_admit": {
+        "total": 50,
+        "videos": 32,
+        "video_pct": 4.2,
+        "per_video_mean": 0.07,
+        "per_1k_all": 0.028,
+        "year_counts": {
+          "2024": 8,
+          "2025": 18,
+          "2026": 24
+        },
+        "year_per_1k": {
+          "2024": 0.014,
+          "2025": 0.032,
+          "2026": 0.039
+        }
+      },
+      "personal_life": {
+        "total": 159,
+        "videos": 71,
+        "video_pct": 9.32,
+        "per_video_mean": 0.21,
+        "per_1k_all": 0.09,
+        "year_counts": {
+          "2024": 38,
+          "2025": 50,
+          "2026": 71
+        },
+        "year_per_1k": {
+          "2024": 0.064,
+          "2025": 0.089,
+          "2026": 0.116
+        }
+      },
+      "disclaimer_ref": {
+        "total": 105,
+        "videos": 74,
+        "video_pct": 9.71,
+        "per_video_mean": 0.14,
+        "per_1k_all": 0.059,
+        "year_counts": {
+          "2024": 43,
+          "2025": 26,
+          "2026": 36
+        },
+        "year_per_1k": {
+          "2024": 0.073,
+          "2025": 0.046,
+          "2026": 0.059
+        }
+      },
+      "yesterday_ref": {
+        "total": 1488,
+        "videos": 515,
+        "video_pct": 67.59,
+        "per_video_mean": 1.95,
+        "per_1k_all": 0.841,
+        "year_counts": {
+          "2024": 617,
+          "2025": 452,
+          "2026": 419
+        },
+        "year_per_1k": {
+          "2024": 1.042,
+          "2025": 0.804,
+          "2026": 0.682
+        }
+      },
+      "yesterday_self": {
+        "total": 182,
+        "videos": 140,
+        "video_pct": 18.37,
+        "per_video_mean": 0.24,
+        "per_1k_all": 0.103,
+        "year_counts": {
+          "2024": 74,
+          "2025": 44,
+          "2026": 64
+        },
+        "year_per_1k": {
+          "2024": 0.125,
+          "2025": 0.078,
+          "2026": 0.104
+        }
+      },
+      "range_mid": {
+        "total": 112,
+        "videos": 54,
+        "video_pct": 7.09,
+        "per_video_mean": 0.15,
+        "per_1k_all": 0.063,
+        "year_counts": {
+          "2024": 20,
+          "2025": 14,
+          "2026": 78
+        },
+        "year_per_1k": {
+          "2024": 0.034,
+          "2025": 0.025,
+          "2026": 0.127
+        }
+      },
+      "sweep_reclaim": {
+        "total": 1451,
+        "videos": 516,
+        "video_pct": 67.72,
+        "per_video_mean": 1.9,
+        "per_1k_all": 0.82,
+        "year_counts": {
+          "2024": 616,
+          "2025": 378,
+          "2026": 457
+        },
+        "year_per_1k": {
+          "2024": 1.041,
+          "2025": 0.672,
+          "2026": 0.744
+        }
+      },
+      "fake_breakout": {
+        "total": 1699,
+        "videos": 538,
+        "video_pct": 70.6,
+        "per_video_mean": 2.23,
+        "per_1k_all": 0.961,
+        "year_counts": {
+          "2024": 690,
+          "2025": 562,
+          "2026": 447
+        },
+        "year_per_1k": {
+          "2024": 1.166,
+          "2025": 0.999,
+          "2026": 0.728
+        }
+      },
+      "fib": {
+        "total": 1148,
+        "videos": 285,
+        "video_pct": 37.4,
+        "per_video_mean": 1.51,
+        "per_1k_all": 0.649,
+        "year_counts": {
+          "2024": 583,
+          "2025": 361,
+          "2026": 204
+        },
+        "year_per_1k": {
+          "2024": 0.985,
+          "2025": 0.642,
+          "2026": 0.332
+        }
+      },
+      "volume_profile": {
+        "total": 380,
+        "videos": 129,
+        "video_pct": 16.93,
+        "per_video_mean": 0.5,
+        "per_1k_all": 0.215,
+        "year_counts": {
+          "2024": 96,
+          "2025": 31,
+          "2026": 253
+        },
+        "year_per_1k": {
+          "2024": 0.162,
+          "2025": 0.055,
+          "2026": 0.412
+        }
+      },
+      "gap": {
+        "total": 2112,
+        "videos": 524,
+        "video_pct": 68.77,
+        "per_video_mean": 2.77,
+        "per_1k_all": 1.194,
+        "year_counts": {
+          "2024": 724,
+          "2025": 663,
+          "2026": 725
+        },
+        "year_per_1k": {
+          "2024": 1.223,
+          "2025": 1.179,
+          "2026": 1.18
+        }
+      },
+      "funding": {
+        "total": 1096,
+        "videos": 213,
+        "video_pct": 27.95,
+        "per_video_mean": 1.44,
+        "per_1k_all": 0.62,
+        "year_counts": {
+          "2024": 260,
+          "2025": 256,
+          "2026": 580
+        },
+        "year_per_1k": {
+          "2024": 0.439,
+          "2025": 0.455,
+          "2026": 0.944
+        }
+      }
+    }
+  },
+  "trade_plans_evolution": {
+    "2024": {
+      "n_videos": 256,
+      "n_plans_raw": 1299,
+      "n_plans_dedup": 1299,
+      "plans_per_video_mean": 5.07,
+      "ab_dedup_count": 314,
+      "ab_per_video_mean": 1.23,
+      "dual_dir_videos": 156,
+      "dual_dir_pct": 60.94,
+      "single_long_videos": 89,
+      "single_long_pct": 34.77,
+      "single_short_videos": 9,
+      "single_short_pct": 3.52,
+      "neutral_only_videos": 2,
+      "neutral_only_pct": 0.78,
+      "multi_tf_videos": 248,
+      "multi_tf_pct": 96.88,
+      "stop_price_raw_count": 2,
+      "stop_price_raw_pct": 0.154,
+      "target_price_raw_count": 128,
+      "target_price_raw_pct": 9.85,
+      "stop_price_dedup_count": 2,
+      "target_price_dedup_count": 128,
+      "family_raw": {
+        "F10_post_sweep_followthrough": 9,
+        "F1_sweep_reclaim_long": 214,
+        "F2_support_pullback_long": 178,
+        "F3_reclaim_level_long": 48,
+        "F4_resistance_short": 217,
+        "F5_range_fade": 4,
+        "F6_breakdown_continuation": 61,
+        "F7_exit_target_management": 17,
+        "F8_bias_filter_scenario": 448,
+        "F9_breakout_continuation_long": 103
+      },
+      "family_raw_pct": {
+        "F10_post_sweep_followthrough": 0.69,
+        "F1_sweep_reclaim_long": 16.47,
+        "F2_support_pullback_long": 13.7,
+        "F3_reclaim_level_long": 3.7,
+        "F4_resistance_short": 16.71,
+        "F5_range_fade": 0.31,
+        "F6_breakdown_continuation": 4.7,
+        "F7_exit_target_management": 1.31,
+        "F8_bias_filter_scenario": 34.49,
+        "F9_breakout_continuation_long": 7.93
+      },
+      "family_dedup": {
+        "F10_post_sweep_followthrough": 9,
+        "F1_sweep_reclaim_long": 214,
+        "F2_support_pullback_long": 178,
+        "F3_reclaim_level_long": 48,
+        "F4_resistance_short": 217,
+        "F5_range_fade": 4,
+        "F6_breakdown_continuation": 61,
+        "F7_exit_target_management": 17,
+        "F8_bias_filter_scenario": 448,
+        "F9_breakout_continuation_long": 103
+      },
+      "family_dedup_pct": {
+        "F10_post_sweep_followthrough": 0.69,
+        "F1_sweep_reclaim_long": 16.47,
+        "F2_support_pullback_long": 13.7,
+        "F3_reclaim_level_long": 3.7,
+        "F4_resistance_short": 16.71,
+        "F5_range_fade": 0.31,
+        "F6_breakdown_continuation": 4.7,
+        "F7_exit_target_management": 1.31,
+        "F8_bias_filter_scenario": 34.49,
+        "F9_breakout_continuation_long": 7.93
+      }
+    },
+    "2025": {
+      "n_videos": 256,
+      "n_plans_raw": 1238,
+      "n_plans_dedup": 1234,
+      "plans_per_video_mean": 4.84,
+      "ab_dedup_count": 260,
+      "ab_per_video_mean": 1.02,
+      "dual_dir_videos": 166,
+      "dual_dir_pct": 64.84,
+      "single_long_videos": 75,
+      "single_long_pct": 29.3,
+      "single_short_videos": 13,
+      "single_short_pct": 5.08,
+      "neutral_only_videos": 2,
+      "neutral_only_pct": 0.78,
+      "multi_tf_videos": 231,
+      "multi_tf_pct": 90.23,
+      "stop_price_raw_count": 0,
+      "stop_price_raw_pct": 0.0,
+      "target_price_raw_count": 90,
+      "target_price_raw_pct": 7.27,
+      "stop_price_dedup_count": 0,
+      "target_price_dedup_count": 90,
+      "family_raw": {
+        "F10_post_sweep_followthrough": 7,
+        "F1_sweep_reclaim_long": 167,
+        "F2_support_pullback_long": 101,
+        "F3_reclaim_level_long": 31,
+        "F4_resistance_short": 179,
+        "F5_range_fade": 2,
+        "F6_breakdown_continuation": 74,
+        "F7_exit_target_management": 21,
+        "F8_bias_filter_scenario": 568,
+        "F9_breakout_continuation_long": 88
+      },
+      "family_raw_pct": {
+        "F10_post_sweep_followthrough": 0.57,
+        "F1_sweep_reclaim_long": 13.49,
+        "F2_support_pullback_long": 8.16,
+        "F3_reclaim_level_long": 2.5,
+        "F4_resistance_short": 14.46,
+        "F5_range_fade": 0.16,
+        "F6_breakdown_continuation": 5.98,
+        "F7_exit_target_management": 1.7,
+        "F8_bias_filter_scenario": 45.88,
+        "F9_breakout_continuation_long": 7.11
+      },
+      "family_dedup": {
+        "F10_post_sweep_followthrough": 7,
+        "F1_sweep_reclaim_long": 166,
+        "F2_support_pullback_long": 101,
+        "F3_reclaim_level_long": 31,
+        "F4_resistance_short": 178,
+        "F5_range_fade": 2,
+        "F6_breakdown_continuation": 73,
+        "F7_exit_target_management": 21,
+        "F8_bias_filter_scenario": 567,
+        "F9_breakout_continuation_long": 88
+      },
+      "family_dedup_pct": {
+        "F10_post_sweep_followthrough": 0.57,
+        "F1_sweep_reclaim_long": 13.45,
+        "F2_support_pullback_long": 8.18,
+        "F3_reclaim_level_long": 2.51,
+        "F4_resistance_short": 14.42,
+        "F5_range_fade": 0.16,
+        "F6_breakdown_continuation": 5.92,
+        "F7_exit_target_management": 1.7,
+        "F8_bias_filter_scenario": 45.95,
+        "F9_breakout_continuation_long": 7.13
+      }
+    },
+    "2026": {
+      "n_videos": 250,
+      "n_plans_raw": 1116,
+      "n_plans_dedup": 1024,
+      "plans_per_video_mean": 4.46,
+      "ab_dedup_count": 379,
+      "ab_per_video_mean": 1.52,
+      "dual_dir_videos": 170,
+      "dual_dir_pct": 68.0,
+      "single_long_videos": 32,
+      "single_long_pct": 12.8,
+      "single_short_videos": 46,
+      "single_short_pct": 18.4,
+      "neutral_only_videos": 2,
+      "neutral_only_pct": 0.8,
+      "multi_tf_videos": 203,
+      "multi_tf_pct": 81.2,
+      "stop_price_raw_count": 3,
+      "stop_price_raw_pct": 0.269,
+      "target_price_raw_count": 159,
+      "target_price_raw_pct": 14.25,
+      "stop_price_dedup_count": 3,
+      "target_price_dedup_count": 129,
+      "family_raw": {
+        "F10_post_sweep_followthrough": 18,
+        "F1_sweep_reclaim_long": 141,
+        "F2_support_pullback_long": 99,
+        "F3_reclaim_level_long": 29,
+        "F4_resistance_short": 217,
+        "F5_range_fade": 14,
+        "F6_breakdown_continuation": 167,
+        "F7_exit_target_management": 26,
+        "F8_bias_filter_scenario": 365,
+        "F9_breakout_continuation_long": 40
+      },
+      "family_raw_pct": {
+        "F10_post_sweep_followthrough": 1.61,
+        "F1_sweep_reclaim_long": 12.63,
+        "F2_support_pullback_long": 8.87,
+        "F3_reclaim_level_long": 2.6,
+        "F4_resistance_short": 19.44,
+        "F5_range_fade": 1.25,
+        "F6_breakdown_continuation": 14.96,
+        "F7_exit_target_management": 2.33,
+        "F8_bias_filter_scenario": 32.71,
+        "F9_breakout_continuation_long": 3.58
+      },
+      "family_dedup": {
+        "F10_post_sweep_followthrough": 18,
+        "F1_sweep_reclaim_long": 132,
+        "F2_support_pullback_long": 94,
+        "F3_reclaim_level_long": 25,
+        "F4_resistance_short": 195,
+        "F5_range_fade": 12,
+        "F6_breakdown_continuation": 158,
+        "F7_exit_target_management": 26,
+        "F8_bias_filter_scenario": 325,
+        "F9_breakout_continuation_long": 39
+      },
+      "family_dedup_pct": {
+        "F10_post_sweep_followthrough": 1.76,
+        "F1_sweep_reclaim_long": 12.89,
+        "F2_support_pullback_long": 9.18,
+        "F3_reclaim_level_long": 2.44,
+        "F4_resistance_short": 19.04,
+        "F5_range_fade": 1.17,
+        "F6_breakdown_continuation": 15.43,
+        "F7_exit_target_management": 2.54,
+        "F8_bias_filter_scenario": 31.74,
+        "F9_breakout_continuation_long": 3.81
+      }
+    },
+    "all": {
+      "n_videos": 762,
+      "n_plans_raw": 3653,
+      "n_plans_dedup": 3557,
+      "plans_per_video_mean": 4.79,
+      "ab_dedup_count": 953,
+      "ab_per_video_mean": 1.25,
+      "dual_dir_videos": 492,
+      "dual_dir_pct": 64.57,
+      "single_long_videos": 196,
+      "single_long_pct": 25.72,
+      "single_short_videos": 68,
+      "single_short_pct": 8.92,
+      "neutral_only_videos": 6,
+      "neutral_only_pct": 0.79,
+      "multi_tf_videos": 682,
+      "multi_tf_pct": 89.5,
+      "stop_price_raw_count": 5,
+      "stop_price_raw_pct": 0.137,
+      "target_price_raw_count": 377,
+      "target_price_raw_pct": 10.32,
+      "stop_price_dedup_count": 5,
+      "target_price_dedup_count": 347,
+      "family_raw": {
+        "F10_post_sweep_followthrough": 34,
+        "F1_sweep_reclaim_long": 522,
+        "F2_support_pullback_long": 378,
+        "F3_reclaim_level_long": 108,
+        "F4_resistance_short": 613,
+        "F5_range_fade": 20,
+        "F6_breakdown_continuation": 302,
+        "F7_exit_target_management": 64,
+        "F8_bias_filter_scenario": 1381,
+        "F9_breakout_continuation_long": 231
+      },
+      "family_raw_pct": {
+        "F10_post_sweep_followthrough": 0.93,
+        "F1_sweep_reclaim_long": 14.29,
+        "F2_support_pullback_long": 10.35,
+        "F3_reclaim_level_long": 2.96,
+        "F4_resistance_short": 16.78,
+        "F5_range_fade": 0.55,
+        "F6_breakdown_continuation": 8.27,
+        "F7_exit_target_management": 1.75,
+        "F8_bias_filter_scenario": 37.8,
+        "F9_breakout_continuation_long": 6.32
+      },
+      "family_dedup": {
+        "F10_post_sweep_followthrough": 34,
+        "F1_sweep_reclaim_long": 512,
+        "F2_support_pullback_long": 373,
+        "F3_reclaim_level_long": 104,
+        "F4_resistance_short": 590,
+        "F5_range_fade": 18,
+        "F6_breakdown_continuation": 292,
+        "F7_exit_target_management": 64,
+        "F8_bias_filter_scenario": 1340,
+        "F9_breakout_continuation_long": 230
+      },
+      "family_dedup_pct": {
+        "F10_post_sweep_followthrough": 0.96,
+        "F1_sweep_reclaim_long": 14.39,
+        "F2_support_pullback_long": 10.49,
+        "F3_reclaim_level_long": 2.92,
+        "F4_resistance_short": 16.59,
+        "F5_range_fade": 0.51,
+        "F6_breakdown_continuation": 8.21,
+        "F7_exit_target_management": 1.8,
+        "F8_bias_filter_scenario": 37.67,
+        "F9_breakout_continuation_long": 6.47
+      }
+    }
+  },
+  "audit": {
+    "records_jsonl": {
+      "total": 762,
+      "full_count": 145,
+      "full_chrono_range": [
+        "TB-618",
+        "TB-762"
+      ],
+      "full_date_range_utc": [
+        "2026-06-02",
+        "2026-12-22"
+      ],
+      "meta_only_count": 617,
+      "meta_only_chrono_range": [
+        "TB-001",
+        "TB-617"
+      ],
+      "meta_only_date_range_utc": [
+        "2024-01-02",
+        "2026-06-01"
+      ],
+      "field_coverage": {
+        "analysis_methods": {
+          "present_all": 145,
+          "pct_all": 19.03,
+          "present_in_full_145": 145,
+          "pct_in_full_145": 100.0
+        },
+        "batch_id": {
+          "present_all": 762,
+          "pct_all": 100.0,
+          "present_in_full_145": 145,
+          "pct_in_full_145": 100.0
+        },
+        "bias": {
+          "present_all": 145,
+          "pct_all": 19.03,
+          "present_in_full_145": 145,
+          "pct_in_full_145": 100.0
+        },
+        "chrono_id": {
+          "present_all": 762,
+          "pct_all": 100.0,
+          "present_in_full_145": 145,
+          "pct_in_full_145": 100.0
+        },
+        "conviction_overall": {
+          "present_all": 145,
+          "pct_all": 19.03,
+          "present_in_full_145": 145,
+          "pct_in_full_145": 100.0
+        },
+        "freshness_check": {
+          "present_all": 762,
+          "pct_all": 100.0,
+          "present_in_full_145": 145,
+          "pct_in_full_145": 100.0
+        },
+        "logic_and_triggers": {
+          "present_all": 145,
+          "pct_all": 19.03,
+          "present_in_full_145": 145,
+          "pct_in_full_145": 100.0
+        },
+        "market_outcome": {
+          "present_all": 145,
+          "pct_all": 19.03,
+          "present_in_full_145": 145,
+          "pct_in_full_145": 100.0
+        },
+        "market_structure": {
+          "present_all": 145,
+          "pct_all": 19.03,
+          "present_in_full_145": 145,
+          "pct_in_full_145": 100.0
+        },
+        "meta": {
+          "present_all": 762,
+          "pct_all": 100.0,
+          "present_in_full_145": 145,
+          "pct_in_full_145": 100.0
+        },
+        "other_assets_mentioned": {
+          "present_all": 112,
+          "pct_all": 14.7,
+          "present_in_full_145": 112,
+          "pct_in_full_145": 77.24
+        },
+        "price_action": {
+          "present_all": 145,
+          "pct_all": 19.03,
+          "present_in_full_145": 145,
+          "pct_in_full_145": 100.0
+        },
+        "price_and_structure": {
+          "present_all": 145,
+          "pct_all": 19.03,
+          "present_in_full_145": 145,
+          "pct_in_full_145": 100.0
+        },
+        "published_date_pt": {
+          "present_all": 762,
+          "pct_all": 100.0,
+          "present_in_full_145": 145,
+          "pct_in_full_145": 100.0
+        },
+        "published_date_utc": {
+          "present_all": 762,
+          "pct_all": 100.0,
+          "present_in_full_145": 145,
+          "pct_in_full_145": 100.0
+        },
+        "structural_levels": {
+          "present_all": 145,
+          "pct_all": 19.03,
+          "present_in_full_145": 145,
+          "pct_in_full_145": 100.0
+        }
+      },
+      "full_conviction_dist": {
+        "条件观望": 117,
+        "明确方向": 27,
+        "模糊两头堵": 1
+      },
+      "meta_only_by_year": {
+        "2024": 256,
+        "2025": 256,
+        "2026": 105
+      },
+      "meta_only_by_regime": {
+        "pump": 82,
+        "normal": 328,
+        "dump": 66,
+        "chop": 141
+      },
+      "meta_only_videos_with_ab_plans": 417,
+      "meta_only_high_vol_dump_pump": 148
+    },
+    "trade_plans_jsonl": {
+      "n_raw": 3653,
+      "n_dedup_representative": 3557,
+      "n_distinct_setup_id": 3505,
+      "n_dup_representative_setup_ids": 40,
+      "dup_representative_extra_rows": 52,
+      "dup_representative_examples": [
+        [
+          "S_RAX_RANGE",
+          5
+        ],
+        [
+          "S_57H_RANGE",
+          4
+        ],
+        [
+          "S_PVH_62422_LINE_STRENGTH_CONFIRM",
+          3
+        ],
+        [
+          "S_MDQ_UPPER_68000_FAKE_MIDTERM_SHORT",
+          3
+        ],
+        [
+          "S_TOU_RANGE",
+          3
+        ],
+        [
+          "S_EXC_S2R",
+          3
+        ],
+        [
+          "S_AIJ_PARALLEL_HIGH",
+          3
+        ],
+        [
+          "S_IDUW_WAVE4_BOTTOM",
+          3
+        ],
+        [
+          "S_KKHY_1H_LOW_63700",
+          3
+        ],
+        [
+          "S_8SO_REBOUND_SWEEP_STOPS_RETEST_SR_FLIP_ADD_SHORT",
+          2
+        ],
+        [
+          "S_QE_KEY_LEVEL_SWEEP_THEN_DOWN",
+          2
+        ],
+        [
+          "S_FXK_UPPER_EDGE_FAKE_SHORT",
+          2
+        ],
+        [
+          "S_RA5_PARALLEL_LOW_SWEEP_REBOUND_LONG",
+          2
+        ],
+        [
+          "S_RKG_VACUUM_GAP_PULLBACK_LONG",
+          2
+        ],
+        [
+          "S_QCQ_76800_SWEEP_RECLAIM",
+          2
+        ]
+      ],
+      "missing": {
+        "trigger.level": {
+          "count": 2046,
+          "pct": 56.01
+        },
+        "trigger.zone": {
+          "count": 3514,
+          "pct": 96.19
+        },
+        "trigger.level_and_zone_both": {
+          "count": 1963,
+          "pct": 53.74
+        },
+        "his_exit.stop_price": {
+          "count": 3648,
+          "pct": 99.86
+        },
+        "entry_unspecified": {
+          "count": 1209,
+          "pct": 33.1
+        },
+        "his_exit.target_price": {
+          "count": 3276,
+          "pct": 89.68
+        },
+        "level_selection.frame": {
+          "count": 232,
+          "pct": 6.35
+        },
+        "frames_empty": {
+          "count": 4,
+          "pct": 0.11
+        }
+      },
+      "missing_frames_detail": [
+        {
+          "plan_id": "ok9v64MjpOM-P3",
+          "chrono_id": "TB-035",
+          "batch_id": "B36",
+          "published_date_utc": "2024-02-20",
+          "playbook_family": "F6_breakdown_continuation",
+          "direction": "short",
+          "setup_representative": true,
+          "quote_ts_sec": 385,
+          "level_selection_frame": null,
+          "grade": "C"
+        },
+        {
+          "plan_id": "E3y2oWGzqMI-P5",
+          "chrono_id": "TB-407",
+          "batch_id": "B17",
+          "published_date_utc": "2025-08-01",
+          "playbook_family": "F2_support_pullback_long",
+          "direction": "long",
+          "setup_representative": true,
+          "quote_ts_sec": 618,
+          "level_selection_frame": null,
+          "grade": "C"
+        },
+        {
+          "plan_id": "ok2B3yds9U0-P3",
+          "chrono_id": "TB-416",
+          "batch_id": "B17",
+          "published_date_utc": "2025-08-14",
+          "playbook_family": "F8_bias_filter_scenario",
+          "direction": "no_trade",
+          "setup_representative": true,
+          "quote_ts_sec": 200,
+          "level_selection_frame": null,
+          "grade": "D"
+        },
+        {
+          "plan_id": "XJkEhwUCeIE-P4",
+          "chrono_id": "TB-703",
+          "batch_id": "B02",
+          "published_date_utc": "2026-10-01",
+          "playbook_family": "F2_support_pullback_long",
+          "direction": "long",
+          "setup_representative": true,
+          "quote_ts_sec": 398,
+          "level_selection_frame": null,
+          "grade": "C"
+        }
+      ],
+      "price_outliers": {
+        "gt_25pct_field_hits": 3,
+        "gt_25pct_unique_plans": 2,
+        "gt_25pct_by_field": {
+          "trigger.level": 2,
+          "his_exit.target_price": 1
+        },
+        "gt_50pct_field_hits": 0,
+        "gt_50pct_unique_plans": 0,
+        "gt_50pct_by_field": {},
+        "top_30_largest_deviations": [
+          {
+            "plan_id": "WepiV_N78uY-P1",
+            "chrono_id": "TB-152",
+            "batch_id": "B30",
+            "published_date_utc": "2024-08-05",
+            "field": "trigger.level",
+            "value": 69300.0,
+            "publish_spot": 54039.11,
+            "dev_pct": 28.24,
+            "playbook_family": "F4_resistance_short",
+            "direction": "neutral",
+            "timeframe": "1W",
+            "setup_representative": true
+          },
+          {
+            "plan_id": "WepiV_N78uY-P1",
+            "chrono_id": "TB-152",
+            "batch_id": "B30",
+            "published_date_utc": "2024-08-05",
+            "field": "his_exit.target_price",
+            "value": 69300.0,
+            "publish_spot": 54039.11,
+            "dev_pct": 28.24,
+            "playbook_family": "F4_resistance_short",
+            "direction": "neutral",
+            "timeframe": "1W",
+            "setup_representative": true
+          },
+          {
+            "plan_id": "WepiV_N78uY-P4",
+            "chrono_id": "TB-152",
+            "batch_id": "B30",
+            "published_date_utc": "2024-08-05",
+            "field": "trigger.level",
+            "value": 69300.0,
+            "publish_spot": 54039.11,
+            "dev_pct": 28.24,
+            "playbook_family": "F8_bias_filter_scenario",
+            "direction": "neutral",
+            "timeframe": "1W",
+            "setup_representative": true
+          }
+        ]
+      },
+      "direction_family_conflicts": {
+        "hard_conflict_count": 17,
+        "hard_conflict_by_type": {
+          "short_family_vs_long_dir": 10,
+          "long_family_vs_short_dir": 7
+        },
+        "hard_conflicts_by_family": {
+          "F4_resistance_short": 9,
+          "F1_sweep_reclaim_long": 3,
+          "F6_breakdown_continuation": 1,
+          "F3_reclaim_level_long": 2,
+          "F2_support_pullback_long": 2
+        },
+        "hard_conflicts_sample": [
+          {
+            "plan_id": "pbZzQFfXnDE-P6",
+            "chrono_id": "TB-069",
+            "batch_id": "B35",
+            "published_date_utc": "2024-04-08",
+            "playbook_family": "F4_resistance_short",
+            "playbook_type": "range_high_reject_or_takeprofit",
+            "direction": "long_bias",
+            "setup_representative": true,
+            "conflict_type": "short_family_vs_long_dir",
+            "quote": "我會考慮做一些止盈甚至做空去對沖"
+          },
+          {
+            "plan_id": "RjszxAbSteY-P3",
+            "chrono_id": "TB-089",
+            "batch_id": "B34",
+            "published_date_utc": "2024-05-06",
+            "playbook_family": "F4_resistance_short",
+            "playbook_type": "range_high_reject_or_takeprofit",
+            "direction": "long_bias",
+            "setup_representative": true,
+            "conflict_type": "short_family_vs_long_dir",
+            "quote": "如果說任何時候回調再來測試下面這一帶我依然認為有可能嘗試去加倉做多"
+          },
+          {
+            "plan_id": "XFbraTIh5t0-P5",
+            "chrono_id": "TB-229",
+            "batch_id": "B27",
+            "published_date_utc": "2024-11-25",
+            "playbook_family": "F1_sweep_reclaim_long",
+            "playbook_type": "sweep_reclaim_parallel_lows",
+            "direction": "short_bias",
+            "setup_representative": true,
+            "conflict_type": "long_family_vs_short_dir",
+            "quote": "這個時候我們要留意的是，市場框架它發生了轉變，而且是第一次發生了轉變"
+          },
+          {
+            "plan_id": "sz78hNrk6Vg-P2",
+            "chrono_id": "TB-267",
+            "batch_id": "B24",
+            "published_date_utc": "2025-01-15",
+            "playbook_family": "F4_resistance_short",
+            "playbook_type": "sweep_reject_prior_high",
+            "direction": "long",
+            "setup_representative": true,
+            "conflict_type": "short_family_vs_long_dir",
+            "quote": "如果說它跌回來是一個很正常的，因爲上面有平行的頂部，獵殺一下止損，來回補這樣的一個缺口"
+          },
+          {
+            "plan_id": "rp9tZshGOJQ-P2",
+            "chrono_id": "TB-284",
+            "batch_id": "B23",
+            "published_date_utc": "2025-02-07",
+            "playbook_family": "F4_resistance_short",
+            "playbook_type": "range_high_reject_or_takeprofit",
+            "direction": "long",
+            "setup_representative": true,
+            "conflict_type": "short_family_vs_long_dir",
+            "quote": "然後把你的止損放在你的開倉價的上面，不管接下來怎麼走，對你來說都是一筆成功的交易"
+          },
+          {
+            "plan_id": "ZF13wcTSY8c-P7",
+            "chrono_id": "TB-371",
+            "batch_id": "B19",
+            "published_date_utc": "2025-06-13",
+            "playbook_family": "F6_breakdown_continuation",
+            "playbook_type": "breakdown_continuation",
+            "direction": "long",
+            "setup_representative": true,
+            "conflict_type": "short_family_vs_long_dir",
+            "quote": "第二個如果說不能成功把下面的這一帶跌破的話我們果斷的撤一下然後再找更低的位置去做c浪的反彈"
+          },
+          {
+            "plan_id": "X1xGvm8QktM-P2",
+            "chrono_id": "TB-379",
+            "batch_id": "B19",
+            "published_date_utc": "2025-06-24",
+            "playbook_family": "F4_resistance_short",
+            "playbook_type": "range_high_reject_or_takeprofit",
+            "direction": "long",
+            "setup_representative": true,
+            "conflict_type": "short_family_vs_long_dir",
+            "quote": "當然了如果說你謹慎起見的話就在前面這個高點的上方去做一些階段性的止盈"
+          },
+          {
+            "plan_id": "8nwKVrHVpp4-P2",
+            "chrono_id": "TB-391",
+            "batch_id": "B18",
+            "published_date_utc": "2025-07-10",
+            "playbook_family": "F4_resistance_short",
+            "playbook_type": "range_high_reject_or_takeprofit",
+            "direction": "long",
+            "setup_representative": true,
+            "conflict_type": "short_family_vs_long_dir",
+            "quote": "任何時候落袋為安錢才真的是你的對不對"
+          },
+          {
+            "plan_id": "pJoTBCUNVp8-P7",
+            "chrono_id": "TB-488",
+            "batch_id": "B13",
+            "published_date_utc": "2025-11-24",
+            "playbook_family": "F4_resistance_short",
+            "playbook_type": "range_high_reject_or_takeprofit",
+            "direction": "long",
+            "setup_representative": true,
+            "conflict_type": "short_family_vs_long_dir",
+            "quote": "那麼做多到一個什麼樣的位置呢暫時我是有兩個非常明確的地方那麼一個就是前面的這一帶為什麼因為這是一個支撐阻力互換位對不對……所以我是非常留意前面這條線"
+          },
+          {
+            "plan_id": "tYTZz5mUzwA-P2",
+            "chrono_id": "TB-489",
+            "batch_id": "B13",
+            "published_date_utc": "2025-11-25",
+            "playbook_family": "F4_resistance_short",
+            "playbook_type": "rebound_retest_resistance",
+            "direction": "long_bias",
+            "setup_representative": true,
+            "conflict_type": "short_family_vs_long_dir",
+            "quote": "那麼這更高一些的位置有可能會來到這樣的一些地方因為這一帶是前面的低點那麼現在就成了支撐阻力互換位……那麼反彈到這邊的時候才是我最留意的一個位置因為支撐阻力互換"
+          },
+          {
+            "plan_id": "Ien0VRxBwQw-P3",
+            "chrono_id": "TB-490",
+            "batch_id": "B13",
+            "published_date_utc": "2025-11-26",
+            "playbook_family": "F4_resistance_short",
+            "playbook_type": "sweep_reject_prior_high",
+            "direction": "long_bias",
+            "setup_representative": true,
+            "conflict_type": "short_family_vs_long_dir",
+            "quote": "我做出一個判斷我會認為它有可能會在這邊盤整一段時間然後還是會繼續往上漲把這一帶給它突破目前來看毫無疑問這邊的一個小區域它形成了一個空頭的陷阱"
+          },
+          {
+            "plan_id": "RQ3KxYhLsEc-P3",
+            "chrono_id": "TB-504",
+            "batch_id": "B12",
+            "published_date_utc": "2025-12-16",
+            "playbook_family": "F1_sweep_reclaim_long",
+            "playbook_type": "sweep_reclaim_range_low",
+            "direction": "short_bias",
+            "setup_representative": true,
+            "conflict_type": "long_family_vs_short_dir",
+            "quote": "尤其是前面這一帶的低點你可以看到支撐阻力互換位很多人在這邊去做空為什麼不把這樣一些空頭的支撐給它打掉然後再往下面跌呢實際上我是覺得這是可能性比較大的一種"
+          },
+          {
+            "plan_id": "KKuURzQQ5pg-P1",
+            "chrono_id": "TB-509",
+            "batch_id": "B12",
+            "published_date_utc": "2025-12-24",
+            "playbook_family": "F1_sweep_reclaim_long",
+            "playbook_type": "sweep_reclaim_prior_low",
+            "direction": "short_bias",
+            "setup_representative": true,
+            "conflict_type": "long_family_vs_short_dir",
+            "quote": "我是更加的傾向於它有可能往下面來把前面低點打掉前面低點打掉然後再來往上面突破下降趨勢線"
+          },
+          {
+            "plan_id": "RyofdKMaZUY-P1",
+            "chrono_id": "TB-535",
+            "batch_id": "B11",
+            "published_date_utc": "2026-02-04",
+            "playbook_family": "F3_reclaim_level_long",
+            "playbook_type": "reclaim_broken_level",
+            "direction": "short",
+            "setup_representative": true,
+            "conflict_type": "long_family_vs_short_dir",
+            "quote": "比特幣仍然是在前面的低點的下方目前來說並沒有站回去那麼唯一可以做多的機會就是站回到這個上面去否則的話它仍然是在順暢下跌的路徑中"
+          },
+          {
+            "plan_id": "PVhAyO1N1Y0-P1",
+            "chrono_id": "TB-621",
+            "batch_id": "B07",
+            "published_date_utc": "2026-06-05",
+            "playbook_family": "F3_reclaim_level_long",
+            "playbook_type": "reclaim_broken_level",
+            "direction": "short_bias",
+            "setup_representative": true,
+            "conflict_type": "long_family_vs_short_dir",
+            "quote": "如果說它任何時候往上面突破這條線那我會認為它有可能出現了小級別的強勢但是並沒有"
+          },
+          {
+            "plan_id": "s2PEcdxTVmI-P3",
+            "chrono_id": "TB-668",
+            "batch_id": "B04",
+            "published_date_utc": "2026-08-13",
+            "playbook_family": "F2_support_pullback_long",
+            "playbook_type": "prior_low_retest_strength",
+            "direction": "short_bias",
+            "setup_representative": true,
+            "conflict_type": "long_family_vs_short_dir",
+            "quote": "那麼日線級別來說好像不斷不斷的往下測試前面這一帶的低點"
+          },
+          {
+            "plan_id": "DNlvzWKtJ_0-P3",
+            "chrono_id": "TB-698",
+            "batch_id": "B03",
+            "published_date_utc": "2026-09-24",
+            "playbook_family": "F2_support_pullback_long",
+            "playbook_type": "pattern_at_level",
+            "direction": "short_bias",
+            "setup_representative": true,
+            "conflict_type": "long_family_vs_short_dir",
+            "quote": "我會認為如果說這邊完成死叉，而且這邊好像盤整得有點費勁，然後在這邊做這種M的，這樣一個小頭部的感覺，我會覺得可能會開啟下跌，做出這個二浪的回調"
+          }
+        ],
+        "soft_neutral_in_directional_family_count": 41,
+        "soft_by_family": {
+          "F4_resistance_short": 26,
+          "F6_breakdown_continuation": 2,
+          "F1_sweep_reclaim_long": 5,
+          "F2_support_pullback_long": 7,
+          "F3_reclaim_level_long": 1
+        }
+      },
+      "top_15_repeated_setups": [
+        {
+          "setup_id": "S_MDQ_UPPER_68000_FAKE_MIDTERM_SHORT",
+          "count": 14,
+          "rep_count": 3,
+          "date_min": "2026-07-13",
+          "date_max": "2026-08-10",
+          "batches": [
+            "B04",
+            "B05"
+          ],
+          "families": [
+            "F4_resistance_short"
+          ],
+          "example_plan_id": "Eud8Ocp6zVA-P5"
+        },
+        {
+          "setup_id": "S_QE_REBOUND_TO_68000",
+          "count": 13,
+          "rep_count": 1,
+          "date_min": "2026-06-10",
+          "date_max": "2026-07-07",
+          "batches": [
+            "B05",
+            "B06"
+          ],
+          "families": [
+            "F8_bias_filter_scenario"
+          ],
+          "example_plan_id": "LlyHbvGngjM-P4"
+        },
+        {
+          "setup_id": "S_ZG2_UPPER_68000_TARGET",
+          "count": 10,
+          "rep_count": 1,
+          "date_min": "2026-07-20",
+          "date_max": "2026-08-05",
+          "batches": [
+            "B04",
+            "B05"
+          ],
+          "families": [
+            "F8_bias_filter_scenario"
+          ],
+          "example_plan_id": "sivUcit77Ro-P2"
+        },
+        {
+          "setup_id": "S_JJB_LINE_ABOVE_NO_SHORT",
+          "count": 9,
+          "rep_count": 1,
+          "date_min": "2026-04-17",
+          "date_max": "2026-05-12",
+          "batches": [
+            "B07",
+            "B08"
+          ],
+          "families": [
+            "F8_bias_filter_scenario"
+          ],
+          "example_plan_id": "4ocT0NjkDuE-P1"
+        },
+        {
+          "setup_id": "S_RAX_RANGE",
+          "count": 6,
+          "rep_count": 5,
+          "date_min": "2026-10-02",
+          "date_max": "2026-10-02",
+          "batches": [
+            "B02"
+          ],
+          "families": [
+            "F1_sweep_reclaim_long",
+            "F4_resistance_short",
+            "F5_range_fade",
+            "F6_breakdown_continuation",
+            "F8_bias_filter_scenario"
+          ],
+          "example_plan_id": "rAXyv3Vtm7U-P1"
+        },
+        {
+          "setup_id": "S_57H_RANGE",
+          "count": 5,
+          "rep_count": 4,
+          "date_min": "2026-10-07",
+          "date_max": "2026-10-07",
+          "batches": [
+            "B02"
+          ],
+          "families": [
+            "F1_sweep_reclaim_long",
+            "F4_resistance_short",
+            "F5_range_fade",
+            "F6_breakdown_continuation"
+          ],
+          "example_plan_id": "57HpmjvhEwc-P1"
+        },
+        {
+          "setup_id": "S_PARALLEL_57350",
+          "count": 5,
+          "rep_count": 2,
+          "date_min": "2026-11-30",
+          "date_max": "2026-12-03",
+          "batches": [
+            "B01"
+          ],
+          "families": [
+            "F1_sweep_reclaim_long",
+            "F6_breakdown_continuation"
+          ],
+          "example_plan_id": "5eRw7dzcrFg-P2"
+        },
+        {
+          "setup_id": "S_QE_KEY_LEVEL_SWEEP_THEN_DOWN",
+          "count": 4,
+          "rep_count": 2,
+          "date_min": "2026-06-15",
+          "date_max": "2026-07-07",
+          "batches": [
+            "B05",
+            "B06"
+          ],
+          "families": [
+            "F4_resistance_short",
+            "F8_bias_filter_scenario"
+          ],
+          "example_plan_id": "o0mRpYv2270-P4"
+        },
+        {
+          "setup_id": "S_TOU_RANGE",
+          "count": 4,
+          "rep_count": 3,
+          "date_min": "2026-10-05",
+          "date_max": "2026-10-05",
+          "batches": [
+            "B02"
+          ],
+          "families": [
+            "F1_sweep_reclaim_long",
+            "F4_resistance_short",
+            "F9_breakout_continuation_long"
+          ],
+          "example_plan_id": "toUD4UKEvGY-P1"
+        },
+        {
+          "setup_id": "S_EXC_S2R",
+          "count": 4,
+          "rep_count": 3,
+          "date_min": "2026-10-09",
+          "date_max": "2026-10-09",
+          "batches": [
+            "B02"
+          ],
+          "families": [
+            "F3_reclaim_level_long",
+            "F4_resistance_short",
+            "F6_breakdown_continuation"
+          ],
+          "example_plan_id": "EXCs-ypVg24-P1"
+        },
+        {
+          "setup_id": "S_LREP_55100_RECLAIM",
+          "count": 4,
+          "rep_count": 2,
+          "date_min": "2026-12-03",
+          "date_max": "2026-12-04",
+          "batches": [
+            "B01"
+          ],
+          "families": [
+            "F3_reclaim_level_long",
+            "F8_bias_filter_scenario"
+          ],
+          "example_plan_id": "lREP22mf4nQ-P1"
+        },
+        {
+          "setup_id": "S_PRIORLOW_43500",
+          "count": 4,
+          "rep_count": 2,
+          "date_min": "2026-12-16",
+          "date_max": "2026-12-16",
+          "batches": [
+            "B01"
+          ],
+          "families": [
+            "F3_reclaim_level_long",
+            "F6_breakdown_continuation"
+          ],
+          "example_plan_id": "8uXNmjLIVtg-P1"
+        },
+        {
+          "setup_id": "S_WJB_DAILY_CLOSE_BELOW_SHORT",
+          "count": 3,
+          "rep_count": 1,
+          "date_min": "2026-05-13",
+          "date_max": "2026-05-13",
+          "batches": [
+            "B07"
+          ],
+          "families": [
+            "F6_breakdown_continuation"
+          ],
+          "example_plan_id": "wjBfAJUbWp0-P1"
+        },
+        {
+          "setup_id": "S_PVH_62422_LINE_STRENGTH_CONFIRM",
+          "count": 3,
+          "rep_count": 3,
+          "date_min": "2026-06-05",
+          "date_max": "2026-06-05",
+          "batches": [
+            "B07"
+          ],
+          "families": [
+            "F3_reclaim_level_long",
+            "F6_breakdown_continuation",
+            "F8_bias_filter_scenario"
+          ],
+          "example_plan_id": "PVhAyO1N1Y0-P1"
+        },
+        {
+          "setup_id": "S_FXK_UPPER_EDGE_FAKE_SHORT",
+          "count": 3,
+          "rep_count": 2,
+          "date_min": "2026-06-23",
+          "date_max": "2026-07-08",
+          "batches": [
+            "B05",
+            "B06"
+          ],
+          "families": [
+            "F4_resistance_short"
+          ],
+          "example_plan_id": "rGv-nVbrQaM-P2"
+        }
+      ],
+      "batch_audit": {
+        "n_batches": 38,
+        "iqr_bounds": {
+          "plans_per_video": [
+            2.75,
+            6.75
+          ],
+          "ab_per_video": [
+            -0.075,
+            2.525
+          ]
+        },
+        "batches": [
+          {
+            "batch_id": "B01",
+            "date_min": "2026-11-25",
+            "date_max": "2026-12-22",
+            "n_videos": 20,
+            "n_plans_raw": 70,
+            "n_plans_dedup": 52,
+            "plans_per_video": 3.5,
+            "ab_dedup": 25,
+            "ab_per_video": 1.25,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 78.57,
+            "stop_count": 0,
+            "target_count": 13,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B02",
+            "date_min": "2026-10-01",
+            "date_max": "2026-12-22",
+            "n_videos": 40,
+            "n_plans_raw": 150,
+            "n_plans_dedup": 138,
+            "plans_per_video": 3.75,
+            "ab_dedup": 84,
+            "ab_per_video": 2.1,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 99.33,
+            "ls_frame_cov_pct": 86.0,
+            "stop_count": 0,
+            "target_count": 17,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B03",
+            "date_min": "2026-09-03",
+            "date_max": "2026-09-30",
+            "n_videos": 20,
+            "n_plans_raw": 103,
+            "n_plans_dedup": 103,
+            "plans_per_video": 5.15,
+            "ab_dedup": 45,
+            "ab_per_video": 2.25,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 93.2,
+            "stop_count": 0,
+            "target_count": 6,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 1
+          },
+          {
+            "batch_id": "B04",
+            "date_min": "2026-08-05",
+            "date_max": "2026-09-02",
+            "n_videos": 20,
+            "n_plans_raw": 76,
+            "n_plans_dedup": 71,
+            "plans_per_video": 3.8,
+            "ab_dedup": 27,
+            "ab_per_video": 1.35,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 63.16,
+            "stop_count": 0,
+            "target_count": 11,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 1
+          },
+          {
+            "batch_id": "B05",
+            "date_min": "2026-07-07",
+            "date_max": "2026-08-04",
+            "n_videos": 20,
+            "n_plans_raw": 73,
+            "n_plans_dedup": 47,
+            "plans_per_video": 3.65,
+            "ab_dedup": 12,
+            "ab_per_video": 0.6,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 67.12,
+            "stop_count": 3,
+            "target_count": 22,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B06",
+            "date_min": "2026-06-09",
+            "date_max": "2026-07-06",
+            "n_videos": 20,
+            "n_plans_raw": 91,
+            "n_plans_dedup": 78,
+            "plans_per_video": 4.55,
+            "ab_dedup": 36,
+            "ab_per_video": 1.8,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 74.73,
+            "stop_count": 0,
+            "target_count": 17,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B07",
+            "date_min": "2026-05-12",
+            "date_max": "2026-06-08",
+            "n_videos": 20,
+            "n_plans_raw": 94,
+            "n_plans_dedup": 86,
+            "plans_per_video": 4.7,
+            "ab_dedup": 26,
+            "ab_per_video": 1.3,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 100.0,
+            "stop_count": 0,
+            "target_count": 18,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 1
+          },
+          {
+            "batch_id": "B08",
+            "date_min": "2026-04-14",
+            "date_max": "2026-05-11",
+            "n_videos": 20,
+            "n_plans_raw": 121,
+            "n_plans_dedup": 111,
+            "plans_per_video": 6.05,
+            "ab_dedup": 31,
+            "ab_per_video": 1.55,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 95.87,
+            "stop_count": 0,
+            "target_count": 9,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B09",
+            "date_min": "2026-03-17",
+            "date_max": "2026-04-13",
+            "n_videos": 20,
+            "n_plans_raw": 91,
+            "n_plans_dedup": 91,
+            "plans_per_video": 4.55,
+            "ab_dedup": 21,
+            "ab_per_video": 1.05,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 100.0,
+            "stop_count": 0,
+            "target_count": 10,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B10",
+            "date_min": "2026-02-17",
+            "date_max": "2026-03-16",
+            "n_videos": 20,
+            "n_plans_raw": 87,
+            "n_plans_dedup": 87,
+            "plans_per_video": 4.35,
+            "ab_dedup": 20,
+            "ab_per_video": 1.0,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 89.66,
+            "stop_count": 0,
+            "target_count": 10,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B11",
+            "date_min": "2026-01-19",
+            "date_max": "2026-02-13",
+            "n_videos": 20,
+            "n_plans_raw": 103,
+            "n_plans_dedup": 103,
+            "plans_per_video": 5.15,
+            "ab_dedup": 23,
+            "ab_per_video": 1.15,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 96.12,
+            "stop_count": 0,
+            "target_count": 11,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 1
+          },
+          {
+            "batch_id": "B12",
+            "date_min": "2025-12-15",
+            "date_max": "2026-01-16",
+            "n_videos": 20,
+            "n_plans_raw": 105,
+            "n_plans_dedup": 105,
+            "plans_per_video": 5.25,
+            "ab_dedup": 31,
+            "ab_per_video": 1.55,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 99.05,
+            "stop_count": 0,
+            "target_count": 16,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 2
+          },
+          {
+            "batch_id": "B13",
+            "date_min": "2025-11-17",
+            "date_max": "2025-12-12",
+            "n_videos": 20,
+            "n_plans_raw": 114,
+            "n_plans_dedup": 112,
+            "plans_per_video": 5.7,
+            "ab_dedup": 18,
+            "ab_per_video": 0.9,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 100.0,
+            "stop_count": 0,
+            "target_count": 10,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 3
+          },
+          {
+            "batch_id": "B14",
+            "date_min": "2025-10-20",
+            "date_max": "2025-11-14",
+            "n_videos": 20,
+            "n_plans_raw": 173,
+            "n_plans_dedup": 173,
+            "plans_per_video": 8.65,
+            "ab_dedup": 20,
+            "ab_per_video": 1.0,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 94.8,
+            "stop_count": 0,
+            "target_count": 6,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B15",
+            "date_min": "2025-09-22",
+            "date_max": "2025-10-17",
+            "n_videos": 20,
+            "n_plans_raw": 70,
+            "n_plans_dedup": 70,
+            "plans_per_video": 3.5,
+            "ab_dedup": 25,
+            "ab_per_video": 1.25,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 94.29,
+            "stop_count": 0,
+            "target_count": 13,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B16",
+            "date_min": "2025-08-25",
+            "date_max": "2025-09-19",
+            "n_videos": 20,
+            "n_plans_raw": 92,
+            "n_plans_dedup": 90,
+            "plans_per_video": 4.6,
+            "ab_dedup": 34,
+            "ab_per_video": 1.7,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 88.04,
+            "stop_count": 0,
+            "target_count": 8,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B17",
+            "date_min": "2025-07-28",
+            "date_max": "2025-08-22",
+            "n_videos": 20,
+            "n_plans_raw": 96,
+            "n_plans_dedup": 96,
+            "plans_per_video": 4.8,
+            "ab_dedup": 39,
+            "ab_per_video": 1.95,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 97.92,
+            "ls_frame_cov_pct": 85.42,
+            "stop_count": 0,
+            "target_count": 8,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B18",
+            "date_min": "2025-06-30",
+            "date_max": "2025-07-25",
+            "n_videos": 20,
+            "n_plans_raw": 92,
+            "n_plans_dedup": 92,
+            "plans_per_video": 4.6,
+            "ab_dedup": 12,
+            "ab_per_video": 0.6,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 100.0,
+            "stop_count": 0,
+            "target_count": 10,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 1
+          },
+          {
+            "batch_id": "B19",
+            "date_min": "2025-06-03",
+            "date_max": "2025-06-27",
+            "n_videos": 20,
+            "n_plans_raw": 90,
+            "n_plans_dedup": 90,
+            "plans_per_video": 4.5,
+            "ab_dedup": 24,
+            "ab_per_video": 1.2,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 100.0,
+            "stop_count": 0,
+            "target_count": 2,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 2
+          },
+          {
+            "batch_id": "B20",
+            "date_min": "2025-05-06",
+            "date_max": "2025-06-02",
+            "n_videos": 20,
+            "n_plans_raw": 92,
+            "n_plans_dedup": 92,
+            "plans_per_video": 4.6,
+            "ab_dedup": 18,
+            "ab_per_video": 0.9,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 100.0,
+            "stop_count": 0,
+            "target_count": 4,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B21",
+            "date_min": "2025-04-03",
+            "date_max": "2025-05-03",
+            "n_videos": 20,
+            "n_plans_raw": 93,
+            "n_plans_dedup": 93,
+            "plans_per_video": 4.65,
+            "ab_dedup": 17,
+            "ab_per_video": 0.85,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 98.92,
+            "stop_count": 0,
+            "target_count": 2,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B22",
+            "date_min": "2025-03-06",
+            "date_max": "2025-04-02",
+            "n_videos": 20,
+            "n_plans_raw": 89,
+            "n_plans_dedup": 89,
+            "plans_per_video": 4.45,
+            "ab_dedup": 4,
+            "ab_per_video": 0.2,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 89.89,
+            "stop_count": 0,
+            "target_count": 1,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B23",
+            "date_min": "2025-02-06",
+            "date_max": "2025-03-05",
+            "n_videos": 20,
+            "n_plans_raw": 73,
+            "n_plans_dedup": 73,
+            "plans_per_video": 3.65,
+            "ab_dedup": 22,
+            "ab_per_video": 1.1,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 100.0,
+            "stop_count": 0,
+            "target_count": 10,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 1
+          },
+          {
+            "batch_id": "B24",
+            "date_min": "2025-01-09",
+            "date_max": "2025-02-05",
+            "n_videos": 20,
+            "n_plans_raw": 75,
+            "n_plans_dedup": 75,
+            "plans_per_video": 3.75,
+            "ab_dedup": 13,
+            "ab_per_video": 0.65,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 96.0,
+            "stop_count": 0,
+            "target_count": 10,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 1
+          },
+          {
+            "batch_id": "B25",
+            "date_min": "2024-12-23",
+            "date_max": "2025-01-08",
+            "n_videos": 13,
+            "n_plans_raw": 89,
+            "n_plans_dedup": 89,
+            "plans_per_video": 6.85,
+            "ab_dedup": 26,
+            "ab_per_video": 2.0,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 95.51,
+            "stop_count": 0,
+            "target_count": 8,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B26",
+            "date_min": "2024-11-26",
+            "date_max": "2024-12-20",
+            "n_videos": 20,
+            "n_plans_raw": 117,
+            "n_plans_dedup": 117,
+            "plans_per_video": 5.85,
+            "ab_dedup": 22,
+            "ab_per_video": 1.1,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 93.16,
+            "stop_count": 0,
+            "target_count": 9,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B27",
+            "date_min": "2024-10-29",
+            "date_max": "2024-11-25",
+            "n_videos": 20,
+            "n_plans_raw": 85,
+            "n_plans_dedup": 85,
+            "plans_per_video": 4.25,
+            "ab_dedup": 16,
+            "ab_per_video": 0.8,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 100.0,
+            "stop_count": 0,
+            "target_count": 9,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 1
+          },
+          {
+            "batch_id": "B28",
+            "date_min": "2024-10-01",
+            "date_max": "2024-10-28",
+            "n_videos": 20,
+            "n_plans_raw": 90,
+            "n_plans_dedup": 90,
+            "plans_per_video": 4.5,
+            "ab_dedup": 34,
+            "ab_per_video": 1.7,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 100.0,
+            "stop_count": 0,
+            "target_count": 8,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B29",
+            "date_min": "2024-08-30",
+            "date_max": "2024-09-27",
+            "n_videos": 20,
+            "n_plans_raw": 90,
+            "n_plans_dedup": 90,
+            "plans_per_video": 4.5,
+            "ab_dedup": 17,
+            "ab_per_video": 0.85,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 100.0,
+            "stop_count": 0,
+            "target_count": 18,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B30",
+            "date_min": "2024-08-01",
+            "date_max": "2024-08-29",
+            "n_videos": 20,
+            "n_plans_raw": 78,
+            "n_plans_dedup": 78,
+            "plans_per_video": 3.9,
+            "ab_dedup": 20,
+            "ab_per_video": 1.0,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 100.0,
+            "stop_count": 0,
+            "target_count": 5,
+            "outlier_25_hits": 3,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B31",
+            "date_min": "2024-07-04",
+            "date_max": "2024-07-31",
+            "n_videos": 20,
+            "n_plans_raw": 85,
+            "n_plans_dedup": 85,
+            "plans_per_video": 4.25,
+            "ab_dedup": 22,
+            "ab_per_video": 1.1,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 96.47,
+            "stop_count": 0,
+            "target_count": 8,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B32",
+            "date_min": "2024-06-04",
+            "date_max": "2024-07-03",
+            "n_videos": 20,
+            "n_plans_raw": 93,
+            "n_plans_dedup": 93,
+            "plans_per_video": 4.65,
+            "ab_dedup": 30,
+            "ab_per_video": 1.5,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 95.7,
+            "stop_count": 0,
+            "target_count": 7,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B33",
+            "date_min": "2024-05-07",
+            "date_max": "2024-06-03",
+            "n_videos": 20,
+            "n_plans_raw": 115,
+            "n_plans_dedup": 115,
+            "plans_per_video": 5.75,
+            "ab_dedup": 24,
+            "ab_per_video": 1.2,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 93.91,
+            "stop_count": 0,
+            "target_count": 5,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B34",
+            "date_min": "2024-04-09",
+            "date_max": "2024-05-06",
+            "n_videos": 20,
+            "n_plans_raw": 99,
+            "n_plans_dedup": 99,
+            "plans_per_video": 4.95,
+            "ab_dedup": 43,
+            "ab_per_video": 2.15,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 91.92,
+            "stop_count": 2,
+            "target_count": 8,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 1
+          },
+          {
+            "batch_id": "B35",
+            "date_min": "2024-03-12",
+            "date_max": "2024-04-08",
+            "n_videos": 20,
+            "n_plans_raw": 116,
+            "n_plans_dedup": 116,
+            "plans_per_video": 5.8,
+            "ab_dedup": 29,
+            "ab_per_video": 1.45,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 99.14,
+            "stop_count": 0,
+            "target_count": 12,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 1
+          },
+          {
+            "batch_id": "B36",
+            "date_min": "2024-02-13",
+            "date_max": "2024-03-11",
+            "n_videos": 20,
+            "n_plans_raw": 79,
+            "n_plans_dedup": 79,
+            "plans_per_video": 3.95,
+            "ab_dedup": 3,
+            "ab_per_video": 0.15,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 98.73,
+            "ls_frame_cov_pct": 96.2,
+            "stop_count": 0,
+            "target_count": 7,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B37",
+            "date_min": "2024-01-13",
+            "date_max": "2024-02-09",
+            "n_videos": 20,
+            "n_plans_raw": 124,
+            "n_plans_dedup": 124,
+            "plans_per_video": 6.2,
+            "ab_dedup": 26,
+            "ab_per_video": 1.3,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 100.0,
+            "stop_count": 0,
+            "target_count": 18,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          },
+          {
+            "batch_id": "B38",
+            "date_min": "2024-01-02",
+            "date_max": "2024-01-12",
+            "n_videos": 9,
+            "n_plans_raw": 80,
+            "n_plans_dedup": 80,
+            "plans_per_video": 8.89,
+            "ab_dedup": 14,
+            "ab_per_video": 1.56,
+            "quote_cov_pct": 100.0,
+            "ts_cov_pct": 100.0,
+            "frames_cov_pct": 100.0,
+            "ls_frame_cov_pct": 92.5,
+            "stop_count": 0,
+            "target_count": 11,
+            "outlier_25_hits": 0,
+            "hard_conflicts": 0
+          }
+        ],
+        "outlier_batches": [
+          {
+            "batch_id": "B01",
+            "reasons": [
+              "ls_frame_cov_pct=78.57%"
+            ]
+          },
+          {
+            "batch_id": "B02",
+            "reasons": [
+              "ls_frame_cov_pct=86.0%"
+            ]
+          },
+          {
+            "batch_id": "B03",
+            "reasons": [
+              "ls_frame_cov_pct=93.2%"
+            ]
+          },
+          {
+            "batch_id": "B04",
+            "reasons": [
+              "ls_frame_cov_pct=63.16%"
+            ]
+          },
+          {
+            "batch_id": "B05",
+            "reasons": [
+              "ls_frame_cov_pct=67.12%"
+            ]
+          },
+          {
+            "batch_id": "B06",
+            "reasons": [
+              "ls_frame_cov_pct=74.73%"
+            ]
+          },
+          {
+            "batch_id": "B10",
+            "reasons": [
+              "ls_frame_cov_pct=89.66%"
+            ]
+          },
+          {
+            "batch_id": "B14",
+            "reasons": [
+              "plans_per_video=8.65 outside [2.75, 6.75]",
+              "ls_frame_cov_pct=94.8%"
+            ]
+          },
+          {
+            "batch_id": "B15",
+            "reasons": [
+              "ls_frame_cov_pct=94.29%"
+            ]
+          },
+          {
+            "batch_id": "B16",
+            "reasons": [
+              "ls_frame_cov_pct=88.04%"
+            ]
+          },
+          {
+            "batch_id": "B17",
+            "reasons": [
+              "frames_cov_pct=97.92%",
+              "ls_frame_cov_pct=85.42%"
+            ]
+          },
+          {
+            "batch_id": "B22",
+            "reasons": [
+              "ls_frame_cov_pct=89.89%"
+            ]
+          },
+          {
+            "batch_id": "B25",
+            "reasons": [
+              "plans_per_video=6.85 outside [2.75, 6.75]"
+            ]
+          },
+          {
+            "batch_id": "B26",
+            "reasons": [
+              "ls_frame_cov_pct=93.16%"
+            ]
+          },
+          {
+            "batch_id": "B33",
+            "reasons": [
+              "ls_frame_cov_pct=93.91%"
+            ]
+          },
+          {
+            "batch_id": "B34",
+            "reasons": [
+              "ls_frame_cov_pct=91.92%"
+            ]
+          },
+          {
+            "batch_id": "B36",
+            "reasons": [
+              "frames_cov_pct=98.73%"
+            ]
+          },
+          {
+            "batch_id": "B38",
+            "reasons": [
+              "plans_per_video=8.89 outside [2.75, 6.75]",
+              "ls_frame_cov_pct=92.5%"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+ "sweep_reclaim_prior_low": {
+  "name": "前低下方扫损后收回做多",
+  "premise": "下跌或盘整中，价格接近一个明确的前期低点；他常说前低下方聚集多头止损。",
+  "level": "选最近一次明显下跌的低点或前期低点一带（日线前低、区间下沿）；该低点与 VAL 重合时更常被点名。日线/周线用于底部判断，1H 用于短线。",
+  "trigger": "价格跌破该前低（扫掉下方止损），然后收回前低之上。",
+  "entry": "收回之后；他不给具体入场价。",
+  "exit": "多数未说明；少数提到上方流动性或区间另一侧。",
+  "inval": "未明确说明止损价。"
+ },
+ "sweep_reclaim_parallel_lows": {
+  "name": "平行低点跌破收回做多",
+  "premise": "急跌后出现两个相近的低点（平行低点），行情偏弱，预期会再来测试。",
+  "level": "选急跌后第一个小回踩低点与另一个低点连成的水平线（图上约 57,35x–57,75x）。",
+  "trigger": "跌破平行低点后再收回。",
+  "entry": "收回后“可以尝试做多”。",
+  "exit": "未明确说明。",
+  "inval": "只碰一下、没有收回迹象，则不做多，耐心等更低。"
+ },
+ "prior_low_retest_strength": {
+  "name": "回踩前低看强势",
+  "premise": "价格再度回到前低一带测试。",
+  "level": "日线/1H 前低水平线。",
+  "trigger": "在前低处出现强势：放量、长下影、收回的阳线、看涨吞没。",
+  "entry": "出现强势后偏多（未给价）。",
+  "exit": "未明确说明。",
+  "inval": "未明确说明。"
+ },
+ "two_step_support_strength": {
+  "name": "两条支撑线依次观察",
+  "premise": "预期下探，下方有两条线。",
+  "level": "先看较高的一条（中间低点），没有强势再看较低的一条（前低）。",
+  "trigger": "到达某条线时出现强势。",
+  "entry": "未给价。",
+  "exit": "未明确说明。",
+  "inval": "未明确说明。"
+ },
+ "reclaim_broken_level": {
+  "name": "跌破的关键位重新站回才做多",
+  "premise": "价格已跌破前低/VAL，该位变成阻力。",
+  "level": "选被跌破的前低或前期盘整区 VAL（支撑阻力互换位）。",
+  "trigger": "重新站回该线之上（如 1H 较大阳线站上）。",
+  "entry": "站回后才考虑做多。",
+  "exit": "未明确说明；有时提上方小盘整区或上方流动性。",
+  "inval": "未站回之前不做多。"
+ },
+ "breakdown_continuation": {
+  "name": "跌破支撑后继续下行（方向判断）",
+  "premise": "价格在支撑、区间下沿或回踩区附近。",
+  "level": "前低、小盘整区下沿、缺口+0.618 区域下沿、平行低点。",
+  "trigger": "跌破且没有强势支撑或没有收回。",
+  "entry": "方向判断，未给入场。",
+  "exit": "目标常为下一个前低或下方 VAL。",
+  "inval": "跌破后收回。"
+ },
+ "pullback_gap_fib_divergence": {
+  "name": "回踩缺口 + 斐波那契 0.618/0.66（+VAL）做多",
+  "premise": "上涨后留下真空缺口；上涨燃料消耗后容易回踩。",
+  "level": "选缺口与 0.618/0.66 重合处，若同时是盘整区 VAL 更好；4H 与 1H 分别画。",
+  "trigger": "回踩到该区域，最好盘口出现看涨背离。",
+  "entry": "强势回踩时（未给价）。",
+  "exit": "有时给第一目标 POC、第二目标上方位置。",
+  "inval": "直接贯穿区域且无支撑，则继续下探前低。"
+ },
+ "pullback_to_support_continuation": {
+  "name": "回踩突破前平台/密集区继续",
+  "premise": "上涨突破后。",
+  "level": "突破前盘整的高点（15m 水平线）或反弹途中成交密集一带。",
+  "trigger": "回踩该位并获得支撑。",
+  "entry": "未给价。",
+  "exit": "未明确说明。",
+  "inval": "未明确说明。"
+ },
+ "confluence_support_long": {
+  "name": "多重因素汇聚的支撑做多",
+  "premise": "盘整区内或回落后。",
+  "level": "多个因素重合处：平行低点跌破处 + VAL + 缺口 + W 颈线；或日线 0.618/0.66 + 成交密集。",
+  "trigger": "来到汇聚位，配合盘口与资金费率。",
+  "entry": "未给价。",
+  "exit": "未明确说明。",
+  "inval": "未明确说明。"
+ },
+ "support_retest_divergence": {
+  "name": "反复测试 VAL 后看涨背离",
+  "premise": "盘整区间，价格在 POC 下方。",
+  "level": "盘整区 VAL（常与前低或小三角支撑重合）。",
+  "trigger": "再测试 VAL，出现看涨背离或强势支撑。",
+  "entry": "未给价。",
+  "exit": "目标 POC。",
+  "inval": "未明确说明。"
+ },
+ "sweep_then_poc_return": {
+  "name": "打掉多头止损后回归 POC",
+  "premise": "资金费率偏高，多头拥挤。",
+  "level": "下方多头止损所在（VAL 一带）。",
+  "trigger": "跌破下方止损区。",
+  "entry": "未给价。",
+  "exit": "回归 POC。",
+  "inval": "未明确说明。"
+ },
+ "pattern_at_level": {
+  "name": "形态必须出现在关键位",
+  "premise": "盘整区。",
+  "level": "VAL。",
+  "trigger": "看涨吞没出现在 VAL（出现在别处不算）。",
+  "entry": "未给价。",
+  "exit": "未明确说明。",
+  "inval": "未明确说明。"
+ },
+ "range_edge_fade": {
+  "name": "盘整区上下边缘反向（高抛低吸）",
+  "premise": "盘整区形成，画出上下边缘。",
+  "level": "上边缘常是前期 VAL/VAH，下边缘常是前低/VAL；中间（POC 附近）不做。",
+  "trigger": "冲到边缘站不住、跌回或收回。",
+  "entry": "反向（未给价）。",
+  "exit": "未明说（隐含回到 POC）。",
+  "inval": "站稳突破边缘。"
+ },
+ "range_high_reject_or_takeprofit": {
+  "name": "区间上沿/VAH/阻力受阻或止盈",
+  "premise": "反弹到区间上沿。",
+  "level": "VAH，常与前高、缺口重合。",
+  "trigger": "在上沿受阻；或作为此前多单的止盈位。",
+  "entry": "未给价。",
+  "exit": "作为止盈位时即为此处。",
+  "inval": "站上。"
+ },
+ "sweep_reject_range_high": {
+  "name": "VAH 上方扫空头止损后跌回做短空",
+  "premise": "盘整区间。",
+  "level": "VAH，接近上方流动性（如 49,000）。",
+  "trigger": "突破 VAH 打掉空头流动性后跌回前高下方。",
+  "entry": "未给价。",
+  "exit": "未明确说明。",
+  "inval": "未明确说明。"
+ },
+ "resistance_reject_after_weakness": {
+  "name": "阻力处看到颓势再空",
+  "premise": "反弹到阻力。",
+  "level": "前期小盘整区 VAL（虚线）。",
+  "trigger": "阻力处出现颓势（大阴线、看跌吞没、看跌背离），不提前挂单。",
+  "entry": "看到颓势后。",
+  "exit": "POC 一带第一止盈，之后看下方 VAL。",
+  "inval": "未明确说明。"
+ },
+ "fib_resistance_short": {
+  "name": "反弹至 0.618/0.66 阻力做空",
+  "premise": "急跌后的反弹。",
+  "level": "0.618/0.66 + 框架转变颈线 + 缺口重合。",
+  "trigger": "打到该区后跌回。",
+  "entry": "未给价。",
+  "exit": "未明确说明。",
+  "inval": "未明确说明。"
+ },
+ "target_takeprofit_at_support": {
+  "name": "下方 VAL/前低作为空单止盈",
+  "premise": "持有空单。",
+  "level": "下方 VAL，若与前低重合更重要。",
+  "trigger": "价格到达。",
+  "entry": "不适用。",
+  "exit": "阶段止盈或完全止盈。",
+  "inval": "不适用。"
+ },
+ "volume_dominance_bias": {
+  "name": "成交量主导判断方向（非价位计划）",
+  "premise": "盘整。",
+  "level": "不选价位，看阳线/阴线成交量谁主导（日线、1H、15m 分别看）。",
+  "trigger": "阳线放量主导，或阴线缩量。",
+  "entry": "偏多（未给价）。",
+  "exit": "未明确说明。",
+  "inval": "未明确说明。"
+ },
+ "orderflow_divergence": {
+  "name": "盘口背离",
+  "premise": "盘整区内方向无序。",
+  "level": "不选价位。",
+  "trigger": "盘口出现明显看跌或看涨背离。",
+  "entry": "未给价。",
+  "exit": "未明确说明。",
+  "inval": "未明确说明。"
+ },
+ "no_trade_filter": {
+  "name": "不做的条件（过滤）",
+  "premise": "关键位未站回、盘整中间段、资金费率极端、离止盈空间小等。",
+  "level": "相关关键位或区间中段。",
+  "trigger": "满足“不做”的状态。",
+  "entry": "不做/不追。",
+  "exit": "不适用。",
+  "inval": "不适用。"
+ },
+ "exit_on_engulf_of_strength_candle": {
+  "name": "强势大阳线被吞没则离场",
+  "premise": "反弹中。",
+  "level": "1H 大阳线实体。",
+  "trigger": "大阳线被彻底吞没且无反弹。",
+  "entry": "不适用。",
+  "exit": "多头先走。",
+  "inval": "不适用。"
+ },
+ "breakout_retest_long": {
+  "name": "盘整突破后回踩做多",
+  "premise": "盘整蓄能，负资金费率密集。",
+  "level": "盘整区上沿（未报价）。",
+  "trigger": "大阳线突破后回踩。",
+  "entry": "回踩尝试做多。",
+  "exit": "未明确说明。",
+  "inval": "未明确说明。"
+ },
+ "final_shakeout_reclaim": {
+  "name": "终极震仓后收回做多",
+  "premise": "长期盘整吸筹。",
+  "level": "盘整底部下方（口播“三字头”，模糊）。",
+  "trigger": "跌破底部后在极度利空中慢慢收回。",
+  "entry": "收回后果断做多。",
+  "exit": "未明确说明。",
+  "inval": "跌破后继续跌。"
+ },
+ "scenario_only": {
+  "name": "情景描述（非交易计划）",
+  "premise": "历史类比或未来情景。",
+  "level": "未报价或仅目标位。",
+  "trigger": "无明确触发。",
+  "entry": "非入场计划。",
+  "exit": "仅目标位时记录是否到达。",
+  "inval": "不适用。"
+ }
+}

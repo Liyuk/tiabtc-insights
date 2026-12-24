@@ -1,0 +1,2478 @@
+{
+  "meta": {
+    "generated_date": "2026-12-24",
+    "repo": "tiabtc-insights",
+    "videos": 762,
+    "ocr_frames": 28270,
+    "ocr_calib_frames": 17712,
+    "total_plans": 3653,
+    "f14_quant_candidates": 522,
+    "cost_model": {
+      "maker_pct": 0.02,
+      "taker_plus_slippage_pct": 0.085,
+      "funding_per_8h_pct": 0.01,
+      "funding_convention": "long pays, short receives",
+      "same_bar_conflict": "SL_first"
+    }
+  },
+  "ocr_charting_system": {
+    "total_lines": 143512,
+    "frames_with_lines": 27196,
+    "color_stats": [
+      {
+        "color": "grey",
+        "total_lines": 50635,
+        "share_pct": 35.28,
+        "video_count": 762,
+        "video_coverage_pct": 100.0,
+        "mean_px": 269.8,
+        "median_px": 235.0,
+        "calib_count": 26126,
+        "calib_coverage_pct": 51.6,
+        "lines_per_frame_all": 1.791,
+        "lines_per_present_frame": 2.16
+      },
+      {
+        "color": "blue",
+        "total_lines": 32751,
+        "share_pct": 22.82,
+        "video_count": 758,
+        "video_coverage_pct": 99.5,
+        "mean_px": 479.8,
+        "median_px": 354.0,
+        "calib_count": 13084,
+        "calib_coverage_pct": 39.9,
+        "lines_per_frame_all": 1.159,
+        "lines_per_present_frame": 2.45
+      },
+      {
+        "color": "red",
+        "total_lines": 25154,
+        "share_pct": 17.53,
+        "video_count": 759,
+        "video_coverage_pct": 99.6,
+        "mean_px": 322.3,
+        "median_px": 242.0,
+        "calib_count": 13810,
+        "calib_coverage_pct": 54.9,
+        "lines_per_frame_all": 0.89,
+        "lines_per_present_frame": 1.64
+      },
+      {
+        "color": "white",
+        "total_lines": 11716,
+        "share_pct": 8.16,
+        "video_count": 744,
+        "video_coverage_pct": 97.6,
+        "mean_px": 480.4,
+        "median_px": 359.0,
+        "calib_count": 4052,
+        "calib_coverage_pct": 34.6,
+        "lines_per_frame_all": 0.414,
+        "lines_per_present_frame": 1.48
+      },
+      {
+        "color": "orange",
+        "total_lines": 10883,
+        "share_pct": 7.58,
+        "video_count": 737,
+        "video_coverage_pct": 96.7,
+        "mean_px": 361.8,
+        "median_px": 212.0,
+        "calib_count": 3081,
+        "calib_coverage_pct": 28.3,
+        "lines_per_frame_all": 0.385,
+        "lines_per_present_frame": 2.15
+      },
+      {
+        "color": "green",
+        "total_lines": 6376,
+        "share_pct": 4.44,
+        "video_count": 630,
+        "video_coverage_pct": 82.7,
+        "mean_px": 288.9,
+        "median_px": 227.0,
+        "calib_count": 2148,
+        "calib_coverage_pct": 33.7,
+        "lines_per_frame_all": 0.226,
+        "lines_per_present_frame": 2.01
+      },
+      {
+        "color": "yellow",
+        "total_lines": 5997,
+        "share_pct": 4.18,
+        "video_count": 731,
+        "video_coverage_pct": 95.9,
+        "mean_px": 512.9,
+        "median_px": 456.0,
+        "calib_count": 1887,
+        "calib_coverage_pct": 31.5,
+        "lines_per_frame_all": 0.212,
+        "lines_per_present_frame": 1.58
+      }
+    ],
+    "f14_match_source": {
+      "keyframe_match": 424,
+      "unmatched": 40,
+      "video_fallback_match": 58
+    },
+    "color_reverse_mapping": [
+      {
+        "color": "blue",
+        "matched_plans_any": 207,
+        "matched_plans_keyframe": 198,
+        "match_share_pct": 28.9,
+        "ocr_calib_share_pct": 20.4,
+        "lift_vs_baseline": 1.42,
+        "family_split": {
+          "F4": 110,
+          "F1": 97
+        },
+        "top_stf": [
+          [
+            "1H",
+            105
+          ],
+          [
+            "1D",
+            66
+          ],
+          [
+            "4H",
+            22
+          ]
+        ],
+        "top_structures": [
+          [
+            "prior_hl",
+            42
+          ],
+          [
+            "equal_hl",
+            41
+          ],
+          [
+            "range_edge",
+            30
+          ]
+        ]
+      },
+      {
+        "color": "grey",
+        "matched_plans_any": 191,
+        "matched_plans_keyframe": 154,
+        "match_share_pct": 26.7,
+        "ocr_calib_share_pct": 40.7,
+        "lift_vs_baseline": 0.66,
+        "family_split": {
+          "F4": 93,
+          "F1": 98
+        },
+        "top_stf": [
+          [
+            "1H",
+            90
+          ],
+          [
+            "1D",
+            62
+          ],
+          [
+            "4H",
+            17
+          ]
+        ],
+        "top_structures": [
+          [
+            "prior_hl",
+            74
+          ],
+          [
+            "equal_hl",
+            40
+          ],
+          [
+            "range_edge",
+            17
+          ]
+        ]
+      },
+      {
+        "color": "red",
+        "matched_plans_any": 94,
+        "matched_plans_keyframe": 80,
+        "match_share_pct": 13.1,
+        "ocr_calib_share_pct": 21.5,
+        "lift_vs_baseline": 0.61,
+        "family_split": {
+          "F4": 50,
+          "F1": 44
+        },
+        "top_stf": [
+          [
+            "1H",
+            47
+          ],
+          [
+            "1D",
+            31
+          ],
+          [
+            "4H",
+            7
+          ]
+        ],
+        "top_structures": [
+          [
+            "range_edge",
+            22
+          ],
+          [
+            "equal_hl",
+            20
+          ],
+          [
+            "prior_hl",
+            19
+          ]
+        ]
+      },
+      {
+        "color": "orange",
+        "matched_plans_any": 86,
+        "matched_plans_keyframe": 73,
+        "match_share_pct": 12.0,
+        "ocr_calib_share_pct": 4.8,
+        "lift_vs_baseline": 2.5,
+        "family_split": {
+          "F4": 43,
+          "F1": 43
+        },
+        "top_stf": [
+          [
+            "1H",
+            39
+          ],
+          [
+            "1D",
+            32
+          ],
+          [
+            "4H",
+            8
+          ]
+        ],
+        "top_structures": [
+          [
+            "equal_hl",
+            22
+          ],
+          [
+            "range_edge",
+            20
+          ],
+          [
+            "prior_hl",
+            13
+          ]
+        ]
+      },
+      {
+        "color": "white",
+        "matched_plans_any": 66,
+        "matched_plans_keyframe": 61,
+        "match_share_pct": 9.2,
+        "ocr_calib_share_pct": 6.3,
+        "lift_vs_baseline": 1.46,
+        "family_split": {
+          "F1": 30,
+          "F4": 36
+        },
+        "top_stf": [
+          [
+            "1H",
+            31
+          ],
+          [
+            "1D",
+            20
+          ],
+          [
+            "1W",
+            6
+          ]
+        ],
+        "top_structures": [
+          [
+            "prior_hl",
+            22
+          ],
+          [
+            "equal_hl",
+            12
+          ],
+          [
+            "fvg_gap",
+            8
+          ]
+        ]
+      },
+      {
+        "color": "yellow",
+        "matched_plans_any": 57,
+        "matched_plans_keyframe": 53,
+        "match_share_pct": 8.0,
+        "ocr_calib_share_pct": 2.9,
+        "lift_vs_baseline": 2.71,
+        "family_split": {
+          "F1": 26,
+          "F4": 31
+        },
+        "top_stf": [
+          [
+            "1H",
+            35
+          ],
+          [
+            "1D",
+            13
+          ],
+          [
+            "4H",
+            6
+          ]
+        ],
+        "top_structures": [
+          [
+            "equal_hl",
+            14
+          ],
+          [
+            "range_edge",
+            14
+          ],
+          [
+            "prior_hl",
+            10
+          ]
+        ]
+      },
+      {
+        "color": "green",
+        "matched_plans_any": 15,
+        "matched_plans_keyframe": 11,
+        "match_share_pct": 2.1,
+        "ocr_calib_share_pct": 3.3,
+        "lift_vs_baseline": 0.63,
+        "family_split": {
+          "F1": 7,
+          "F4": 8
+        },
+        "top_stf": [
+          [
+            "1H",
+            6
+          ],
+          [
+            "1D",
+            5
+          ],
+          [
+            "1W",
+            2
+          ]
+        ],
+        "top_structures": [
+          [
+            "equal_hl",
+            6
+          ],
+          [
+            "range_edge",
+            5
+          ],
+          [
+            "measured_move_chart_line",
+            1
+          ]
+        ]
+      }
+    ],
+    "persistence_line_dist": {
+      "1": 647,
+      "2": 429,
+      "3-5": 1028,
+      "6-10": 1220,
+      "11+": 11919
+    },
+    "persistence_backtest": {
+      "15m": {
+        "buckets": {
+          "high_3plus": {
+            "n": 249,
+            "win_rate": 41.0,
+            "mean_r": 0.045,
+            "pf": 1.07
+          },
+          "medium_2": {
+            "n": 1,
+            "win_rate": 0.0,
+            "mean_r": -1.131,
+            "pf": 0.0
+          },
+          "ephemeral_1": {
+            "n": 3,
+            "win_rate": 33.3,
+            "mean_r": 0.112,
+            "pf": 1.21
+          },
+          "unmatched_ocr": {
+            "n": 27,
+            "win_rate": 55.6,
+            "mean_r": 0.472,
+            "pf": 2.04
+          }
+        },
+        "high_vs_ephemeral_perm": {
+          "obs_diff": -0.067,
+          "p_value": 0.982,
+          "n_x": 249,
+          "n_y": 3,
+          "n_iter": 1000
+        }
+      },
+      "1H": {
+        "buckets": {
+          "high_3plus": {
+            "n": 241,
+            "win_rate": 38.6,
+            "mean_r": -0.01,
+            "pf": 0.99
+          },
+          "medium_2": {
+            "n": 1,
+            "win_rate": 0.0,
+            "mean_r": -1.134,
+            "pf": 0.0
+          },
+          "ephemeral_1": {
+            "n": 3,
+            "win_rate": 33.3,
+            "mean_r": 0.272,
+            "pf": 1.73
+          },
+          "unmatched_ocr": {
+            "n": 26,
+            "win_rate": 57.7,
+            "mean_r": 0.528,
+            "pf": 2.25
+          }
+        },
+        "high_vs_ephemeral_perm": {
+          "obs_diff": -0.282,
+          "p_value": 0.6394,
+          "n_x": 241,
+          "n_y": 3,
+          "n_iter": 1000
+        }
+      },
+      "4H": {
+        "buckets": {
+          "high_3plus": {
+            "n": 217,
+            "win_rate": 36.4,
+            "mean_r": -0.056,
+            "pf": 0.92
+          },
+          "medium_2": {
+            "n": 1,
+            "win_rate": 0.0,
+            "mean_r": -1.134,
+            "pf": 0.0
+          },
+          "ephemeral_1": {
+            "n": 3,
+            "win_rate": 33.3,
+            "mean_r": -0.085,
+            "pf": 0.88
+          },
+          "unmatched_ocr": {
+            "n": 26,
+            "win_rate": 61.5,
+            "mean_r": 0.661,
+            "pf": 2.56
+          }
+        },
+        "high_vs_ephemeral_perm": {
+          "obs_diff": 0.03,
+          "p_value": 0.8931,
+          "n_x": 217,
+          "n_y": 3,
+          "n_iter": 1000
+        }
+      },
+      "1D": {
+        "buckets": {
+          "high_3plus": {
+            "n": 222,
+            "win_rate": 37.8,
+            "mean_r": 0.032,
+            "pf": 1.05
+          },
+          "medium_2": {
+            "n": 2,
+            "win_rate": 0.0,
+            "mean_r": -1.078,
+            "pf": 0.0
+          },
+          "ephemeral_1": {
+            "n": 3,
+            "win_rate": 33.3,
+            "mean_r": -0.058,
+            "pf": 0.92
+          },
+          "unmatched_ocr": {
+            "n": 23,
+            "win_rate": 60.9,
+            "mean_r": 0.749,
+            "pf": 2.76
+          }
+        },
+        "high_vs_ephemeral_perm": {
+          "obs_diff": 0.09,
+          "p_value": 0.9491,
+          "n_x": 222,
+          "n_y": 3,
+          "n_iter": 1000
+        }
+      }
+    },
+    "persistence_by_family": {
+      "F1": {
+        "15m": {
+          "high_3plus": {
+            "n": 143,
+            "win_rate": 42.7,
+            "mean_r": 0.096,
+            "pf": 1.16
+          },
+          "medium_2": {
+            "n": 0,
+            "win_rate": null,
+            "mean_r": null,
+            "pf": null
+          },
+          "ephemeral_1": {
+            "n": 1,
+            "win_rate": 100.0,
+            "mean_r": 1.915,
+            "pf": 99.9
+          }
+        },
+        "1H": {
+          "high_3plus": {
+            "n": 139,
+            "win_rate": 41.0,
+            "mean_r": 0.051,
+            "pf": 1.08
+          },
+          "medium_2": {
+            "n": 0,
+            "win_rate": null,
+            "mean_r": null,
+            "pf": null
+          },
+          "ephemeral_1": {
+            "n": 1,
+            "win_rate": 100.0,
+            "mean_r": 1.931,
+            "pf": 99.9
+          }
+        }
+      },
+      "F4": {
+        "15m": {
+          "high_3plus": {
+            "n": 106,
+            "win_rate": 38.7,
+            "mean_r": -0.023,
+            "pf": 0.96
+          },
+          "medium_2": {
+            "n": 1,
+            "win_rate": 0.0,
+            "mean_r": -1.131,
+            "pf": 0.0
+          },
+          "ephemeral_1": {
+            "n": 2,
+            "win_rate": 0.0,
+            "mean_r": -0.789,
+            "pf": 0.0
+          }
+        },
+        "1H": {
+          "high_3plus": {
+            "n": 102,
+            "win_rate": 35.3,
+            "mean_r": -0.093,
+            "pf": 0.86
+          },
+          "medium_2": {
+            "n": 1,
+            "win_rate": 0.0,
+            "mean_r": -1.134,
+            "pf": 0.0
+          },
+          "ephemeral_1": {
+            "n": 2,
+            "win_rate": 0.0,
+            "mean_r": -0.557,
+            "pf": 0.0
+          }
+        }
+      }
+    }
+  },
+  "top_down_navigation": {
+    "videos_with_valid_tf_buttons": 436,
+    "tf_btn_frames": {
+      "1H": 3676,
+      "4H": 1368,
+      "15m_sub": 170,
+      "1D": 16
+    },
+    "tf_btn_mean_progress_pct": {
+      "15m_sub": 58.9,
+      "1H": 55.1,
+      "4H": 54.8,
+      "1D": 48.5
+    },
+    "tf_btn_transitions": {
+      "1H": {
+        "4H": 82,
+        "15m_sub": 23,
+        "1D": 2
+      },
+      "4H": {
+        "1H": 129,
+        "15m_sub": 3
+      },
+      "15m_sub": {
+        "1H": 11,
+        "4H": 8
+      }
+    },
+    "plan_tf_counts": {
+      "1D": 1643,
+      "1H": 1211,
+      "1W": 273,
+      "4H": 260,
+      "15m_sub": 236,
+      "orderflow": 15,
+      "other": 15
+    },
+    "plan_tf_mean_progress_pct": {
+      "1W": 26.5,
+      "1D": 44.4,
+      "1H": 55.2,
+      "orderflow": 66.6,
+      "15m_sub": 56.9,
+      "4H": 52.5,
+      "other": 53.8
+    },
+    "plan_tf_transitions": {
+      "1W": {
+        "1D": 147,
+        "1H": 37,
+        "4H": 10,
+        "15m_sub": 4,
+        "orderflow": 2
+      },
+      "1D": {
+        "1H": 411,
+        "4H": 97,
+        "15m_sub": 75,
+        "1W": 30,
+        "orderflow": 5,
+        "other": 3
+      },
+      "1H": {
+        "1D": 242,
+        "15m_sub": 52,
+        "4H": 26,
+        "1W": 16,
+        "orderflow": 7,
+        "other": 1
+      },
+      "orderflow": {
+        "15m_sub": 4,
+        "1H": 4
+      },
+      "4H": {
+        "1H": 59,
+        "1D": 46,
+        "15m_sub": 12,
+        "1W": 5
+      },
+      "15m_sub": {
+        "1D": 59,
+        "1H": 45,
+        "4H": 7,
+        "other": 3,
+        "1W": 2
+      },
+      "other": {
+        "15m_sub": 2,
+        "1H": 2,
+        "1D": 2
+      }
+    },
+    "regime_comparison": {
+      "big_drop": {
+        "videos": 85,
+        "mean_plans_per_video": 5.13,
+        "plan_tf_share_pct": {
+          "1D": 51.6,
+          "1H": 29.4,
+          "1W": 8.0,
+          "4H": 5.5,
+          "15m_sub": 4.4,
+          "other": 0.9,
+          "orderflow": 0.2
+        },
+        "tf_btn_share_pct": {
+          "1H": 78.3,
+          "4H": 19.5,
+          "15m_sub": 2.2
+        },
+        "macro_bias_mix": {
+          "short": 41,
+          "long": 27,
+          "both": 14,
+          "neutral": 3
+        }
+      },
+      "big_rally": {
+        "videos": 97,
+        "mean_plans_per_video": 4.99,
+        "plan_tf_share_pct": {
+          "1D": 47.7,
+          "1H": 25.2,
+          "1W": 11.4,
+          "15m_sub": 7.6,
+          "4H": 6.4,
+          "orderflow": 1.4,
+          "other": 0.2
+        },
+        "tf_btn_share_pct": {
+          "1H": 62.3,
+          "4H": 31.6,
+          "15m_sub": 4.8,
+          "1D": 1.4
+        },
+        "macro_bias_mix": {
+          "long": 68,
+          "both": 17,
+          "short": 9,
+          "neutral": 3
+        }
+      },
+      "consolidation": {
+        "videos": 259,
+        "mean_plans_per_video": 4.53,
+        "plan_tf_share_pct": {
+          "1D": 45.4,
+          "1H": 35.6,
+          "4H": 7.1,
+          "1W": 6.0,
+          "15m_sub": 5.3,
+          "orderflow": 0.4,
+          "other": 0.2
+        },
+        "tf_btn_share_pct": {
+          "1H": 68.3,
+          "4H": 30.0,
+          "15m_sub": 1.4,
+          "1D": 0.2
+        },
+        "macro_bias_mix": {
+          "long": 146,
+          "short": 65,
+          "both": 36,
+          "neutral": 12
+        }
+      },
+      "normal": {
+        "videos": 321,
+        "mean_plans_per_video": 4.86,
+        "plan_tf_share_pct": {
+          "1D": 41.9,
+          "1H": 34.8,
+          "4H": 7.8,
+          "15m_sub": 7.6,
+          "1W": 7.2,
+          "other": 0.5,
+          "orderflow": 0.1
+        },
+        "tf_btn_share_pct": {
+          "1H": 72.0,
+          "4H": 23.3,
+          "15m_sub": 4.6,
+          "1D": 0.2
+        },
+        "macro_bias_mix": {
+          "long": 175,
+          "short": 85,
+          "both": 44,
+          "neutral": 17
+        }
+      }
+    }
+  },
+  "structure_dictionary": {
+    "f14_baseline": {
+      "15m": {
+        "n": 280,
+        "win_rate": 42.1,
+        "mean_r": 0.083,
+        "pf": 1.14
+      },
+      "1H": {
+        "n": 271,
+        "win_rate": 40.2,
+        "mean_r": 0.041,
+        "pf": 1.07
+      },
+      "4H": {
+        "n": 247,
+        "win_rate": 38.9,
+        "mean_r": 0.015,
+        "pf": 1.02
+      },
+      "1D": {
+        "n": 250,
+        "win_rate": 39.6,
+        "mean_r": 0.088,
+        "pf": 1.13
+      }
+    },
+    "taxonomy_table": [
+      {
+        "code": "prior_hl",
+        "name_zh": "单一前高/前低/流动性",
+        "is_price_structure": true,
+        "count": 755,
+        "share_pct": 20.67,
+        "tag_prevalence_count": 1934,
+        "dist_pct_n": 450,
+        "dist_median_pct": 2.05,
+        "dist_q1_pct": 0.86,
+        "dist_q3_pct": 4.08,
+        "perf": {
+          "15m": {
+            "n": 77,
+            "win_rate": 39.0,
+            "mean_r": 0.011,
+            "pf": 1.02
+          },
+          "1H": {
+            "n": 75,
+            "win_rate": 34.7,
+            "mean_r": -0.077,
+            "pf": 0.89
+          },
+          "4H": {
+            "n": 65,
+            "win_rate": 30.8,
+            "mean_r": -0.197,
+            "pf": 0.73
+          },
+          "1D": {
+            "n": 64,
+            "win_rate": 28.1,
+            "mean_r": -0.262,
+            "pf": 0.67
+          }
+        }
+      },
+      {
+        "code": "range_edge",
+        "name_zh": "盘整区间 / 箱体边界",
+        "is_price_structure": true,
+        "count": 476,
+        "share_pct": 13.03,
+        "tag_prevalence_count": 967,
+        "dist_pct_n": 250,
+        "dist_median_pct": 2.12,
+        "dist_q1_pct": 0.89,
+        "dist_q3_pct": 4.53,
+        "perf": {
+          "15m": {
+            "n": 40,
+            "win_rate": 42.5,
+            "mean_r": 0.104,
+            "pf": 1.18
+          },
+          "1H": {
+            "n": 39,
+            "win_rate": 41.0,
+            "mean_r": 0.082,
+            "pf": 1.14
+          },
+          "4H": {
+            "n": 35,
+            "win_rate": 31.4,
+            "mean_r": -0.254,
+            "pf": 0.65
+          },
+          "1D": {
+            "n": 36,
+            "win_rate": 47.2,
+            "mean_r": 0.326,
+            "pf": 1.57
+          }
+        }
+      },
+      {
+        "code": "equal_hl",
+        "name_zh": "平行高低点 (Equal H/L)",
+        "is_price_structure": true,
+        "count": 388,
+        "share_pct": 10.62,
+        "tag_prevalence_count": 388,
+        "dist_pct_n": 300,
+        "dist_median_pct": 2.09,
+        "dist_q1_pct": 1.07,
+        "dist_q3_pct": 3.62,
+        "perf": {
+          "15m": {
+            "n": 60,
+            "win_rate": 43.3,
+            "mean_r": 0.085,
+            "pf": 1.15
+          },
+          "1H": {
+            "n": 57,
+            "win_rate": 40.4,
+            "mean_r": -0.027,
+            "pf": 0.96
+          },
+          "4H": {
+            "n": 56,
+            "win_rate": 48.2,
+            "mean_r": 0.294,
+            "pf": 1.51
+          },
+          "1D": {
+            "n": 62,
+            "win_rate": 46.8,
+            "mean_r": 0.304,
+            "pf": 1.52
+          }
+        }
+      },
+      {
+        "code": "fvg_gap",
+        "name_zh": "缺口 / FVG / 空缺",
+        "is_price_structure": true,
+        "count": 351,
+        "share_pct": 9.61,
+        "tag_prevalence_count": 435,
+        "dist_pct_n": 173,
+        "dist_median_pct": 2.32,
+        "dist_q1_pct": 1.02,
+        "dist_q3_pct": 4.16,
+        "perf": {
+          "15m": {
+            "n": 23,
+            "win_rate": 56.5,
+            "mean_r": 0.473,
+            "pf": 2.04
+          },
+          "1H": {
+            "n": 23,
+            "win_rate": 47.8,
+            "mean_r": 0.275,
+            "pf": 1.5
+          },
+          "4H": {
+            "n": 21,
+            "win_rate": 42.9,
+            "mean_r": 0.235,
+            "pf": 1.42
+          },
+          "1D": {
+            "n": 21,
+            "win_rate": 33.3,
+            "mean_r": -0.07,
+            "pf": 0.9
+          }
+        }
+      },
+      {
+        "code": "poc_vp",
+        "name_zh": "成交量分布 (POC/VAH/VAL)",
+        "is_price_structure": true,
+        "count": 343,
+        "share_pct": 9.39,
+        "tag_prevalence_count": 382,
+        "dist_pct_n": 206,
+        "dist_median_pct": 1.97,
+        "dist_q1_pct": 0.72,
+        "dist_q3_pct": 3.5,
+        "perf": {
+          "15m": {
+            "n": 27,
+            "win_rate": 33.3,
+            "mean_r": -0.221,
+            "pf": 0.7
+          },
+          "1H": {
+            "n": 25,
+            "win_rate": 36.0,
+            "mean_r": -0.081,
+            "pf": 0.88
+          },
+          "4H": {
+            "n": 24,
+            "win_rate": 41.7,
+            "mean_r": 0.052,
+            "pf": 1.08
+          },
+          "1D": {
+            "n": 22,
+            "win_rate": 36.4,
+            "mean_r": -0.026,
+            "pf": 0.96
+          }
+        }
+      },
+      {
+        "code": "measured_move_chart_line",
+        "name_zh": "测量目标位 / 图表关键划线",
+        "is_price_structure": false,
+        "count": 257,
+        "share_pct": 7.04,
+        "tag_prevalence_count": 2121,
+        "dist_pct_n": 187,
+        "dist_median_pct": 2.32,
+        "dist_q1_pct": 1.03,
+        "dist_q3_pct": 4.12,
+        "perf": {
+          "15m": {
+            "n": 8,
+            "win_rate": 62.5,
+            "mean_r": 0.601,
+            "pf": 2.48
+          },
+          "1H": {
+            "n": 7,
+            "win_rate": 42.9,
+            "mean_r": 0.042,
+            "pf": 1.07
+          },
+          "4H": {
+            "n": 7,
+            "win_rate": 42.9,
+            "mean_r": 0.214,
+            "pf": 1.35
+          },
+          "1D": {
+            "n": 8,
+            "win_rate": 25.0,
+            "mean_r": -0.328,
+            "pf": 0.6
+          }
+        }
+      },
+      {
+        "code": "trendline_channel",
+        "name_zh": "趋势线 / 通道 / 三角楔形",
+        "is_price_structure": true,
+        "count": 217,
+        "share_pct": 5.94,
+        "tag_prevalence_count": 278,
+        "dist_pct_n": 52,
+        "dist_median_pct": 1.67,
+        "dist_q1_pct": 0.87,
+        "dist_q3_pct": 4.16,
+        "perf": {
+          "15m": {
+            "n": 3,
+            "win_rate": 33.3,
+            "mean_r": -0.098,
+            "pf": 0.87
+          },
+          "1H": {
+            "n": 3,
+            "win_rate": 33.3,
+            "mean_r": -0.115,
+            "pf": 0.85
+          },
+          "4H": {
+            "n": 2,
+            "win_rate": 0.0,
+            "mean_r": -1.121,
+            "pf": 0.0
+          },
+          "1D": {
+            "n": 2,
+            "win_rate": 100.0,
+            "mean_r": 1.874,
+            "pf": 99.9
+          }
+        }
+      },
+      {
+        "code": "fib_zone",
+        "name_zh": "斐波那契回撤 (0.618/0.66)",
+        "is_price_structure": true,
+        "count": 189,
+        "share_pct": 5.17,
+        "tag_prevalence_count": 287,
+        "dist_pct_n": 100,
+        "dist_median_pct": 2.72,
+        "dist_q1_pct": 1.08,
+        "dist_q3_pct": 5.09,
+        "perf": {
+          "15m": {
+            "n": 13,
+            "win_rate": 53.8,
+            "mean_r": 0.535,
+            "pf": 2.06
+          },
+          "1H": {
+            "n": 13,
+            "win_rate": 61.5,
+            "mean_r": 0.508,
+            "pf": 2.21
+          },
+          "4H": {
+            "n": 11,
+            "win_rate": 72.7,
+            "mean_r": 0.875,
+            "pf": 3.94
+          },
+          "1D": {
+            "n": 10,
+            "win_rate": 70.0,
+            "mean_r": 1.028,
+            "pf": 4.2
+          }
+        }
+      },
+      {
+        "code": "other",
+        "name_zh": "其他 / 未归类",
+        "is_price_structure": false,
+        "count": 167,
+        "share_pct": 4.57,
+        "tag_prevalence_count": 0,
+        "dist_pct_n": 31,
+        "dist_median_pct": 1.54,
+        "dist_q1_pct": 0.47,
+        "dist_q3_pct": 4.13,
+        "perf": {
+          "15m": {
+            "n": 0,
+            "win_rate": null,
+            "mean_r": null,
+            "pf": null
+          },
+          "1H": {
+            "n": 0,
+            "win_rate": null,
+            "mean_r": null,
+            "pf": null
+          },
+          "4H": {
+            "n": 0,
+            "win_rate": null,
+            "mean_r": null,
+            "pf": null
+          },
+          "1D": {
+            "n": 0,
+            "win_rate": null,
+            "mean_r": null,
+            "pf": null
+          }
+        }
+      },
+      {
+        "code": "orderblock_sd",
+        "name_zh": "订单块 / 供需区",
+        "is_price_structure": true,
+        "count": 131,
+        "share_pct": 3.59,
+        "tag_prevalence_count": 202,
+        "dist_pct_n": 63,
+        "dist_median_pct": 1.9,
+        "dist_q1_pct": 0.6,
+        "dist_q3_pct": 3.37,
+        "perf": {
+          "15m": {
+            "n": 14,
+            "win_rate": 28.6,
+            "mean_r": -0.133,
+            "pf": 0.78
+          },
+          "1H": {
+            "n": 14,
+            "win_rate": 35.7,
+            "mean_r": 0.093,
+            "pf": 1.19
+          },
+          "4H": {
+            "n": 12,
+            "win_rate": 33.3,
+            "mean_r": -0.184,
+            "pf": 0.7
+          },
+          "1D": {
+            "n": 10,
+            "win_rate": 30.0,
+            "mean_r": -0.301,
+            "pf": 0.61
+          }
+        }
+      },
+      {
+        "code": "orderflow_funding",
+        "name_zh": "盘口 / CVD / 资金费率 / OI",
+        "is_price_structure": false,
+        "count": 99,
+        "share_pct": 2.71,
+        "tag_prevalence_count": 317,
+        "dist_pct_n": 18,
+        "dist_median_pct": 2.39,
+        "dist_q1_pct": 1.66,
+        "dist_q3_pct": 3.02,
+        "perf": {
+          "15m": {
+            "n": 0,
+            "win_rate": null,
+            "mean_r": null,
+            "pf": null
+          },
+          "1H": {
+            "n": 0,
+            "win_rate": null,
+            "mean_r": null,
+            "pf": null
+          },
+          "4H": {
+            "n": 0,
+            "win_rate": null,
+            "mean_r": null,
+            "pf": null
+          },
+          "1D": {
+            "n": 0,
+            "win_rate": null,
+            "mean_r": null,
+            "pf": null
+          }
+        }
+      },
+      {
+        "code": "amd_pattern",
+        "name_zh": "AMD 三阶段操纵形态",
+        "is_price_structure": true,
+        "count": 78,
+        "share_pct": 2.14,
+        "tag_prevalence_count": 84,
+        "dist_pct_n": 41,
+        "dist_median_pct": 1.95,
+        "dist_q1_pct": 0.72,
+        "dist_q3_pct": 6.76,
+        "perf": {
+          "15m": {
+            "n": 1,
+            "win_rate": 100.0,
+            "mean_r": 1.487,
+            "pf": 99.9
+          },
+          "1H": {
+            "n": 1,
+            "win_rate": 100.0,
+            "mean_r": 1.563,
+            "pf": 99.9
+          },
+          "4H": {
+            "n": 1,
+            "win_rate": 0.0,
+            "mean_r": -1.192,
+            "pf": 0.0
+          },
+          "1D": {
+            "n": 1,
+            "win_rate": 0.0,
+            "mean_r": -1.116,
+            "pf": 0.0
+          }
+        }
+      },
+      {
+        "code": "sr_flip",
+        "name_zh": "支撑阻力互换 (S/R Flip)",
+        "is_price_structure": true,
+        "count": 73,
+        "share_pct": 2.0,
+        "tag_prevalence_count": 104,
+        "dist_pct_n": 55,
+        "dist_median_pct": 1.44,
+        "dist_q1_pct": 0.78,
+        "dist_q3_pct": 3.43,
+        "perf": {
+          "15m": {
+            "n": 6,
+            "win_rate": 50.0,
+            "mean_r": -0.013,
+            "pf": 0.98
+          },
+          "1H": {
+            "n": 6,
+            "win_rate": 66.7,
+            "mean_r": 0.71,
+            "pf": 2.91
+          },
+          "4H": {
+            "n": 4,
+            "win_rate": 25.0,
+            "mean_r": -0.084,
+            "pf": 0.85
+          },
+          "1D": {
+            "n": 4,
+            "win_rate": 50.0,
+            "mean_r": 0.437,
+            "pf": 1.79
+          }
+        }
+      },
+      {
+        "code": "round_number",
+        "name_zh": "整数心理关口",
+        "is_price_structure": true,
+        "count": 62,
+        "share_pct": 1.7,
+        "tag_prevalence_count": 132,
+        "dist_pct_n": 59,
+        "dist_median_pct": 3.28,
+        "dist_q1_pct": 1.59,
+        "dist_q3_pct": 5.13,
+        "perf": {
+          "15m": {
+            "n": 3,
+            "win_rate": 33.3,
+            "mean_r": -0.077,
+            "pf": 0.89
+          },
+          "1H": {
+            "n": 3,
+            "win_rate": 33.3,
+            "mean_r": -0.082,
+            "pf": 0.89
+          },
+          "4H": {
+            "n": 3,
+            "win_rate": 33.3,
+            "mean_r": -0.086,
+            "pf": 0.88
+          },
+          "1D": {
+            "n": 4,
+            "win_rate": 25.0,
+            "mean_r": -0.331,
+            "pf": 0.59
+          }
+        }
+      },
+      {
+        "code": "neckline_mw_hs",
+        "name_zh": "颈线 / M顶W底 / 头肩 / 杯柄",
+        "is_price_structure": true,
+        "count": 56,
+        "share_pct": 1.53,
+        "tag_prevalence_count": 63,
+        "dist_pct_n": 35,
+        "dist_median_pct": 1.96,
+        "dist_q1_pct": 0.87,
+        "dist_q3_pct": 3.03,
+        "perf": {
+          "15m": {
+            "n": 5,
+            "win_rate": 20.0,
+            "mean_r": -0.516,
+            "pf": 0.43
+          },
+          "1H": {
+            "n": 5,
+            "win_rate": 20.0,
+            "mean_r": -0.517,
+            "pf": 0.43
+          },
+          "4H": {
+            "n": 6,
+            "win_rate": 33.3,
+            "mean_r": -0.348,
+            "pf": 0.53
+          },
+          "1D": {
+            "n": 6,
+            "win_rate": 50.0,
+            "mean_r": 0.414,
+            "pf": 1.77
+          }
+        }
+      },
+      {
+        "code": "pivot_open_close",
+        "name_zh": "日/周/月开收盘枢轴",
+        "is_price_structure": true,
+        "count": 11,
+        "share_pct": 0.3,
+        "tag_prevalence_count": 17,
+        "dist_pct_n": 8,
+        "dist_median_pct": 1.22,
+        "dist_q1_pct": 1.04,
+        "dist_q3_pct": 3.25,
+        "perf": {
+          "15m": {
+            "n": 0,
+            "win_rate": null,
+            "mean_r": null,
+            "pf": null
+          },
+          "1H": {
+            "n": 0,
+            "win_rate": null,
+            "mean_r": null,
+            "pf": null
+          },
+          "4H": {
+            "n": 0,
+            "win_rate": null,
+            "mean_r": null,
+            "pf": null
+          },
+          "1D": {
+            "n": 0,
+            "win_rate": null,
+            "mean_r": null,
+            "pf": null
+          }
+        }
+      }
+    ],
+    "confluence_levels": {
+      "1_single": {
+        "count": 1533,
+        "share_pct": 42.0,
+        "dist_median_pct": 2.18,
+        "perf": {
+          "15m": {
+            "n": 112,
+            "win_rate": 42.0,
+            "mean_r": 0.079,
+            "pf": 1.13
+          },
+          "1H": {
+            "n": 110,
+            "win_rate": 35.5,
+            "mean_r": -0.066,
+            "pf": 0.9
+          },
+          "4H": {
+            "n": 97,
+            "win_rate": 30.9,
+            "mean_r": -0.194,
+            "pf": 0.74
+          },
+          "1D": {
+            "n": 93,
+            "win_rate": 30.1,
+            "mean_r": -0.188,
+            "pf": 0.75
+          }
+        }
+      },
+      "2_double": {
+        "count": 1145,
+        "share_pct": 31.3,
+        "dist_median_pct": 1.96,
+        "perf": {
+          "15m": {
+            "n": 105,
+            "win_rate": 39.0,
+            "mean_r": -0.005,
+            "pf": 0.99
+          },
+          "1H": {
+            "n": 100,
+            "win_rate": 43.0,
+            "mean_r": 0.108,
+            "pf": 1.19
+          },
+          "4H": {
+            "n": 93,
+            "win_rate": 43.0,
+            "mean_r": 0.132,
+            "pf": 1.23
+          },
+          "1D": {
+            "n": 92,
+            "win_rate": 42.4,
+            "mean_r": 0.147,
+            "pf": 1.23
+          }
+        }
+      },
+      "3plus_multi": {
+        "count": 452,
+        "share_pct": 12.4,
+        "dist_median_pct": 2.34,
+        "perf": {
+          "15m": {
+            "n": 55,
+            "win_rate": 45.5,
+            "mean_r": 0.184,
+            "pf": 1.34
+          },
+          "1H": {
+            "n": 54,
+            "win_rate": 44.4,
+            "mean_r": 0.134,
+            "pf": 1.23
+          },
+          "4H": {
+            "n": 50,
+            "win_rate": 46.0,
+            "mean_r": 0.175,
+            "pf": 1.29
+          },
+          "1D": {
+            "n": 57,
+            "win_rate": 52.6,
+            "mean_r": 0.5,
+            "pf": 1.96
+          }
+        }
+      },
+      "0_non_price": {
+        "count": 523,
+        "share_pct": 14.3,
+        "dist_median_pct": 2.23,
+        "perf": {
+          "15m": {
+            "n": 8,
+            "win_rate": 62.5,
+            "mean_r": 0.601,
+            "pf": 2.48
+          },
+          "1H": {
+            "n": 7,
+            "win_rate": 42.9,
+            "mean_r": 0.042,
+            "pf": 1.07
+          },
+          "4H": {
+            "n": 7,
+            "win_rate": 42.9,
+            "mean_r": 0.214,
+            "pf": 1.35
+          },
+          "1D": {
+            "n": 8,
+            "win_rate": 25.0,
+            "mean_r": -0.328,
+            "pf": 0.6
+          }
+        }
+      }
+    },
+    "top_confluence_pairs": [
+      {
+        "pair": "prior_hl + range_edge",
+        "pair_zh": "单一前高/前低/流动性 + 盘整区间 / 箱体边界",
+        "plan_count": 438,
+        "perf": {
+          "15m": {
+            "n": 53,
+            "win_rate": 45.3,
+            "mean_r": 0.182,
+            "pf": 1.35
+          },
+          "1H": {
+            "n": 52,
+            "win_rate": 42.3,
+            "mean_r": 0.122,
+            "pf": 1.22
+          },
+          "4H": {
+            "n": 48,
+            "win_rate": 35.4,
+            "mean_r": -0.102,
+            "pf": 0.85
+          },
+          "1D": {
+            "n": 57,
+            "win_rate": 49.1,
+            "mean_r": 0.375,
+            "pf": 1.67
+          }
+        }
+      },
+      {
+        "pair": "equal_hl + prior_hl",
+        "pair_zh": "平行高低点 (Equal H/L) + 单一前高/前低/流动性",
+        "plan_count": 310,
+        "perf": {
+          "15m": {
+            "n": 51,
+            "win_rate": 43.1,
+            "mean_r": 0.056,
+            "pf": 1.1
+          },
+          "1H": {
+            "n": 48,
+            "win_rate": 41.7,
+            "mean_r": -0.002,
+            "pf": 1.0
+          },
+          "4H": {
+            "n": 47,
+            "win_rate": 48.9,
+            "mean_r": 0.303,
+            "pf": 1.54
+          },
+          "1D": {
+            "n": 54,
+            "win_rate": 50.0,
+            "mean_r": 0.399,
+            "pf": 1.73
+          }
+        }
+      },
+      {
+        "pair": "fvg_gap + prior_hl",
+        "pair_zh": "缺口 / FVG / 空缺 + 单一前高/前低/流动性",
+        "plan_count": 211,
+        "perf": {
+          "15m": {
+            "n": 21,
+            "win_rate": 38.1,
+            "mean_r": -0.009,
+            "pf": 0.99
+          },
+          "1H": {
+            "n": 20,
+            "win_rate": 40.0,
+            "mean_r": 0.049,
+            "pf": 1.08
+          },
+          "4H": {
+            "n": 18,
+            "win_rate": 33.3,
+            "mean_r": -0.006,
+            "pf": 0.99
+          },
+          "1D": {
+            "n": 23,
+            "win_rate": 43.5,
+            "mean_r": 0.234,
+            "pf": 1.38
+          }
+        }
+      },
+      {
+        "pair": "poc_vp + range_edge",
+        "pair_zh": "成交量分布 (POC/VAH/VAL) + 盘整区间 / 箱体边界",
+        "plan_count": 166,
+        "perf": {
+          "15m": {
+            "n": 12,
+            "win_rate": 33.3,
+            "mean_r": -0.283,
+            "pf": 0.62
+          },
+          "1H": {
+            "n": 12,
+            "win_rate": 33.3,
+            "mean_r": -0.203,
+            "pf": 0.73
+          },
+          "4H": {
+            "n": 12,
+            "win_rate": 33.3,
+            "mean_r": -0.189,
+            "pf": 0.74
+          },
+          "1D": {
+            "n": 11,
+            "win_rate": 45.5,
+            "mean_r": 0.272,
+            "pf": 1.45
+          }
+        }
+      },
+      {
+        "pair": "poc_vp + prior_hl",
+        "pair_zh": "成交量分布 (POC/VAH/VAL) + 单一前高/前低/流动性",
+        "plan_count": 138,
+        "perf": {
+          "15m": {
+            "n": 25,
+            "win_rate": 36.0,
+            "mean_r": -0.16,
+            "pf": 0.77
+          },
+          "1H": {
+            "n": 23,
+            "win_rate": 39.1,
+            "mean_r": -0.001,
+            "pf": 1.0
+          },
+          "4H": {
+            "n": 22,
+            "win_rate": 50.0,
+            "mean_r": 0.284,
+            "pf": 1.51
+          },
+          "1D": {
+            "n": 22,
+            "win_rate": 54.5,
+            "mean_r": 0.521,
+            "pf": 2.04
+          }
+        }
+      },
+      {
+        "pair": "fib_zone + prior_hl",
+        "pair_zh": "斐波那契回撤 (0.618/0.66) + 单一前高/前低/流动性",
+        "plan_count": 133,
+        "perf": {
+          "15m": {
+            "n": 13,
+            "win_rate": 53.8,
+            "mean_r": 0.535,
+            "pf": 2.06
+          },
+          "1H": {
+            "n": 13,
+            "win_rate": 61.5,
+            "mean_r": 0.508,
+            "pf": 2.21
+          },
+          "4H": {
+            "n": 11,
+            "win_rate": 72.7,
+            "mean_r": 0.875,
+            "pf": 3.94
+          },
+          "1D": {
+            "n": 11,
+            "win_rate": 63.6,
+            "mean_r": 0.836,
+            "pf": 3.11
+          }
+        }
+      },
+      {
+        "pair": "orderblock_sd + prior_hl",
+        "pair_zh": "订单块 / 供需区 + 单一前高/前低/流动性",
+        "plan_count": 121,
+        "perf": {
+          "15m": {
+            "n": 18,
+            "win_rate": 33.3,
+            "mean_r": 0.012,
+            "pf": 1.02
+          },
+          "1H": {
+            "n": 18,
+            "win_rate": 44.4,
+            "mean_r": 0.235,
+            "pf": 1.44
+          },
+          "4H": {
+            "n": 16,
+            "win_rate": 50.0,
+            "mean_r": 0.275,
+            "pf": 1.52
+          },
+          "1D": {
+            "n": 16,
+            "win_rate": 62.5,
+            "mean_r": 0.721,
+            "pf": 2.74
+          }
+        }
+      },
+      {
+        "pair": "fvg_gap + range_edge",
+        "pair_zh": "缺口 / FVG / 空缺 + 盘整区间 / 箱体边界",
+        "plan_count": 114,
+        "perf": {
+          "15m": {
+            "n": 5,
+            "win_rate": 100.0,
+            "mean_r": 1.944,
+            "pf": 99.9
+          },
+          "1H": {
+            "n": 5,
+            "win_rate": 100.0,
+            "mean_r": 1.944,
+            "pf": 99.9
+          },
+          "4H": {
+            "n": 5,
+            "win_rate": 100.0,
+            "mean_r": 1.941,
+            "pf": 99.9
+          },
+          "1D": {
+            "n": 9,
+            "win_rate": 55.6,
+            "mean_r": 0.582,
+            "pf": 2.2
+          }
+        }
+      },
+      {
+        "pair": "prior_hl + trendline_channel",
+        "pair_zh": "单一前高/前低/流动性 + 趋势线 / 通道 / 三角楔形",
+        "plan_count": 100,
+        "perf": {
+          "15m": {
+            "n": 3,
+            "win_rate": 33.3,
+            "mean_r": -0.098,
+            "pf": 0.87
+          },
+          "1H": {
+            "n": 3,
+            "win_rate": 33.3,
+            "mean_r": -0.115,
+            "pf": 0.85
+          },
+          "4H": {
+            "n": 2,
+            "win_rate": 0.0,
+            "mean_r": -1.121,
+            "pf": 0.0
+          },
+          "1D": {
+            "n": 3,
+            "win_rate": 66.7,
+            "mean_r": 0.89,
+            "pf": 3.48
+          }
+        }
+      },
+      {
+        "pair": "range_edge + trendline_channel",
+        "pair_zh": "盘整区间 / 箱体边界 + 趋势线 / 通道 / 三角楔形",
+        "plan_count": 78,
+        "perf": {
+          "15m": {
+            "n": 2,
+            "win_rate": 50.0,
+            "mean_r": 0.415,
+            "pf": 1.75
+          },
+          "1H": {
+            "n": 2,
+            "win_rate": 50.0,
+            "mean_r": 0.409,
+            "pf": 1.72
+          },
+          "4H": {
+            "n": 2,
+            "win_rate": 50.0,
+            "mean_r": 0.408,
+            "pf": 1.72
+          },
+          "1D": {
+            "n": 1,
+            "win_rate": 100.0,
+            "mean_r": 1.908,
+            "pf": 99.9
+          }
+        }
+      },
+      {
+        "pair": "equal_hl + range_edge",
+        "pair_zh": "平行高低点 (Equal H/L) + 盘整区间 / 箱体边界",
+        "plan_count": 76,
+        "perf": {
+          "15m": {
+            "n": 9,
+            "win_rate": 44.4,
+            "mean_r": 0.004,
+            "pf": 1.01
+          },
+          "1H": {
+            "n": 9,
+            "win_rate": 33.3,
+            "mean_r": -0.312,
+            "pf": 0.58
+          },
+          "4H": {
+            "n": 9,
+            "win_rate": 33.3,
+            "mean_r": -0.221,
+            "pf": 0.7
+          },
+          "1D": {
+            "n": 14,
+            "win_rate": 42.9,
+            "mean_r": 0.189,
+            "pf": 1.3
+          }
+        }
+      },
+      {
+        "pair": "fib_zone + range_edge",
+        "pair_zh": "斐波那契回撤 (0.618/0.66) + 盘整区间 / 箱体边界",
+        "plan_count": 63,
+        "perf": {
+          "15m": {
+            "n": 3,
+            "win_rate": 100.0,
+            "mean_r": 1.927,
+            "pf": 99.9
+          },
+          "1H": {
+            "n": 3,
+            "win_rate": 100.0,
+            "mean_r": 1.351,
+            "pf": 99.9
+          },
+          "4H": {
+            "n": 2,
+            "win_rate": 100.0,
+            "mean_r": 1.939,
+            "pf": 99.9
+          },
+          "1D": {
+            "n": 4,
+            "win_rate": 25.0,
+            "mean_r": -0.338,
+            "pf": 0.58
+          }
+        }
+      },
+      {
+        "pair": "prior_hl + round_number",
+        "pair_zh": "单一前高/前低/流动性 + 整数心理关口",
+        "plan_count": 62,
+        "perf": {
+          "15m": {
+            "n": 9,
+            "win_rate": 44.4,
+            "mean_r": 0.201,
+            "pf": 1.4
+          },
+          "1H": {
+            "n": 9,
+            "win_rate": 44.4,
+            "mean_r": 0.208,
+            "pf": 1.42
+          },
+          "4H": {
+            "n": 8,
+            "win_rate": 62.5,
+            "mean_r": 0.376,
+            "pf": 1.92
+          },
+          "1D": {
+            "n": 9,
+            "win_rate": 55.6,
+            "mean_r": 0.602,
+            "pf": 2.24
+          }
+        }
+      },
+      {
+        "pair": "fib_zone + fvg_gap",
+        "pair_zh": "斐波那契回撤 (0.618/0.66) + 缺口 / FVG / 空缺",
+        "plan_count": 57,
+        "perf": {
+          "15m": {
+            "n": 1,
+            "win_rate": 100.0,
+            "mean_r": 1.958,
+            "pf": 99.9
+          },
+          "1H": {
+            "n": 1,
+            "win_rate": 100.0,
+            "mean_r": 1.953,
+            "pf": 99.9
+          },
+          "4H": {
+            "n": 1,
+            "win_rate": 100.0,
+            "mean_r": 1.953,
+            "pf": 99.9
+          },
+          "1D": {
+            "n": 2,
+            "win_rate": 50.0,
+            "mean_r": 0.449,
+            "pf": 1.85
+          }
+        }
+      },
+      {
+        "pair": "equal_hl + fvg_gap",
+        "pair_zh": "平行高低点 (Equal H/L) + 缺口 / FVG / 空缺",
+        "plan_count": 48,
+        "perf": {
+          "15m": {
+            "n": 7,
+            "win_rate": 14.3,
+            "mean_r": -0.668,
+            "pf": 0.29
+          },
+          "1H": {
+            "n": 6,
+            "win_rate": 16.7,
+            "mean_r": -0.589,
+            "pf": 0.35
+          },
+          "4H": {
+            "n": 5,
+            "win_rate": 20.0,
+            "mean_r": -0.474,
+            "pf": 0.45
+          },
+          "1D": {
+            "n": 9,
+            "win_rate": 55.6,
+            "mean_r": 0.619,
+            "pf": 2.32
+          }
+        }
+      }
+    ]
+  },
+  "engine_rules_spec": {
+    "priority_weights": [
+      {
+        "code": "prior_hl",
+        "name_zh": "单一前高/前低/流动性",
+        "tier": "A_tier",
+        "weight": 1.2,
+        "recommended_dist_pct": [
+          0.86,
+          4.08
+        ],
+        "perf_15m": {
+          "n": 77,
+          "win_rate": 39.0,
+          "mean_r": 0.011,
+          "pf": 1.02
+        },
+        "perf_1H": {
+          "n": 75,
+          "win_rate": 34.7,
+          "mean_r": -0.077,
+          "pf": 0.89
+        }
+      },
+      {
+        "code": "range_edge",
+        "name_zh": "盘整区间 / 箱体边界",
+        "tier": "A_tier",
+        "weight": 1.2,
+        "recommended_dist_pct": [
+          0.89,
+          4.53
+        ],
+        "perf_15m": {
+          "n": 40,
+          "win_rate": 42.5,
+          "mean_r": 0.104,
+          "pf": 1.18
+        },
+        "perf_1H": {
+          "n": 39,
+          "win_rate": 41.0,
+          "mean_r": 0.082,
+          "pf": 1.14
+        }
+      },
+      {
+        "code": "equal_hl",
+        "name_zh": "平行高低点 (Equal H/L)",
+        "tier": "A_tier",
+        "weight": 1.2,
+        "recommended_dist_pct": [
+          1.07,
+          3.62
+        ],
+        "perf_15m": {
+          "n": 60,
+          "win_rate": 43.3,
+          "mean_r": 0.085,
+          "pf": 1.15
+        },
+        "perf_1H": {
+          "n": 57,
+          "win_rate": 40.4,
+          "mean_r": -0.027,
+          "pf": 0.96
+        }
+      },
+      {
+        "code": "fvg_gap",
+        "name_zh": "缺口 / FVG / 空缺",
+        "tier": "S_tier",
+        "weight": 1.5,
+        "recommended_dist_pct": [
+          1.02,
+          4.16
+        ],
+        "perf_15m": {
+          "n": 23,
+          "win_rate": 56.5,
+          "mean_r": 0.473,
+          "pf": 2.04
+        },
+        "perf_1H": {
+          "n": 23,
+          "win_rate": 47.8,
+          "mean_r": 0.275,
+          "pf": 1.5
+        }
+      },
+      {
+        "code": "poc_vp",
+        "name_zh": "成交量分布 (POC/VAH/VAL)",
+        "tier": "C_avoid",
+        "weight": 0.0,
+        "recommended_dist_pct": [
+          0.72,
+          3.5
+        ],
+        "perf_15m": {
+          "n": 27,
+          "win_rate": 33.3,
+          "mean_r": -0.221,
+          "pf": 0.7
+        },
+        "perf_1H": {
+          "n": 25,
+          "win_rate": 36.0,
+          "mean_r": -0.081,
+          "pf": 0.88
+        }
+      },
+      {
+        "code": "measured_move_chart_line",
+        "name_zh": "测量目标位 / 图表关键划线",
+        "tier": "S_tier",
+        "weight": 1.5,
+        "recommended_dist_pct": [
+          1.03,
+          4.12
+        ],
+        "perf_15m": {
+          "n": 8,
+          "win_rate": 62.5,
+          "mean_r": 0.601,
+          "pf": 2.48
+        },
+        "perf_1H": {
+          "n": 7,
+          "win_rate": 42.9,
+          "mean_r": 0.042,
+          "pf": 1.07
+        }
+      },
+      {
+        "code": "trendline_channel",
+        "name_zh": "趋势线 / 通道 / 三角楔形",
+        "tier": "B_neutral",
+        "weight": 1.0,
+        "recommended_dist_pct": [
+          0.87,
+          4.16
+        ],
+        "perf_15m": {
+          "n": 3,
+          "win_rate": 33.3,
+          "mean_r": -0.098,
+          "pf": 0.87
+        },
+        "perf_1H": {
+          "n": 3,
+          "win_rate": 33.3,
+          "mean_r": -0.115,
+          "pf": 0.85
+        }
+      },
+      {
+        "code": "fib_zone",
+        "name_zh": "斐波那契回撤 (0.618/0.66)",
+        "tier": "S_tier",
+        "weight": 1.5,
+        "recommended_dist_pct": [
+          1.08,
+          5.09
+        ],
+        "perf_15m": {
+          "n": 13,
+          "win_rate": 53.8,
+          "mean_r": 0.535,
+          "pf": 2.06
+        },
+        "perf_1H": {
+          "n": 13,
+          "win_rate": 61.5,
+          "mean_r": 0.508,
+          "pf": 2.21
+        }
+      },
+      {
+        "code": "other",
+        "name_zh": "其他 / 未归类",
+        "tier": "B_neutral",
+        "weight": 1.0,
+        "recommended_dist_pct": [
+          0.47,
+          4.13
+        ],
+        "perf_15m": {
+          "n": 0,
+          "win_rate": null,
+          "mean_r": null,
+          "pf": null
+        },
+        "perf_1H": {
+          "n": 0,
+          "win_rate": null,
+          "mean_r": null,
+          "pf": null
+        }
+      },
+      {
+        "code": "orderblock_sd",
+        "name_zh": "订单块 / 供需区",
+        "tier": "A_tier",
+        "weight": 1.2,
+        "recommended_dist_pct": [
+          0.6,
+          3.37
+        ],
+        "perf_15m": {
+          "n": 14,
+          "win_rate": 28.6,
+          "mean_r": -0.133,
+          "pf": 0.78
+        },
+        "perf_1H": {
+          "n": 14,
+          "win_rate": 35.7,
+          "mean_r": 0.093,
+          "pf": 1.19
+        }
+      },
+      {
+        "code": "orderflow_funding",
+        "name_zh": "盘口 / CVD / 资金费率 / OI",
+        "tier": "B_neutral",
+        "weight": 1.0,
+        "recommended_dist_pct": [
+          1.66,
+          3.02
+        ],
+        "perf_15m": {
+          "n": 0,
+          "win_rate": null,
+          "mean_r": null,
+          "pf": null
+        },
+        "perf_1H": {
+          "n": 0,
+          "win_rate": null,
+          "mean_r": null,
+          "pf": null
+        }
+      },
+      {
+        "code": "amd_pattern",
+        "name_zh": "AMD 三阶段操纵形态",
+        "tier": "B_neutral",
+        "weight": 1.0,
+        "recommended_dist_pct": [
+          0.72,
+          6.76
+        ],
+        "perf_15m": {
+          "n": 1,
+          "win_rate": 100.0,
+          "mean_r": 1.487,
+          "pf": 99.9
+        },
+        "perf_1H": {
+          "n": 1,
+          "win_rate": 100.0,
+          "mean_r": 1.563,
+          "pf": 99.9
+        }
+      },
+      {
+        "code": "sr_flip",
+        "name_zh": "支撑阻力互换 (S/R Flip)",
+        "tier": "S_tier",
+        "weight": 1.5,
+        "recommended_dist_pct": [
+          0.78,
+          3.43
+        ],
+        "perf_15m": {
+          "n": 6,
+          "win_rate": 50.0,
+          "mean_r": -0.013,
+          "pf": 0.98
+        },
+        "perf_1H": {
+          "n": 6,
+          "win_rate": 66.7,
+          "mean_r": 0.71,
+          "pf": 2.91
+        }
+      },
+      {
+        "code": "round_number",
+        "name_zh": "整数心理关口",
+        "tier": "B_neutral",
+        "weight": 1.0,
+        "recommended_dist_pct": [
+          1.59,
+          5.13
+        ],
+        "perf_15m": {
+          "n": 3,
+          "win_rate": 33.3,
+          "mean_r": -0.077,
+          "pf": 0.89
+        },
+        "perf_1H": {
+          "n": 3,
+          "win_rate": 33.3,
+          "mean_r": -0.082,
+          "pf": 0.89
+        }
+      },
+      {
+        "code": "neckline_mw_hs",
+        "name_zh": "颈线 / M顶W底 / 头肩 / 杯柄",
+        "tier": "C_avoid",
+        "weight": 0.0,
+        "recommended_dist_pct": [
+          0.87,
+          3.03
+        ],
+        "perf_15m": {
+          "n": 5,
+          "win_rate": 20.0,
+          "mean_r": -0.516,
+          "pf": 0.43
+        },
+        "perf_1H": {
+          "n": 5,
+          "win_rate": 20.0,
+          "mean_r": -0.517,
+          "pf": 0.43
+        }
+      },
+      {
+        "code": "pivot_open_close",
+        "name_zh": "日/周/月开收盘枢轴",
+        "tier": "B_neutral",
+        "weight": 1.0,
+        "recommended_dist_pct": [
+          1.04,
+          3.25
+        ],
+        "perf_15m": {
+          "n": 0,
+          "win_rate": null,
+          "mean_r": null,
+          "pf": null
+        },
+        "perf_1H": {
+          "n": 0,
+          "win_rate": null,
+          "mean_r": null,
+          "pf": null
+        }
+      }
+    ],
+    "confluence_bonus": {
+      "1_single": 0.0,
+      "2_double": 0.25,
+      "3plus_multi": 0.5
+    },
+    "line_persistence_rule": {
+      "tolerance_pct": 0.3,
+      "high_persistence_min_videos": 3,
+      "note": "Strictly causal past-only video count"
+    },
+    "negative_expectation_blacklist": [
+      {
+        "code": "poc_vp",
+        "name_zh": "成交量分布 (POC/VAH/VAL)",
+        "reason": "Negative net R (after costs & 0.01%/8h funding) on F1/F4 A/B1/B2 backtest",
+        "perf_15m": {
+          "n": 27,
+          "win_rate": 33.3,
+          "mean_r": -0.221,
+          "pf": 0.7
+        },
+        "perf_1H": {
+          "n": 25,
+          "win_rate": 36.0,
+          "mean_r": -0.081,
+          "pf": 0.88
+        },
+        "perf_4H": {
+          "n": 24,
+          "win_rate": 41.7,
+          "mean_r": 0.052,
+          "pf": 1.08
+        }
+      },
+      {
+        "code": "neckline_mw_hs",
+        "name_zh": "颈线 / M顶W底 / 头肩 / 杯柄",
+        "reason": "Negative net R (after costs & 0.01%/8h funding) on F1/F4 A/B1/B2 backtest",
+        "perf_15m": {
+          "n": 5,
+          "win_rate": 20.0,
+          "mean_r": -0.516,
+          "pf": 0.43
+        },
+        "perf_1H": {
+          "n": 5,
+          "win_rate": 20.0,
+          "mean_r": -0.517,
+          "pf": 0.43
+        },
+        "perf_4H": {
+          "n": 6,
+          "win_rate": 33.3,
+          "mean_r": -0.348,
+          "pf": 0.53
+        }
+      }
+    ]
+  }
+}
