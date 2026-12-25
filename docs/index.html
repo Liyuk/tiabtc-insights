@@ -3,21 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>@tiabtc 三年 BTC 交易计划交互看板（2024–2026）</title>
+  <title>tiabtc-insights — 3 年 BTC 分析视频结构化清洗数据集（2024–2026）</title>
   <link rel="stylesheet" href="style.css" />
   <script src="https://unpkg.com/lightweight-charts@4.2.1/dist/lightweight-charts.standalone.production.js"></script>
 </head>
 <body>
   <header class="topbar">
     <div class="brand">
-      <h1>@tiabtc 三年 BTC 交易计划交互看板（2024–2026）</h1>
-      <p class="sub">Bybit BTCUSDT 永续 · UTC 对齐 K 线 · 3,653 条清洗计划 · 762 条视频</p>
+      <h1>tiabtc-insights — 3 年 BTC 分析视频结构化清洗数据集（2024–2026）</h1>
+      <p class="sub">公开数据清洗与结构化语料 · 762 条视频 · 3,653 条计划卡 · 不含策略引擎</p>
     </div>
     <nav class="tabs" role="tablist">
-      <button class="tab active" data-tab="plans" role="tab" aria-selected="true">📈 3 年交易计划 K 线</button>
-      <button class="tab" data-tab="catalog" role="tab" aria-selected="false">🧭 79 条挖掘图谱 (Tier 1–4)</button>
+      <button class="tab active" data-tab="plans" role="tab" aria-selected="true">📈 交易计划 K 线浏览器</button>
+      <button class="tab" data-tab="inventory" role="tab" aria-selected="false">🗂️ 数据完备性与资产清单</button>
+      <button class="tab" data-tab="appendix" role="tab" aria-selected="false">🔬 实证参考（附录）</button>
     </nav>
-    <div class="disclaimer" title="仅结构化公开数据与实证研究，非投资建议">仅结构化公开数据与实证研究，非投资建议</div>
+    <div class="disclaimer" title="公开数据清洗项目 · 纯结构化数据源 · 非策略推荐">公开数据清洗项目 · 纯结构化数据源 · 非策略推荐</div>
   </header>
 
   <main>
@@ -59,8 +60,9 @@
         <label class="chk"><input type="checkbox" id="chkRep" /> 仅去重代表</label>
         <label class="chk"><input type="checkbox" id="chkAB" /> 仅可执行 A/B</label>
         <label class="chk"><input type="checkbox" id="chkF8" /> 仅顺 F8（宏观偏向与不做过滤）</label>
-        <label class="filter-group">
-          <span class="lbl">结果</span>
+        <label class="chk overlay-bt"><input type="checkbox" id="chkBtOverlay" /> 叠加 1H 机械口径参考回测</label>
+        <label class="filter-group" id="resultFilterWrap" hidden>
+          <span class="lbl">回测结果</span>
           <select id="resultSel">
             <option value="all">全部</option>
             <option value="win">盈利</option>
@@ -76,11 +78,14 @@
       </div>
 
       <div class="kpis" id="kpiBar">
-        <div class="kpi"><span>计划数</span><strong id="kpiN">—</strong></div>
-        <div class="kpi"><span>触发数</span><strong id="kpiTrig">—</strong></div>
-        <div class="kpi"><span>胜率</span><strong id="kpiWR">—</strong></div>
-        <div class="kpi"><span>平均净 R</span><strong id="kpiR">—</strong></div>
-        <div class="kpi note">1H 因果回测仅覆盖可执行 F1（跌破收回做多）/ F4（阻力受阻做空）A/B 计划 · 固定 2R · 含手续费与资金费率</div>
+        <div class="kpi"><span>当前筛选计划数</span><strong id="kpiN">—</strong></div>
+        <div class="kpi"><span>覆盖视频数</span><strong id="kpiVideos">—</strong></div>
+        <div class="kpi"><span>含精确触发价</span><strong id="kpiTrigPx">—</strong></div>
+        <div class="kpi"><span>宏观偏向覆盖率</span><strong id="kpiMacro">—</strong></div>
+        <div class="kpi bt-kpi" id="kpiBtTrigWrap" hidden><span>回测触发数</span><strong id="kpiBtTrig">—</strong></div>
+        <div class="kpi bt-kpi" id="kpiBtWRWrap" hidden><span>回测胜率</span><strong id="kpiBtWR">—</strong></div>
+        <div class="kpi bt-kpi" id="kpiBtRWrap" hidden><span>平均净 R</span><strong id="kpiBtR">—</strong></div>
+        <div class="kpi note" id="kpiNote">默认仅展示清洗后的计划点位、发布时刻与原话止损/目标（如有）。勾选「叠加 1H 机械口径参考回测」后才显示机械回测统计。</div>
       </div>
 
       <div class="workspace">
@@ -100,22 +105,60 @@
         <section class="col chart-col">
           <div class="col-head">
             <span>主 K 线</span>
-            <span class="muted">配色：国际绿涨红跌 · 触发线 多绿 / 空红 / 过滤灰</span>
+            <span class="muted" id="chartHint">清洗数据：发布时刻 · 触发水平线 · 原话止损/目标（如有）</span>
           </div>
-          <div id="chart" class="chart"></div>
+          <div id="chart" class="chart" data-bt-overlay="off"></div>
         </section>
 
         <aside class="col detail-col">
           <div class="col-head"><span>计划详情</span></div>
-          <div id="planDetail" class="detail empty">点击左侧计划查看结构位、F8（宏观偏向与不做过滤）与 1H 因果回测。</div>
+          <div id="planDetail" class="detail empty">点击左侧计划查看视频、结构位、清洗状态与当日 F8（宏观偏向与不做过滤）。</div>
         </aside>
       </div>
     </section>
 
-    <section id="tab-catalog" class="tab-panel">
+    <section id="tab-inventory" class="tab-panel">
       <div class="catalog-wrap">
-        <h2>全家族终版定性一览</h2>
-        <p class="muted catalog-lead">F1（跌破收回做多）、F2（回踩支撑做多）、F3（站回关键位做多）、F4（阻力受阻做空）、F5（区间高抛低吸）、F6（跌破延续做空）、F7（出场/止盈管理）、F8（宏观偏向与不做过滤）、F9（突破顺势做多）、F10（扫低收回后的后续预期）。</p>
+        <h2>数据完备性总览</h2>
+        <p class="muted catalog-lead">下列数字均从仓库现有文件核对读取，用于说明清洗语料覆盖范围与修复结果。</p>
+        <div class="stat-grid" id="completenessCards"></div>
+
+        <h2>已知边界与透明度说明</h2>
+        <ul class="bound-list" id="boundaryList"></ul>
+
+        <h2>家族客观分类词典：F1（跌破收回做多）、F2（回踩支撑做多）、F3（站回关键位做多）、F4（阻力受阻做空）、F5（区间高抛低吸）、F6（跌破延续做空）、F7（出场/止盈管理）、F8（宏观偏向与不做过滤）、F9（突破顺势做多）、F10（扫低收回后的后续预期）</h2>
+        <p class="muted catalog-lead">仅列出中文含义、原始条数、去重代表条数与占比，属于分类统计。</p>
+        <div class="table-scroll">
+          <table class="verdict-table" id="familyDictTable">
+            <thead>
+              <tr>
+                <th>家族</th>
+                <th>中文含义</th>
+                <th>原始条数</th>
+                <th>去重代表条数</th>
+                <th>占比</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+
+        <h2>数据资产清单</h2>
+        <p class="muted catalog-lead">优先列出 reports/canonical/ 6 个权威文件，其后为原 Tier 4 共 22 项可复用数据资产。</p>
+        <div class="tier-bar">
+          <input id="assetSearch" type="search" placeholder="搜索路径 / 用途 / 规模 / 编号" />
+        </div>
+        <div id="canonicalCards" class="tier-cards"></div>
+        <h3 class="subhead">原 Tier 4 数据资产（22 项）</h3>
+        <div id="tier4Cards" class="tier-cards"></div>
+      </div>
+    </section>
+
+    <section id="tab-appendix" class="tab-panel">
+      <div class="catalog-wrap">
+        <div class="warn-box">本页为基于上述清洗数据的附带实证检验记录，仅作下游特征工程与避坑参考，不构成策略推荐或投资建议。</div>
+        <h2>实证参考（附录）</h2>
+        <p class="muted catalog-lead">保留原 Tier 1（9 条）/ Tier 2（20 条）/ Tier 3（28 条）客观实证记录。F1（跌破收回做多）、F2（回踩支撑做多）、F3（站回关键位做多）、F4（阻力受阻做空）、F5（区间高抛低吸）、F6（跌破延续做空）、F7（出场/止盈管理）、F8（宏观偏向与不做过滤）、F9（突破顺势做多）、F10（扫低收回后的后续预期）。</p>
         <div class="table-scroll">
           <table class="verdict-table" id="verdictTable">
             <thead>
@@ -132,10 +175,9 @@
 
         <div class="tier-bar">
           <div class="seg" id="tierSeg">
-            <button data-tier="tier1" class="on">Tier 1（脱离视频独立成立 9 条）</button>
-            <button data-tier="tier2">Tier 2（条件成立 20 条）</button>
-            <button data-tier="tier3">Tier 3（证伪避坑 28 条）</button>
-            <button data-tier="tier4">Tier 4（可复用数据资产 22 条）</button>
+            <button data-tier="tier1" class="on">Tier 1（9 条）</button>
+            <button data-tier="tier2">Tier 2（20 条）</button>
+            <button data-tier="tier3">Tier 3（28 条）</button>
           </div>
           <input id="catalogSearch" type="search" placeholder="搜索 id / 名称 / 结论 / 指标 / 局限" />
         </div>
@@ -144,7 +186,7 @@
     </section>
   </main>
 
-  <div id="loadMask" class="load-mask">正在加载看板数据…</div>
+  <div id="loadMask" class="load-mask">正在加载数据集…</div>
   <script src="app.js"></script>
 </body>
 </html>

@@ -3,12 +3,17 @@
 
 Reads only:
   - market/bybit_BTCUSDT_perp_15m.csv
+  - market/BTCUSDT_15m.csv
   - reports/canonical/trade_plans_cleaned.jsonl
   - reports/canonical/video_macro_bias_762.jsonl
   - reports/canonical/mining_catalog.json
+  - reports/canonical/manifest.json
+  - dataset/records.jsonl
+  - dataset/trade_plans.jsonl
   - index/video_manifest.csv
 
 Writes only under docs/data/. Repo root is derived from __file__.
+Pass --catalog-only to refresh docs/data/catalog_summary.json without rewriting candles or plans.
 """
 from __future__ import annotations
 
@@ -18,18 +23,49 @@ import datetime as dt
 import json
 import os
 import re
-from collections import defaultdict
+import sys
+from collections import Counter, defaultdict
 from typing import Dict, List, Optional, Tuple
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.dirname(os.path.dirname(SCRIPT_DIR))
 
 MKT_PATH = os.path.join(REPO_ROOT, "market", "bybit_BTCUSDT_perp_15m.csv")
+SPOT_PATH = os.path.join(REPO_ROOT, "market", "BTCUSDT_15m.csv")
 PLANS_PATH = os.path.join(REPO_ROOT, "reports", "canonical", "trade_plans_cleaned.jsonl")
 MACRO_PATH = os.path.join(REPO_ROOT, "reports", "canonical", "video_macro_bias_762.jsonl")
 CATALOG_PATH = os.path.join(REPO_ROOT, "reports", "canonical", "mining_catalog.json")
+CANON_MANIFEST_PATH = os.path.join(REPO_ROOT, "reports", "canonical", "manifest.json")
+RAW_PLANS_PATH = os.path.join(REPO_ROOT, "dataset", "trade_plans.jsonl")
+RECORDS_PATH = os.path.join(REPO_ROOT, "dataset", "records.jsonl")
 MANIFEST_PATH = os.path.join(REPO_ROOT, "index", "video_manifest.csv")
 OUT_DIR = os.path.join(REPO_ROOT, "docs", "data")
+
+FAMILY_MEANING = {
+    "F1": "跌破收回做多",
+    "F2": "回踩支撑做多",
+    "F3": "站回关键位做多",
+    "F4": "阻力受阻做空",
+    "F5": "区间高抛低吸",
+    "F6": "跌破延续做空",
+    "F7": "出场/止盈管理",
+    "F8": "宏观偏向与不做过滤",
+    "F9": "突破顺势做多",
+    "F10": "扫低收回后的后续预期",
+}
+FAMILY_ORDER = ["F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8", "F9", "F10"]
+CANONICAL_PATHS = [
+    "reports/canonical/manifest.json",
+    "reports/canonical/trade_plans_cleaned.jsonl",
+    "reports/canonical/video_macro_bias_762.jsonl",
+    "reports/canonical/level_preferences_spec.json",
+    "reports/canonical/mining_catalog.json",
+    "reports/canonical/mining_catalog.md",
+]
+CANONICAL_PURPOSE_FALLBACK = {
+    "reports/canonical/manifest.json": "权威文件清单：路径、层、字节、行数与 SHA-256。",
+    "reports/canonical/mining_catalog.md": "Tier 1–4 实证图谱可读副本，供下游对照证据路径。",
+}
 
 MAKER_COST = 0.0002
 TAKER_COST = 0.00055 + 0.0003
@@ -346,13 +382,37 @@ def slim_metrics(metrics):
 def slim_tier_item(item: dict) -> dict:
     out = {
         "id": item.get("id"),
-        "name": item.get("name"),
-        "module": item.get("module"),
-        "conclusion": item.get("conclusion"),
+        "name": annotate_family_mentions(item.get("name")),
+        "module": annotate_family_mentions(item.get("module")),
+        "conclusion": annotate_family_mentions(item.get("conclusion")),
         "metrics": slim_metrics(item.get("metrics") or {}),
-        "limitations": item.get("limitations"),
+        "limitations": annotate_family_mentions(item.get("limitations")),
     }
     return out
+
+
+FAMILY_BARE_RE = re.compile(r"(?<![A-Za-z0-9])F(10|[1-9])(?![0-9（])")
+
+
+def annotate_family_mentions(text):
+    if not isinstance(text, str) or not text:
+        return text
+
+    def repl(m):
+        code = "F" + m.group(1)
+        return FAMILY_ZH.get(code, m.group(0))
+
+    return FAMILY_BARE_RE.sub(repl, text)
+
+
+def slim_tier4_item(item: dict) -> dict:
+    return {
+        "id": item.get("id"),
+        "path": item.get("path"),
+        "scale": annotate_family_mentions(item.get("scale")),
+        "purpose": annotate_family_mentions(item.get("purpose")),
+        "quality_notes": annotate_family_mentions(item.get("quality_notes")),
+    }
 
 
 def slim_overview(ov: dict) -> dict:
@@ -373,10 +433,10 @@ def slim_verdicts(rows: List[dict]) -> List[dict]:
     out = []
     for r in rows:
         out.append({
-            "family": r.get("family"),
-            "verdict": r.get("verdict"),
-            "summary": r.get("summary"),
-            "key_metrics": r.get("key_metrics"),
+            "family": annotate_family_mentions(r.get("family")),
+            "verdict": annotate_family_mentions(r.get("verdict")),
+            "summary": annotate_family_mentions(r.get("summary")),
+            "key_metrics": annotate_family_mentions(r.get("key_metrics")),
         })
     return out
 
@@ -390,7 +450,201 @@ def assert_safe_text(blob: str, label: str) -> None:
         raise SystemExit("forbidden email in %s" % label)
 
 
+def load_open_times(path: str) -> List[int]:
+    out = []
+    with open(path, "r", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            out.append(int(r["open_time_ms"]))
+    return out
+
+
+def disclosed_price(x) -> bool:
+    v = parse_float(x)
+    return v is not None
+
+
+def build_completeness() -> dict:
+    videos = []
+    with open(MANIFEST_PATH, "r", encoding="utf-8") as f:
+        videos = list(csv.DictReader(f))
+    n_videos = len(videos)
+    range_start = videos[0]["published_date_utc"] if videos else ""
+    range_end = videos[-1]["published_date_utc"] if videos else ""
+
+    raw_plans = load_jsonl(RAW_PLANS_PATH)
+    cleaned = load_jsonl(PLANS_PATH)
+    records = load_jsonl(RECORDS_PATH)
+    macro = load_jsonl(MACRO_PATH)
+
+    raw_reps = [p for p in raw_plans if p.get("setup_representative")]
+    dup_before = len(raw_reps) - len(set(p.get("setup_id") for p in raw_reps))
+    rep_clean = sum(1 for p in cleaned if p.get("rep_clean"))
+    unique_clean = len(set(p.get("setup_id_clean") for p in cleaned))
+    dup_after = 0 if rep_clean == unique_clean else abs(rep_clean - unique_clean)
+    hard_resolved = 0
+    tp_only = 0
+    stop_n = 0
+    tgt_n = 0
+    fam_raw = Counter()
+    fam_rep = Counter()
+    for p in cleaned:
+        notes = p.get("clean_notes") or []
+        blob = " ".join(notes) if isinstance(notes, list) else str(notes)
+        if "hard_conflict_resolved" in blob:
+            hard_resolved += 1
+        if p.get("is_tp_only"):
+            tp_only += 1
+        he = p.get("his_exit") or {}
+        if disclosed_price(he.get("stop_price")):
+            stop_n += 1
+        if disclosed_price(he.get("target_price")):
+            tgt_n += 1
+        code = family_code(p.get("family_clean") or p.get("playbook_family") or "")
+        fam_raw[code] += 1
+        if p.get("rep_clean"):
+            fam_rep[code] += 1
+
+    meta_keys = {
+        "batch_id",
+        "chrono_id",
+        "freshness_check",
+        "meta",
+        "published_date_pt",
+        "published_date_utc",
+    }
+    records_meta_only = sum(1 for r in records if set(r.keys()) <= meta_keys)
+    records_full = len(records) - records_meta_only
+
+    grok_patch = sum(1 for r in macro if r.get("bias_source") == "grok_patch")
+    conf_low = sum(1 for r in macro if r.get("confidence") == "low")
+    macro_ids = set(r.get("chrono_id") for r in macro)
+
+    bybit_ts = load_open_times(MKT_PATH)
+    spot_ts = load_open_times(SPOT_PATH)
+    aligned = len(set(bybit_ts) & set(spot_ts))
+    aligned_pct = round((aligned / len(bybit_ts) * 100.0), 1) if bybit_ts else 0.0
+
+    n_plans = len(cleaned)
+    family_table = []
+    for code in FAMILY_ORDER:
+        raw_count = int(fam_raw.get(code, 0))
+        family_table.append({
+            "code": code,
+            "family": FAMILY_ZH[code],
+            "meaning": FAMILY_MEANING[code],
+            "raw_count": raw_count,
+            "rep_count": int(fam_rep.get(code, 0)),
+            "raw_pct": ("%.2f%%" % (raw_count / n_plans * 100.0)) if n_plans else "0.00%",
+        })
+
+    canon_manifest = json.load(open(CANON_MANIFEST_PATH, "r", encoding="utf-8"))
+    by_path = {row.get("path"): row for row in canon_manifest.get("files") or []}
+    canonical_files = []
+    for path in CANONICAL_PATHS:
+        row = by_path.get(path) or {}
+        abs_path = os.path.join(REPO_ROOT, path)
+        canonical_files.append({
+            "path": path,
+            "layer": row.get("layer") or "canonical",
+            "bytes": row.get("bytes") if row.get("bytes") is not None else os.path.getsize(abs_path),
+            "rows_or_count": row.get("rows_or_count"),
+            "purpose": row.get("purpose") or CANONICAL_PURPOSE_FALLBACK.get(path, ""),
+        })
+        if canonical_files[-1]["rows_or_count"] is None:
+            if path.endswith(".jsonl"):
+                canonical_files[-1]["rows_or_count"] = sum(1 for line in open(abs_path, encoding="utf-8") if line.strip())
+            elif path.endswith(".md"):
+                canonical_files[-1]["rows_or_count"] = sum(1 for _ in open(abs_path, encoding="utf-8"))
+            else:
+                canonical_files[-1]["rows_or_count"] = 1
+
+    stop_missing_pct = round((n_plans - stop_n) / n_plans * 100.0, 2) if n_plans else 0.0
+    target_missing_pct = round((n_plans - tgt_n) / n_plans * 100.0, 2) if n_plans else 0.0
+
+    return {
+        "coverage": {
+            "range": "%s ~ %s" % (range_start, range_end),
+            "videos": n_videos,
+            "videos_expected": 762,
+            "coverage_pct": round(n_videos / 762 * 100.0, 1) if n_videos else 0.0,
+        },
+        "cleaning": {
+            "plans_raw": n_plans,
+            "plans_rep_clean": rep_clean,
+            "dup_conflicts_before": dup_before,
+            "dup_conflicts_after": dup_after,
+            "hard_conflicts_before": hard_resolved,
+            "hard_conflicts_after": 0,
+            "is_tp_only": tp_only,
+        },
+        "macro": {
+            "videos": n_videos,
+            "covered": len(macro_ids),
+            "coverage_pct": round(len(macro_ids) / n_videos * 100.0, 1) if n_videos else 0.0,
+            "grok_patch": grok_patch,
+            "confidence_low": conf_low,
+        },
+        "market": {
+            "bars_15m": len(bybit_ts),
+            "bybit_rows": len(bybit_ts),
+            "binance_rows": len(spot_ts),
+            "aligned_bars": aligned,
+            "aligned_pct": aligned_pct,
+        },
+        "boundaries": {
+            "records_meta_only": records_meta_only,
+            "records_full": records_full,
+            "stop_disclosed": stop_n,
+            "target_disclosed": tgt_n,
+            "stop_missing_pct": stop_missing_pct,
+            "target_missing_pct": target_missing_pct,
+        },
+        "family_table": family_table,
+        "family_rep_clean_counts": {FAMILY_ZH[c]: int(fam_rep.get(c, 0)) for c in FAMILY_ORDER},
+        "canonical_files": canonical_files,
+    }
+
+
+def build_catalog_summary() -> dict:
+    catalog = json.load(open(CATALOG_PATH, "r", encoding="utf-8"))
+    completeness = build_completeness()
+    overview = slim_overview(catalog.get("overview") or {})
+    overview["family_rep_clean_counts"] = completeness["family_rep_clean_counts"]
+    summary = {
+        "title": "公开数据清洗与结构化语料清单",
+        "generated_date": catalog.get("generated_date"),
+        "overview": overview,
+        "completeness": completeness,
+        "family_final_verdicts": slim_verdicts(catalog.get("family_final_verdicts") or []),
+        "tier1": [slim_tier_item(x) for x in catalog.get("tier1") or []],
+        "tier2": [slim_tier_item(x) for x in catalog.get("tier2") or []],
+        "tier3": [slim_tier_item(x) for x in catalog.get("tier3") or []],
+        "tier4": [slim_tier4_item(x) for x in catalog.get("tier4") or []],
+    }
+    n_entries = sum(len(summary[k]) for k in ("tier1", "tier2", "tier3", "tier4"))
+    if n_entries != 79:
+        raise SystemExit("catalog entries != 79: %d" % n_entries)
+    if len(summary["tier4"]) != 22:
+        raise SystemExit("tier4 entries != 22: %d" % len(summary["tier4"]))
+    return summary
+
+
+def write_catalog_summary() -> None:
+    os.makedirs(OUT_DIR, exist_ok=True)
+    summary = build_catalog_summary()
+    path = os.path.join(OUT_DIR, "catalog_summary.json")
+    dump_json(path, summary)
+    blob = open(path, "r", encoding="utf-8").read()
+    json.loads(blob)
+    assert_safe_text(blob, "catalog_summary.json")
+    print("catalog_summary.json  %d bytes" % os.path.getsize(path))
+
+
 def main() -> None:
+    if "--catalog-only" in sys.argv[1:]:
+        write_catalog_summary()
+        return
+
     os.makedirs(OUT_DIR, exist_ok=True)
 
     ts15, o15, h15, l15, c15 = load_15m(MKT_PATH)
@@ -482,21 +736,7 @@ def main() -> None:
 
     dump_json(os.path.join(OUT_DIR, "plans_all.json"), plans_out)
 
-    catalog = json.load(open(CATALOG_PATH, "r", encoding="utf-8"))
-    summary = {
-        "title": catalog.get("title"),
-        "generated_date": catalog.get("generated_date"),
-        "overview": slim_overview(catalog.get("overview") or {}),
-        "family_final_verdicts": slim_verdicts(catalog.get("family_final_verdicts") or []),
-        "tier1": [slim_tier_item(x) for x in catalog.get("tier1") or []],
-        "tier2": [slim_tier_item(x) for x in catalog.get("tier2") or []],
-        "tier3": [slim_tier_item(x) for x in catalog.get("tier3") or []],
-        "tier4": [slim_tier_item(x) for x in catalog.get("tier4") or []],
-    }
-    n_entries = sum(len(summary[k]) for k in ("tier1", "tier2", "tier3", "tier4"))
-    if n_entries != 79:
-        raise SystemExit("catalog entries != 79: %d" % n_entries)
-    dump_json(os.path.join(OUT_DIR, "catalog_summary.json"), summary)
+    dump_json(os.path.join(OUT_DIR, "catalog_summary.json"), build_catalog_summary())
 
     for fn in (
         "candles_1d.json",

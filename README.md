@@ -1,21 +1,31 @@
-# tiabtc-insights — 纯数据源与客观实证支撑仓库（不含策略引擎代码）
+# tiabtc-insights — 公开数据清洗与结构化语料项目（3 年 BTC 行情分析视频，不含策略引擎）
 
-[![Live Chart](https://img.shields.io/badge/GitHub%20Pages-Live%20Chart-2563eb?logo=github)](https://liyuk.github.io/tiabtc-insights/)
-[![Window](https://img.shields.io/badge/Coverage-2024--01%20~%202026--12-0f766e)](#)
-[![Dataset](https://img.shields.io/badge/Videos%20%2F%20Plans-762%20%2F%203%2C653-475569)](#)
-[![Catalog](https://img.shields.io/badge/Empirical%20Findings-79%20(Tier%201--4)-7c3aed)](#)
-[![Disclaimer](https://img.shields.io/badge/Data%20Only-Not%20Financial%20Advice-b45309)](#使用与免责声明)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Structured%20Corpus-2563eb?logo=github)](https://liyuk.github.io/tiabtc-insights/)
+[![Window](https://img.shields.io/badge/Coverage-2024--01--02%20~%202026--12--22-0f766e)](#数据完备性与清洗修复汇总)
+[![Dataset](https://img.shields.io/badge/Videos%20%2F%20Plans-762%20%2F%203%2C653-475569)](#数据完备性与清洗修复汇总)
+[![Project](https://img.shields.io/badge/Public%20Data%20Cleaning-Structured%20Source-7c3aed)](#)
+[![Disclaimer](https://img.shields.io/badge/Not%20A%20Strategy%20Engine-Not%20Financial%20Advice-b45309)](#使用与免责声明)
 
-> **在线交互式看盘看板（GitHub Pages）**：https://liyuk.github.io/tiabtc-insights/  
-> 完整展示 3 年 `1D / 4H / 1H` BTC K 线、全部 3,653 条清洗后计划点位、YouTube 精确秒数跳转与 79 条挖掘图谱（Tier 1–4）。
+> **在线结构化数据浏览器（GitHub Pages）**：https://liyuk.github.io/tiabtc-insights/  
+> 默认展示清洗后的交易计划点位与 3 年 `1D / 4H / 1H` BTC K 线；数据完备性与资产清单为第二页；实证挖掘记录退居附录。
 
-把 YouTube 频道 [@tiabtc](https://www.youtube.com/@tiabtc/videos) 的每日 BTC 技术分析视频，整理为可供下游项目、特征工程与模型再训练直接读取的结构化语料与实证证据。本仓库只提供数据与客观结论，不包含可运行的策略引擎。
+本仓库是**公开数据清洗与结构化语料项目（3 年 BTC 行情分析视频，不含策略引擎）**。它把 YouTube 频道 [@tiabtc](https://www.youtube.com/@tiabtc/videos) 的每日 BTC 技术分析视频，整理为可供下游项目、特征工程与模型再训练直接读取的结构化语料。优先级为：数据完备性 > 交易计划可视化 > 实证挖掘参考。本仓库只提供清洗后的结构化数据，不包含可运行的策略引擎。
 
-- 覆盖：2024-01-02 ~ 2026-12-22（UTC），BTC 分析视频 **762 条**（TB-001 ~ TB-762）
-- 交易计划卡：**3653 个**（去重 setup 3557 个）
-- 关键帧：28270 张；年份分布：2024 年 256 条, 2025 年 256 条, 2026 年 250 条
+## 数据完备性与清洗修复汇总
+
+下列数字均从仓库现有文件核对读取。
+
+| 项目 | 核对结果 |
+|---|---|
+| 3 年覆盖 | 2024-01-02 ~ 2026-12-22，**762/762** 视频，覆盖率 **100%** |
+| 清洗修复 | **3,653** 条原始计划 → **3,554** 条唯一去重代表；**52** 条去重冲突归零；**17** 条硬冲突归零；**30** 条纯止盈显式标出 |
+| 宏观偏向 | **762/762（100%）**，含 **78** 条精补，`confidence=low` 为 **0** |
+| 行情对齐 | Bybit 永续与 Binance 现货重叠窗口 **105,312** 根 15m，对齐率 **100.0%** |
+| 已知边界 | `dataset/records.jsonl` 前 **617** 条仅元信息；原视频 **99.86%** 未报止损价、**89.68%** 未报目标价，缺失字段如实留空；公开仓排除 `raw/` 原始截图与逐字稿 |
+
+- 年份分布：2024 年 256 条，2025 年 256 条，2026 年 250 条
 - 窗口内跳过：6 条非 BTC 视频（见 `index/skipped_videos.json`）
-- 视频级点位/逻辑抽取：145 条 records 含完整抽取；其余 617 条 records 只含元信息与发布时现价，分析内容以 `dataset/trade_plans.jsonl` 的计划卡为准
+- 关键帧：28,270 张（原始截图不在公开仓分发）
 
 下游接入请先读 [`docs/DATA_SOURCE_GUIDE.md`](docs/DATA_SOURCE_GUIDE.md)。字段字典见 [`docs/SCHEMA.md`](docs/SCHEMA.md)。
 
@@ -66,8 +76,8 @@ tiabtc-insights/
 | `reports/canonical/trade_plans_cleaned.jsonl` | 清洗后计划主表 |
 | `reports/canonical/video_macro_bias_762.jsonl` | 762 条终版宏观偏向 |
 | `reports/canonical/level_preferences_spec.json` | 结构位分层与看盘顺序规范 |
-| `reports/canonical/mining_catalog.json` | Tier 1–4 实证索引 |
-| `reports/canonical/mining_catalog.md` | Tier 1–4 实证图谱 |
+| `reports/canonical/mining_catalog.json` | 数据资产与附录实证索引 |
+| `reports/canonical/mining_catalog.md` | 数据资产与附录实证图谱 |
 
 ### `reports/` 终版精简专题报告
 
@@ -79,7 +89,24 @@ tiabtc-insights/
 | `reports/experiments/` | 遗漏家族、微观结构、基差放量、序列确信度、F7（出场/止盈管理）/F10（扫低收回后的后续预期）等终版实验 |
 | `reports/_archive/` | 已被终版替代的旧草稿、早期 2 年版、中间表与 CSV（只归档，不删除） |
 
-家族标签：F1（跌破收回做多）、F2（回踩支撑做多）、F3（站回关键位做多）、F4（阻力受阻做空）、F5（区间高抛低吸）、F6（跌破延续做空）、F7（出场/止盈管理）、F8（宏观偏向与不做过滤）、F9（突破顺势做多）、F10（扫低收回后的后续预期）。终版定性与证据路径见 `reports/canonical/mining_catalog.md`。
+家族标签：F1（跌破收回做多）、F2（回踩支撑做多）、F3（站回关键位做多）、F4（阻力受阻做空）、F5（区间高抛低吸）、F6（跌破延续做空）、F7（出场/止盈管理）、F8（宏观偏向与不做过滤）、F9（突破顺势做多）、F10（扫低收回后的后续预期）。分类计数见下方词典；附录实证记录见 `reports/canonical/mining_catalog.md`。
+
+### 家族客观分类词典：F1（跌破收回做多）、F2（回踩支撑做多）、F3（站回关键位做多）、F4（阻力受阻做空）、F5（区间高抛低吸）、F6（跌破延续做空）、F7（出场/止盈管理）、F8（宏观偏向与不做过滤）、F9（突破顺势做多）、F10（扫低收回后的后续预期）
+
+| 家族 | 中文含义 | 原始条数 | 去重代表条数 | 占比 |
+|---|---|---:|---:|---:|
+| F1（跌破收回做多） | 跌破收回做多 | 519 | 508 | 14.21% |
+| F2（回踩支撑做多） | 回踩支撑做多 | 376 | 371 | 10.29% |
+| F3（站回关键位做多） | 站回关键位做多 | 106 | 102 | 2.90% |
+| F4（阻力受阻做空） | 阻力受阻做空 | 607 | 580 | 16.62% |
+| F5（区间高抛低吸） | 区间高抛低吸 | 20 | 19 | 0.55% |
+| F6（跌破延续做空） | 跌破延续做空 | 301 | 291 | 8.24% |
+| F7（出场/止盈管理） | 出场/止盈管理 | 69 | 69 | 1.89% |
+| F8（宏观偏向与不做过滤） | 宏观偏向与不做过滤 | 1,390 | 1,350 | 38.05% |
+| F9（突破顺势做多） | 突破顺势做多 | 231 | 230 | 6.32% |
+| F10（扫低收回后的后续预期） | 扫低收回后的后续预期 | 34 | 34 | 0.93% |
+
+上表只做分类统计。原始条数按清洗后 `family_clean` 计，合计 3,653；去重代表按 `rep_clean=True` 计，合计 3,554。
 
 ## 编号与命名规则
 
@@ -159,8 +186,12 @@ print(len(plans), len(bias), len(catalog["tier1"]), m["stem"], len(transcript))
 
 校验：`python3 -B pipeline/scripts/verify_repo.py .`
 
+## 附录：实证挖掘参考
+
+实证挖掘结论退居第三顺位，仅作下游特征工程与避坑参考，**不构成策略推荐或投资建议**。GitHub Pages 第三页保留原 Tier 1（9 条）/ Tier 2（20 条）/ Tier 3（28 条）客观实证记录。机器可读索引见 `reports/canonical/mining_catalog.json`。
+
 ## 使用与免责声明
 
-- **内容边界**：本公开仓库仅包含结构化衍生数据、公开行情 K 线、客观实证统计与交互式可视化；原始视频截图、完整逐字稿与工程过程备份已通过 `.gitignore` 排除，不在本公开仓库内分发。
+- **内容边界**：本公开仓库仅包含结构化衍生数据、公开行情 K 线与交互式可视化；原始视频截图、完整逐字稿与工程过程备份已通过 `.gitignore` 排除，不在本公开仓库内分发。
 - **版权与引用**：原视频版权归 YouTube 频道 [@tiabtc](https://www.youtube.com/@tiabtc/videos) 所有，看板内视频链接均直接指向原公开视频及对应时间戳。
-- **研究用途**：仓库全部内容仅用于量化研究、特征工程、策略归因与模型训练参考，**不构成任何投资建议或实盘交易指令**。
+- **研究用途**：仓库全部内容仅用于量化研究、特征工程与模型训练参考，**不构成任何投资建议或实盘交易指令**。

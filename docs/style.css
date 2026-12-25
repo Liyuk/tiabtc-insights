@@ -23,7 +23,7 @@ body { min-height: 100vh; }
 
 .topbar {
   display: grid;
-  grid-template-columns: 1.4fr auto auto;
+  grid-template-columns: 1.5fr auto auto;
   gap: 16px;
   align-items: center;
   padding: 14px 18px;
@@ -33,9 +33,9 @@ body { min-height: 100vh; }
   top: 0;
   z-index: 20;
 }
-.brand h1 { margin: 0; font-size: 18px; letter-spacing: 0.02em; }
+.brand h1 { margin: 0; font-size: 17px; letter-spacing: 0.02em; }
 .brand .sub { margin: 4px 0 0; color: var(--muted); font-size: 12px; }
-.tabs { display: flex; gap: 8px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 8px; }
 .tab {
   background: var(--bg3);
   color: var(--text);
@@ -92,6 +92,7 @@ select, input[type="search"] {
   min-width: 160px;
 }
 .chk { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--text); padding-bottom: 6px; }
+.chk.overlay-bt { color: #f0d48a; }
 
 .kpis {
   display: flex;
@@ -111,10 +112,11 @@ select, input[type="search"] {
 .kpi span { display: block; color: var(--muted); font-size: 11px; }
 .kpi strong { font-size: 18px; }
 .kpi.note { flex: 1 1 280px; color: var(--muted); font-size: 12px; display: flex; align-items: center; }
+.kpi.bt-kpi { border-color: #6d5420; background: #1a160c; }
 
 .workspace {
   display: grid;
-  grid-template-columns: 320px minmax(0, 1fr) 320px;
+  grid-template-columns: 320px minmax(0, 1fr) 340px;
   min-height: calc(100vh - 210px);
 }
 .col { border-right: 1px solid var(--line); background: var(--bg2); min-width: 0; }
@@ -154,6 +156,7 @@ select, input[type="search"] {
 .badge.win { color: #9be7c4; border-color: #1f6b4a; }
 .badge.loss { color: #f5b0ab; border-color: #7a3030; }
 .badge.flat { color: #c9d3df; }
+.badge.rep { color: #9ec1ff; border-color: #2f6fbf; }
 .pager { display: flex; gap: 6px; padding: 8px; border-top: 1px solid var(--line); }
 .pager button { flex: 1; }
 
@@ -163,7 +166,7 @@ select, input[type="search"] {
 .detail { padding: 12px; font-size: 13px; line-height: 1.55; }
 .detail.empty { color: var(--muted); }
 .detail h3 { margin: 0 0 8px; font-size: 15px; }
-.kv { display: grid; grid-template-columns: 92px 1fr; gap: 4px 8px; margin: 8px 0; }
+.kv { display: grid; grid-template-columns: 108px 1fr; gap: 4px 8px; margin: 8px 0; }
 .kv span { color: var(--muted); }
 .yt-btn {
   display: inline-block;
@@ -181,9 +184,24 @@ select, input[type="search"] {
   border-radius: 8px;
   background: #0c141e;
 }
+.bt-details {
+  margin-top: 12px;
+  border: 1px solid #6d5420;
+  border-radius: 8px;
+  background: #16120a;
+  padding: 8px 10px;
+}
+.bt-details summary {
+  cursor: pointer;
+  color: #f0d48a;
+  font-size: 12px;
+}
+.bt-details .bt-box { margin-top: 8px; }
 
 .catalog-wrap { padding: 18px; }
-.catalog-wrap h2 { margin: 0 0 8px; font-size: 18px; }
+.catalog-wrap h2 { margin: 18px 0 8px; font-size: 18px; }
+.catalog-wrap h2:first-child { margin-top: 0; }
+.catalog-wrap h3.subhead { margin: 18px 0 10px; font-size: 15px; }
 .catalog-lead { margin: 0 0 12px; }
 .table-scroll { overflow: auto; border: 1px solid var(--line); border-radius: var(--radius); }
 .verdict-table { width: 100%; border-collapse: collapse; font-size: 13px; }
@@ -201,6 +219,7 @@ select, input[type="search"] {
 }
 .card h3 { margin: 0 0 6px; font-size: 14px; }
 .card .id { color: var(--gold); font-size: 12px; }
+.card .path { color: #9ec1ff; font-size: 12px; word-break: break-all; margin: 4px 0; }
 .metrics { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
 .metrics span {
   background: #0c141e;
@@ -210,6 +229,41 @@ select, input[type="search"] {
   font-size: 11px;
 }
 .limit { color: #e0b56a; font-size: 12px; }
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.stat-card {
+  background: var(--bg3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 14px;
+}
+.stat-card .k { color: var(--muted); font-size: 12px; }
+.stat-card .v { font-size: 20px; margin: 6px 0; }
+.stat-card .d { color: #c5d0dc; font-size: 12px; line-height: 1.5; }
+.bound-list {
+  margin: 0 0 8px;
+  padding: 12px 12px 12px 32px;
+  background: var(--bg3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  line-height: 1.7;
+  font-size: 13px;
+}
+.warn-box {
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  border: 1px solid #8a4b12;
+  background: #2a1808;
+  color: #ffd7a8;
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 600;
+}
 
 .load-mask {
   position: fixed;

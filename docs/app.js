@@ -13,6 +13,19 @@
     F9: "F9（突破顺势做多）",
     F10: "F10（扫低收回后的后续预期）"
   };
+  var FAMILY_MEANING = {
+    F1: "跌破收回做多",
+    F2: "回踩支撑做多",
+    F3: "站回关键位做多",
+    F4: "阻力受阻做空",
+    F5: "区间高抛低吸",
+    F6: "跌破延续做空",
+    F7: "出场/止盈管理",
+    F8: "宏观偏向与不做过滤",
+    F9: "突破顺势做多",
+    F10: "扫低收回后的后续预期"
+  };
+  var FAMILY_ORDER = ["F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8", "F9", "F10"];
 
   var PAGE_SIZE = 80;
   var state = {
@@ -22,6 +35,7 @@
     repOnly: false,
     abOnly: false,
     f8Only: false,
+    overlayBt: false,
     result: "all",
     q: "",
     page: 0,
@@ -29,7 +43,8 @@
     selectedId: null,
     overlayVideo: false,
     tier: "tier1",
-    catalogQ: ""
+    catalogQ: "",
+    assetQ: ""
   };
 
   var candles = { "1d": [], "4h": [], "1h": [] };
@@ -66,6 +81,8 @@
     if (p.bt.net_r > 0) return "win";
     return "loss";
   }
+  function hasTrig(p) { return p.trig !== null && p.trig !== undefined && p.trig !== ""; }
+  function hasMacro(p) { return !!(p.macro_bias); }
 
   function fmtPx(x) {
     if (x === null || x === undefined || x === "") return "—";
@@ -75,6 +92,10 @@
     if (x === null || x === undefined) return "—";
     var n = Number(x);
     return (n > 0 ? "+" : "") + n.toFixed(3) + "R";
+  }
+  function fmtPct(n, d) {
+    if (!d) return "—";
+    return ((n / d) * 100).toFixed(1) + "%";
   }
   function pad2(n) { return (n < 10 ? "0" : "") + n; }
   function fmtMMSS(sec) {
@@ -96,7 +117,7 @@
   function sourceZh(s) {
     var map = {
       f8_plan: "F8（宏观偏向与不做过滤）计划",
-      grok_patch: "宏观补丁",
+      grok_patch: "宏观精补",
       plan_consensus: "同视频计划共识",
       records_bias: "视频记录偏向",
       none: "无"
@@ -148,7 +169,7 @@
       if (state.repOnly && !p.rep) return false;
       if (state.abOnly && !(isAB(p.grade) && p.trig && (p.family === "F1" || p.family === "F4") && !p.is_tp_only)) return false;
       if (state.f8Only && !alignedF8(p)) return false;
-      if (state.result !== "all" && resultOf(p) !== state.result) return false;
+      if (state.overlayBt && state.result !== "all" && resultOf(p) !== state.result) return false;
       if (q) {
         var blob = [
           p.video_id, p.chrono_id, p.plan_id, p.structure, p.title,
@@ -167,7 +188,10 @@
     if (state.selectedId) {
       var still = filtered.some(function (p) { return p.plan_id === state.selectedId; });
       if (!still && filtered.length) selectPlan(filtered[0].plan_id, false);
-      else if (still) renderDetail(findPlan(state.selectedId));
+      else if (still) {
+        renderDetail(findPlan(state.selectedId));
+        drawPlan(findPlan(state.selectedId));
+      }
     } else if (filtered.length) {
       selectPlan(filtered[0].plan_id, false);
     } else {
@@ -179,19 +203,36 @@
 
   function renderKPIs() {
     var n = filtered.length;
-    var trig = 0, wins = 0, sumR = 0, nR = 0;
+    var videos = {};
+    var trigN = 0;
+    var macroN = 0;
+    var btTrig = 0, wins = 0, sumR = 0, nR = 0;
     filtered.forEach(function (p) {
+      videos[p.chrono_id] = true;
+      if (hasTrig(p)) trigN += 1;
+      if (hasMacro(p)) macroN += 1;
       if (btTriggered(p)) {
-        trig += 1;
+        btTrig += 1;
         nR += 1;
         sumR += Number(p.bt.net_r) || 0;
         if (p.bt.net_r > 0) wins += 1;
       }
     });
+    var videoN = Object.keys(videos).length;
     $("kpiN").textContent = String(n);
-    $("kpiTrig").textContent = String(trig);
-    $("kpiWR").textContent = nR ? ((wins / nR) * 100).toFixed(1) + "%" : "—";
-    $("kpiR").textContent = nR ? fmtR(sumR / nR) : "—";
+    $("kpiVideos").textContent = String(videoN);
+    $("kpiTrigPx").textContent = trigN + "（" + fmtPct(trigN, n) + "）";
+    $("kpiMacro").textContent = macroN + "（" + fmtPct(macroN, n) + "）";
+    $("kpiBtTrig").textContent = String(btTrig);
+    $("kpiBtWR").textContent = nR ? ((wins / nR) * 100).toFixed(1) + "%" : "—";
+    $("kpiBtR").textContent = nR ? fmtR(sumR / nR) : "—";
+    var showBt = state.overlayBt;
+    $("kpiBtTrigWrap").hidden = !showBt;
+    $("kpiBtWRWrap").hidden = !showBt;
+    $("kpiBtRWrap").hidden = !showBt;
+    $("kpiNote").textContent = showBt
+      ? "已叠加 1H 机械口径参考回测统计。该口径仅覆盖可执行 F1（跌破收回做多）/ F4（阻力受阻做空）A/B 计划，固定 2R，含手续费与资金费率；属于可选参考，非原视频观点。"
+      : "默认仅展示清洗后的计划点位、发布时刻与原话止损/目标（如有）。勾选「叠加 1H 机械口径参考回测」后才显示机械回测统计。";
   }
 
   function pageSlice() {
@@ -207,9 +248,15 @@
       ? (sl.start + 1) + "–" + sl.end + " / " + filtered.length
       : "0 / 0";
     var html = sl.rows.map(function (p) {
-      var st = resultOf(p);
-      var badge = st === "win" ? "盈利" : st === "loss" ? "亏损" : st === "untrig" ? "未触发" : "非回测";
-      var cls = st === "win" ? "win" : st === "loss" ? "loss" : "flat";
+      var badge, cls;
+      if (state.overlayBt) {
+        var st = resultOf(p);
+        badge = st === "win" ? "盈利" : st === "loss" ? "亏损" : st === "untrig" ? "未触发" : "非回测";
+        cls = st === "win" ? "win" : st === "loss" ? "loss" : "flat";
+      } else {
+        badge = p.rep ? "去重代表" : "重复计划";
+        cls = p.rep ? "rep" : "flat";
+      }
       var active = p.plan_id === state.selectedId ? " active" : "";
       return (
         '<button class="plan-item' + active + '" data-id="' + p.plan_id + '">' +
@@ -257,11 +304,11 @@
     if (!p.bt) {
       btHtml = "<div class='bt-box'>本计划不属于可执行 F1（跌破收回做多）/ F4（阻力受阻做空）A/B 回测样本。</div>";
     } else if (!p.bt.triggered) {
-      btHtml = "<div class='bt-box'>1H 因果回测：未触发<br>原因：" + escapeHtml(reasonZh(p.bt.reason)) + "</div>";
+      btHtml = "<div class='bt-box'>1H 机械口径参考回测：未触发<br>原因：" + escapeHtml(reasonZh(p.bt.reason)) + "</div>";
     } else {
       btHtml =
         "<div class='bt-box'>" +
-          "<div>1H 因果回测：已触发</div>" +
+          "<div>1H 机械口径参考回测：已触发</div>" +
           "<div>入场 " + fmtPx(p.bt.entry) + " · 止损 " + fmtPx(p.bt.sl) + " · 止盈 " + fmtPx(p.bt.tp) + "</div>" +
           "<div>离场 " + fmtPx(p.bt.exit) + " · " + escapeHtml(reasonZh(p.bt.reason)) + " · 净 R " + fmtR(p.bt.net_r) + "</div>" +
         "</div>";
@@ -269,20 +316,23 @@
     box.innerHTML =
       "<h3>" + escapeHtml(p.chrono_id + " · " + p.plan_id) + "</h3>" +
       "<div>" + escapeHtml(p.title) + "</div>" +
-      "<div class='kv'>" +
-        "<span>日期</span><div>" + escapeHtml(p.date) + "</div>" +
-        "<span>家族</span><div>" + escapeHtml(familyLabel(p.family, p.family_zh)) + "</div>" +
-        "<span>类型</span><div>" + escapeHtml(p.playbook_type || "—") + "</div>" +
-        "<span>方向</span><div>" + escapeHtml(p.dir) + " · 等级 " + escapeHtml(p.grade) + "</div>" +
-        "<span>结构位</span><div>" + escapeHtml(p.structure || "—") + "</div>" +
-        "<span>触发价</span><div>" + fmtPx(p.trig) + "</div>" +
-        "<span>原止损/止盈</span><div>" + fmtPx(p.his_sl) + " / " + fmtPx(p.his_tp) + "</div>" +
-        "<span>F8（宏观偏向与不做过滤）</span><div>" + escapeHtml(biasZh(p.macro_bias)) + " · 来源 " + escapeHtml(sourceZh(p.bias_source)) + "</div>" +
-        "<span>代表/仅止盈</span><div>" + (p.rep ? "去重代表" : "重复计划") + " · " + (p.is_tp_only ? "仅止盈" : "非仅止盈") + "</div>" +
-      "</div>" +
-      btHtml +
       "<div><a class='yt-btn' target='_blank' rel='noopener noreferrer' href='" + ytJump(p) + "'>↗ 打开原视频 " + fmtMMSS(p.ts_sec) + "</a></div>" +
-      "<label class='overlay-row chk'><input type='checkbox' id='chkOverlay'" + (state.overlayVideo ? " checked" : "") + " /> 叠加同视频全部计划</label>";
+      "<div class='kv'>" +
+        "<span>视频编号</span><div>" + escapeHtml(p.chrono_id) + " · " + escapeHtml(p.video_id) + "</div>" +
+        "<span>日期</span><div>" + escapeHtml(p.date) + "</div>" +
+        "<span>策略家族</span><div>" + escapeHtml(familyLabel(p.family, p.family_zh)) + "</div>" +
+        "<span>结构位</span><div>" + escapeHtml(p.structure || "—") + "</div>" +
+        "<span>清洗状态</span><div>" + (p.rep ? "去重代表" : "重复计划") + " · " + (p.is_tp_only ? "纯止盈项" : "非纯止盈项") + "</div>" +
+        "<span>触发价</span><div>" + fmtPx(p.trig) + "</div>" +
+        "<span>原话止损/目标</span><div>" + fmtPx(p.his_sl) + " / " + fmtPx(p.his_tp) + "</div>" +
+        "<span>当日 F8（宏观偏向与不做过滤）</span><div>" + escapeHtml(biasZh(p.macro_bias)) + " · 来源 " + escapeHtml(sourceZh(p.bias_source)) + "</div>" +
+        "<span>类型/方向</span><div>" + escapeHtml(p.playbook_type || "—") + " · " + escapeHtml(p.dir) + " · 等级 " + escapeHtml(p.grade) + "</div>" +
+      "</div>" +
+      "<label class='overlay-row chk'><input type='checkbox' id='chkOverlay'" + (state.overlayVideo ? " checked" : "") + " /> 叠加同视频全部计划</label>" +
+      "<details class='bt-details'>" +
+        "<summary>1H 机械口径参考回测（可选参考，非原视频观点）</summary>" +
+        btHtml +
+      "</details>";
     var ov = $("chkOverlay");
     if (ov) {
       ov.addEventListener("change", function () {
@@ -326,14 +376,18 @@
     clearOverlays();
     var rows = candles[state.tf];
     if (!rows.length) return;
+    $("chart").setAttribute("data-bt-overlay", state.overlayBt ? "on" : "off");
+    $("chartHint").textContent = state.overlayBt
+      ? "已叠加 1H 机械回测止损/止盈虚线与入场/离场标记（可选参考）"
+      : "清洗数据：发布时刻 · 触发水平线 · 原话止损/目标（如有）";
 
     if (p.trig) addLine(p.trig, triggerColor(p), LightweightCharts.LineStyle.Solid, "触发");
-    if (p.bt && p.bt.triggered) {
-      addLine(p.bt.sl, "#ef5350", LightweightCharts.LineStyle.Dashed, "止损");
-      addLine(p.bt.tp, "#26a69a", LightweightCharts.LineStyle.Dashed, "止盈");
-    } else {
-      if (p.his_sl) addLine(p.his_sl, "#ef5350", LightweightCharts.LineStyle.Dashed, "原止损");
-      if (p.his_tp) addLine(p.his_tp, "#26a69a", LightweightCharts.LineStyle.Dashed, "原止盈");
+    if (p.his_sl) addLine(p.his_sl, "#ef5350", LightweightCharts.LineStyle.Dashed, "原止损");
+    if (p.his_tp) addLine(p.his_tp, "#26a69a", LightweightCharts.LineStyle.Dashed, "原止盈");
+
+    if (state.overlayBt && p.bt && p.bt.triggered) {
+      addLine(p.bt.sl, "#f0d48a", LightweightCharts.LineStyle.Dashed, "机械止损");
+      addLine(p.bt.tp, "#7eb6ff", LightweightCharts.LineStyle.Dashed, "机械止盈");
     }
 
     if (state.overlayVideo) {
@@ -354,7 +408,7 @@
       text: "发布"
     });
     var endTs = p.pub_ts + 7 * 86400;
-    if (p.bt && p.bt.triggered) {
+    if (state.overlayBt && p.bt && p.bt.triggered) {
       var eIdx = candleIndexAt(rows, p.bt.entry_ts);
       var xIdx = candleIndexAt(rows, p.bt.exit_ts);
       markers.push({
@@ -369,7 +423,7 @@
         position: "aboveBar",
         color: p.bt.net_r > 0 ? "#26a69a" : "#ef5350",
         shape: "square",
-        text: "离场"
+        text: "离场 " + fmtR(p.bt.net_r)
       });
       endTs = p.bt.exit_ts;
     }
@@ -434,7 +488,90 @@
     if (window.ResizeObserver) new ResizeObserver(resize).observe(el);
   }
 
-  function renderCatalog() {
+  function completeness() {
+    return (catalog && catalog.completeness) || {};
+  }
+
+  function renderInventory() {
+    if (!catalog) return;
+    var c = completeness();
+    var cov = c.coverage || {};
+    var cl = c.cleaning || {};
+    var mac = c.macro || {};
+    var mkt = c.market || {};
+    $("completenessCards").innerHTML = [
+      cardStat("3 年覆盖", (cov.videos || "—") + "/" + (cov.videos_expected || "—") + "（" + (cov.coverage_pct != null ? cov.coverage_pct.toFixed(1) : "—") + "%）",
+        (cov.range || "—") + "，视频编号 TB-001 ~ TB-762。"),
+      cardStat("清洗修复汇总", (cl.plans_raw || "—") + " → " + (cl.plans_rep_clean || "—"),
+        "原始计划 " + (cl.plans_raw != null ? cl.plans_raw : "—") + " 条，去重代表 " + (cl.plans_rep_clean != null ? cl.plans_rep_clean : "—") + " 条。去重冲突 " + (cl.dup_conflicts_before != null ? cl.dup_conflicts_before : "—") + " → " + (cl.dup_conflicts_after != null ? cl.dup_conflicts_after : "—") + "；硬冲突 " + (cl.hard_conflicts_before != null ? cl.hard_conflicts_before : "—") + " → " + (cl.hard_conflicts_after != null ? cl.hard_conflicts_after : "—") + "；纯止盈显式标出 " + (cl.is_tp_only != null ? cl.is_tp_only : "—") + " 条。"),
+      cardStat("宏观偏向覆盖", (mac.covered || "—") + "/" + (mac.videos || "—") + "（" + (mac.coverage_pct != null ? mac.coverage_pct.toFixed(1) : "—") + "%）",
+        "含精补 " + (mac.grok_patch || "—") + " 条，confidence=low 为 " + (mac.confidence_low != null ? mac.confidence_low : "—") + "。"),
+      cardStat("行情对齐", (mkt.aligned_bars || "—") + " 根 15m（" + (mkt.aligned_pct != null ? mkt.aligned_pct.toFixed(1) : "—") + "%）",
+        "Bybit 永续 " + (mkt.bybit_rows || "—") + " 根与 Binance 现货重叠窗口对齐；Binance 现货共 " + (mkt.binance_rows || "—") + " 根。")
+    ].join("");
+
+    var b = c.boundaries || {};
+    $("boundaryList").innerHTML = [
+      "<li>dataset/records.jsonl 前 " + (b.records_meta_only || 617) + " 条（TB-001 ~ TB-617）仅含元信息；完整视频级抽取为后 " + (b.records_full || 145) + " 条（TB-618 ~ TB-762）。</li>",
+      "<li>原视频 " + (b.stop_missing_pct != null ? b.stop_missing_pct.toFixed(2) : "99.86") + "% 未报止损价（披露 " + (b.stop_disclosed || 5) + " / " + (cl.plans_raw || 3653) + "），" + (b.target_missing_pct != null ? b.target_missing_pct.toFixed(2) : "89.68") + "% 未报目标价（披露 " + (b.target_disclosed || 377) + " / " + (cl.plans_raw || 3653) + "）。缺失字段如实留空，不编造。</li>",
+      "<li>公开仓排除 raw/ 原始截图与逐字稿；页面与公开 JSON 只提供结构化衍生字段、公开行情与原视频时间戳跳转。</li>"
+    ].join("");
+
+    var famRows = c.family_table || [];
+    $("familyDictTable").querySelector("tbody").innerHTML = famRows.map(function (r) {
+      return "<tr><td>" + escapeHtml(r.family) + "</td><td>" + escapeHtml(r.meaning) + "</td><td>" +
+        escapeHtml(String(r.raw_count)) + "</td><td>" + escapeHtml(String(r.rep_count)) + "</td><td>" +
+        escapeHtml(r.raw_pct) + "</td></tr>";
+    }).join("");
+
+    renderAssets();
+  }
+
+  function cardStat(title, value, detail) {
+    return "<article class='stat-card'><div class='k'>" + escapeHtml(title) + "</div><div class='v'>" +
+      escapeHtml(value) + "</div><div class='d'>" + escapeHtml(detail) + "</div></article>";
+  }
+
+  function matchQ(blob, q) {
+    if (!q) return true;
+    return String(blob || "").toLowerCase().indexOf(q) !== -1;
+  }
+
+  function renderAssets() {
+    var q = state.assetQ.trim().toLowerCase();
+    var canon = ((catalog.completeness || {}).canonical_files) || [];
+    $("canonicalCards").innerHTML = canon.filter(function (it) {
+      return matchQ([it.path, it.purpose, it.rows_or_count, it.layer].join(" "), q);
+    }).map(function (it) {
+      return (
+        "<article class='card'>" +
+          "<div class='id'>权威入口 · " + escapeHtml(it.layer || "canonical") + "</div>" +
+          "<h3>" + escapeHtml(it.path) + "</h3>" +
+          "<div class='path'>" + escapeHtml(it.path) + "</div>" +
+          "<p>" + escapeHtml(it.purpose || "") + "</p>" +
+          "<div class='metrics'><span>rows/count: " + escapeHtml(String(it.rows_or_count)) + "</span><span>bytes: " + escapeHtml(String(it.bytes)) + "</span></div>" +
+        "</article>"
+      );
+    }).join("") || "<div class='detail empty'>无匹配权威文件</div>";
+
+    var rows = catalog.tier4 || [];
+    $("tier4Cards").innerHTML = rows.filter(function (it) {
+      return matchQ([it.id, it.path, it.scale, it.purpose, it.quality_notes, it.name].join(" "), q);
+    }).map(function (it) {
+      return (
+        "<article class='card'>" +
+          "<div class='id'>" + escapeHtml(it.id) + "</div>" +
+          "<h3>" + escapeHtml(it.path || it.name || it.id) + "</h3>" +
+          "<div class='path'>" + escapeHtml(it.path || "") + "</div>" +
+          "<p>" + escapeHtml(it.purpose || it.conclusion || "") + "</p>" +
+          "<div class='metrics'><span>" + escapeHtml(it.scale || "") + "</span></div>" +
+          "<div class='limit'>" + escapeHtml(it.quality_notes || it.limitations || "") + "</div>" +
+        "</article>"
+      );
+    }).join("") || "<div class='detail empty'>无匹配资产</div>";
+  }
+
+  function renderAppendix() {
     if (!catalog) return;
     var tb = $("verdictTable").querySelector("tbody");
     tb.innerHTML = (catalog.family_final_verdicts || []).map(function (r) {
@@ -466,19 +603,24 @@
     $("tierCards").innerHTML = cards || "<div class='detail empty'>无匹配条目</div>";
   }
 
+  function showTab(tab) {
+    Array.prototype.forEach.call(document.querySelectorAll(".tab"), function (b) {
+      var on = b.getAttribute("data-tab") === tab;
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    $("tab-plans").classList.toggle("active", tab === "plans");
+    $("tab-inventory").classList.toggle("active", tab === "inventory");
+    $("tab-appendix").classList.toggle("active", tab === "appendix");
+    if (tab === "plans" && chart) {
+      chart.applyOptions({ width: $("chart").clientWidth, height: $("chart").clientHeight });
+    }
+  }
+
   function bindUI() {
     Array.prototype.forEach.call(document.querySelectorAll(".tab"), function (btn) {
       btn.addEventListener("click", function () {
-        var tab = btn.getAttribute("data-tab");
-        Array.prototype.forEach.call(document.querySelectorAll(".tab"), function (b) {
-          b.classList.toggle("active", b === btn);
-          b.setAttribute("aria-selected", b === btn ? "true" : "false");
-        });
-        $("tab-plans").classList.toggle("active", tab === "plans");
-        $("tab-catalog").classList.toggle("active", tab === "catalog");
-        if (tab === "plans" && chart) {
-          chart.applyOptions({ width: $("chart").clientWidth, height: $("chart").clientHeight });
-        }
+        showTab(btn.getAttribute("data-tab"));
       });
     });
 
@@ -517,6 +659,15 @@
       state.f8Only = $("chkF8").checked;
       state.page = 0; state.shown = PAGE_SIZE; applyFilters();
     });
+    $("chkBtOverlay").addEventListener("change", function () {
+      state.overlayBt = $("chkBtOverlay").checked;
+      $("resultFilterWrap").hidden = !state.overlayBt;
+      if (!state.overlayBt) {
+        state.result = "all";
+        $("resultSel").value = "all";
+      }
+      state.page = 0; state.shown = PAGE_SIZE; applyFilters();
+    });
     $("planSearch").addEventListener("input", function () {
       state.q = $("planSearch").value;
       state.page = 0; state.shown = PAGE_SIZE; applyFilters();
@@ -543,11 +694,15 @@
       Array.prototype.forEach.call($("tierSeg").querySelectorAll("button"), function (x) {
         x.classList.toggle("on", x === b);
       });
-      renderCatalog();
+      renderAppendix();
     });
     $("catalogSearch").addEventListener("input", function () {
       state.catalogQ = $("catalogSearch").value;
-      renderCatalog();
+      renderAppendix();
+    });
+    $("assetSearch").addEventListener("input", function () {
+      state.assetQ = $("assetSearch").value;
+      renderAssets();
     });
   }
 
@@ -567,7 +722,8 @@
       catalog = arr[4];
       initChart();
       applyFilters();
-      renderCatalog();
+      renderInventory();
+      renderAppendix();
       $("loadMask").classList.add("hide");
     }).catch(function (err) {
       $("loadMask").textContent = "加载失败：" + err.message;
